@@ -33,3 +33,4 @@ use the editor.
 - Use TanStack Start file-based routing with the reader at `/`; the project stack is fixed.
 - Keep the book as static per-page structured content in `public/book` and renderer types in `src/lib`; it needs no database or accounts.
 - Render selectable positioned text and semantic tables, with original cropped artwork served through asset pointers; never substitute a PDF embed or whole-page raster for book content.
+- Keep PDF extraction tooling in `scripts/`, outside the runtime bundle; the app consumes only its static output and never needs Python or the source PDF at runtime.

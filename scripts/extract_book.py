@@ -14,7 +14,7 @@ from PIL import Image
 import pytesseract
 from pytesseract import Output
 
-PDF = '/mnt/user-uploads/projects/7caf2422-5e37-451d-9340-cd4e15480387/SKM_C65826122121060.pdf'
+PDF = '/mnt/documents/.lovable/book-source/SKM_C65826122121060.pdf'
 ROOT = Path(__file__).resolve().parents[1]
 WORK = Path('/tmp/book-work')
 RENDER = WORK / 'render'
@@ -332,6 +332,8 @@ def make_texts(rgb: np.ndarray, words: list[dict], excluded) -> list[dict]:
     remaining = []
     for word in words:
         cx, cy = word['x'] + word['w'] / 2, word['y'] + word['h'] / 2
+        if cy > rgb.shape[0] - 450 and cx > rgb.shape[1] * 0.7 and word['text'].strip().lower() in {'public', 'عام', '-'}:
+            continue
         if cy > rgb.shape[0] - 220 and not word['text'].strip().isdigit():
             continue
         if not any(x - 2 <= cx <= x + w + 2 and y - 2 <= cy <= y + h + 2 for x, y, w, h in excluded):

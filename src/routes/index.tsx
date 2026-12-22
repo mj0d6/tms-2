@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router';
+import { createFileRoute, useNavigate, useSearch } from '@tanstack/react-router';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { ArrowDown, ArrowUp, BookOpen, Check, ChevronDown, ChevronRight, ChevronsUpDown, List, Minus, PanelLeftClose, Plus, Search, X } from 'lucide-react';
 import { contents, COVER_PAGE, PAGE_NUMBERS, TOTAL_PAGES, type BookPage, type BookText } from '@/lib/book';
@@ -8,6 +8,7 @@ import ribbon from '@/assets/book/cover-ribbon.png.asset.json';
 import footerOrnament from '@/assets/book/footer-ornament.png.asset.json';
 
 export const Route = createFileRoute('/')({
+  validateSearch: (search): { q?: string } => ({ q: typeof search['q'] === 'string' ? search['q'] : undefined }),
   head: () => ({ meta: [
     { title: 'TMS2 User Guide | الكتاب الإلكتروني' },
     { name: 'description', content: 'دليل TMS2 للمستخدمين الخارجيين، في كتاب إلكتروني من ٢٠٤ صفحات مع الفهرس والقراءة المتتابعة.' },
@@ -69,7 +70,10 @@ function PageSection({ number, scale }: { number: number; scale: number }) {
 function BookReader() {
   const [sidebar, setSidebar] = useState(false);
   const [expanded, setExpanded] = useState<string | null>('1');
-  const [filter, setFilter] = useState('');
+  const { q } = useSearch({ from: '/' });
+  const navigate = useNavigate({ from: '/' });
+  const filter = q ?? '';
+  const setFilter = (value: string) => { void navigate({ to: '.', search: { q: value || undefined }, replace: true }); };
   const [current, setCurrent] = useState(1);
   const [pageInput, setPageInput] = useState('1');
   const [zoom, setZoom] = useState(100);
@@ -91,7 +95,7 @@ function BookReader() {
     const observer = new IntersectionObserver((entries) => {
       for (const entry of entries) if (entry.isIntersecting) {
         const n = Number((entry.target as HTMLElement).dataset['page']);
-        if (n) { setCurrent(n); setPageInput(String(n)); }
+        if (n) setCurrent(n);
       }
     }, { rootMargin: '-130px 0px -55% 0px', threshold: 0 });
     document.querySelectorAll('[data-page]').forEach((element) => observer.observe(element));
@@ -113,7 +117,7 @@ function BookReader() {
     </header>
     <div className="reader-toolbar">
       <div className="toolbar-start"><button className={`tool-button contents-toggle ${sidebar ? 'selected' : ''}`} onClick={() => setSidebar(!sidebar)} aria-label="عرض الفهرس" aria-expanded={sidebar}><List size={18} /><span>الفهرس</span></button><span className="toolbar-line" /><span className="reading-mode"><ChevronsUpDown size={15} /> قراءة متتابعة</span></div>
-      <div className="toolbar-end"><div className="zoom-controls"><button className="icon-button" aria-label="تصغير الصفحة" disabled={zoom <= 75} onClick={() => setZoom(Math.max(75, zoom - 25))}><Minus size={16} /></button><button className="zoom-reset" aria-label="إعادة ضبط التكبير" onClick={() => setZoom(100)}>{zoom}%</button><button className="icon-button" aria-label="تكبير الصفحة" disabled={zoom >= 200} onClick={() => setZoom(Math.min(200, zoom + 25))}><Plus size={16} /></button></div><span className="toolbar-line" /><form className="page-navigation" onSubmit={(event) => { event.preventDefault(); goTo(Number(pageInput)); }}><label htmlFor="page-number">صفحة</label><input id="page-number" aria-label="رقم الصفحة" type="number" min="1" max={TOTAL_PAGES} value={pageInput} onChange={(event) => setPageInput(event.target.value)} onBlur={() => setPageInput(String(current))} /><span className="page-total">/ {TOTAL_PAGES}</span><button type="submit" className="icon-button jump-button" aria-label="الانتقال إلى الصفحة"><ArrowDown size={15} /></button></form></div>
+      <div className="toolbar-end"><div className="zoom-controls"><button className="icon-button" aria-label="تصغير الصفحة" disabled={zoom <= 75} onClick={() => setZoom(Math.max(75, zoom - 25))}><Minus size={16} /></button><button className="zoom-reset" aria-label="إعادة ضبط التكبير" onClick={() => setZoom(100)}>{zoom}%</button><button className="icon-button" aria-label="تكبير الصفحة" disabled={zoom >= 200} onClick={() => setZoom(Math.min(200, zoom + 25))}><Plus size={16} /></button></div><span className="toolbar-line" /><form className="page-navigation" onSubmit={(event) => { event.preventDefault(); goTo(Number(pageInput)); }}><label htmlFor="page-number">صفحة</label><input id="page-number" aria-label="رقم الصفحة" type="number" min="1" max={TOTAL_PAGES} value={pageInput} onChange={(event) => setPageInput(event.target.value)} onBlur={() => { if (!pageInput) setPageInput(String(current)); }} /><span className="page-total">/ {TOTAL_PAGES}</span><button type="button" className="icon-button jump-button" aria-label="الانتقال إلى الصفحة" onClick={() => goTo(Number(pageInput))}><ArrowDown size={15} /></button></form></div>
     </div>
     {sidebar && <><button className="sidebar-backdrop" aria-label="إغلاق الفهرس" onClick={() => setSidebar(false)} /><aside className="reader-sidebar" aria-label="فهرس الكتاب">
       <div className="sidebar-heading"><span>محتويات الكتاب</span><button className="icon-button" aria-label="إخفاء الفهرس" onClick={() => setSidebar(false)}><PanelLeftClose size={17} /></button></div>
