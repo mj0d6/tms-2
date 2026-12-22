@@ -1,10 +1,11 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { ArrowDown, ArrowUp, BookOpen, Check, ChevronDown, ChevronRight, ChevronsUpDown, List, Minus, PanelLeftClose, Plus, Search, X } from 'lucide-react';
-import { contents, TOTAL_PAGES, type BookPage, type BookText } from '@/lib/book';
-import pageData from '@/lib/book-data.json';
+import { contents, COVER_PAGE, PAGE_NUMBERS, TOTAL_PAGES, type BookPage, type BookText } from '@/lib/book';
+import { useBookPage } from '@/hooks/use-book-page';
 import logo from '@/assets/book/sama-logo.png.asset.json';
 import ribbon from '@/assets/book/cover-ribbon.png.asset.json';
+import footerOrnament from '@/assets/book/footer-ornament.png.asset.json';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -32,21 +33,37 @@ function Paper({ data, scale }: { data: BookPage; scale: number }) {
   const width = 794;
   const normalized = width / data.width;
   const height = data.height * normalized;
-  return <article id={`page-${data.number}`} data-page={data.number} aria-label={`صفحة ${data.number}`} className="paper-wrap" style={{ width: width * scale, height: height * scale }}>
+  return <article aria-label={`محتوى الصفحة ${data.number}`} className="paper-wrap" style={{ width: width * scale, height: height * scale }}>
     <div className="paper" lang="en" dir="ltr" style={{ width: data.width, height: data.height, transform: `scale(${normalized * scale})` }}>
       {data.number === 1 ? <>
-        <img className="cover-ribbon" src={ribbon.url} alt="" />
-        <img className="cover-logo" src={logo.url} alt="Saudi Central Bank — البنك المركزي السعودي" fetchPriority="high" />
+        <img className="cover-ribbon" src={ribbon.url} alt="" width={142} height={1852} />
+        <img className="cover-logo" src={logo.url} alt="Saudi Central Bank — البنك المركزي السعودي" fetchPriority="high" width={492} height={211} />
         <div className="cover-title"><h1>TMS2 User Guide</h1><p>External User Version</p><span>V1.0</span></div>
         <span className="cover-public">Public - عام</span>
       </> : <>
+        <img className="book-footer-ornament" src={footerOrnament.url} alt="" loading="lazy" decoding="async" width={280} height={105} />
         {data.rules.map((rule, i) => <div key={`r${i}`} className="book-rule" style={{ left: rule.x, top: rule.y, width: rule.w, height: rule.h, background: rule.color }} />)}
-        {data.images.map((image, i) => <img key={`i${i}`} src={image.url} alt={image.alt} loading="lazy" decoding="async" className="book-image" style={{ left: image.x, top: image.y, width: image.w, height: image.h }} />)}
+        {data.images.map((image, i) => <img key={`i${i}`} src={image.url} alt={image.alt} loading="lazy" decoding="async" width={Math.round(image.w)} height={Math.round(image.h)} className="book-image" style={{ left: image.x, top: image.y, width: image.w, height: image.h }} />)}
         {data.texts.map((text, i) => <PositionedText key={`t${i}`} text={text} />)}
-        {data.tables.map((table, i) => <table key={`table${i}`} className="book-table" style={{ left: table.x, top: table.y, width: table.w, height: table.h }}><colgroup>{table.columnWidths.map((w, k) => <col key={k} style={{ width: `${w}%` }} />)}</colgroup><tbody>{table.rows.map((row, j) => <tr key={j}>{row.map((cell, k) => j === 0 ? <th key={k}>{cell}</th> : <td key={k}>{cell}</td>)}</tr>)}</tbody></table>)}
+        {data.tables.map((table, i) => <table key={`table${i}`} className="book-table" style={{ left: table.x, top: table.y, width: table.w, height: table.h, fontSize: table.fontSize ?? 25 }}><colgroup>{table.columnWidths.map((w, k) => <col key={k} style={{ width: `${w}%` }} />)}</colgroup><tbody>{table.rows.map((row, j) => <tr key={j} style={{ height: `${table.rowHeights?.[j] ?? 100 / table.rows.length}%` }}>{row.map((cell, k) => {
+          const cellStyle = table.styles?.[j]?.[k];
+          const style = { background: cellStyle?.background, color: cellStyle?.color, fontWeight: cellStyle?.bold ? 700 : 400, textAlign: cellStyle?.align ?? 'left' };
+          return j === 0 ? <th key={k} style={style}>{cell}</th> : <td key={k} style={style}>{cell}</td>;
+        })}</tr>)}</tbody></table>)}
       </>}
     </div>
   </article>;
+}
+
+function PageSection({ number, scale }: { number: number; scale: number }) {
+  const { ref, page, status, retry } = useBookPage(number);
+  const height = COVER_PAGE.height * (794 / COVER_PAGE.width) * scale;
+  return <section ref={ref} id={`page-${number}`} data-page={number} aria-label={`صفحة ${number}`} className="page-section">
+    <div className="page-caption"><span>{number === 1 ? 'الغلاف' : `صفحة ${number}`}</span><span>{String(number).padStart(3, '0')} / {TOTAL_PAGES}</span></div>
+    {page ? <Paper data={page} scale={scale} /> : <div className="paper-wrap paper-loading" style={{ width: 794 * scale, height }} aria-busy={status === 'loading'}>
+      {status === 'error' ? <><span>تعذّر تحميل الصفحة {number}</span><button onClick={retry}>إعادة المحاولة</button></> : <span>جارٍ تحميل الصفحة {number}…</span>}
+    </div>}
+  </section>;
 }
 
 function BookReader() {
@@ -59,8 +76,6 @@ function BookReader() {
   const [availableWidth, setAvailableWidth] = useState(850);
   const [hydrated, setHydrated] = useState(false);
   const stage = useRef<HTMLElement>(null);
-  const pages: BookPage[] = pageData as BookPage[];
-  const book = pages.length ? pages : [{ number: 1, width: 1489, height: 2105, texts: [], images: [], rules: [], tables: [] }];
   const scale = Math.min(1, Math.max(0.2, (availableWidth - 48) / 794)) * zoom / 100;
   const active = [...contents].reverse().find((item) => current >= item.page);
 
@@ -81,7 +96,7 @@ function BookReader() {
     }, { rootMargin: '-130px 0px -55% 0px', threshold: 0 });
     document.querySelectorAll('[data-page]').forEach((element) => observer.observe(element));
     return () => observer.disconnect();
-  }, [pages.length, scale]);
+  }, [scale]);
 
   const goTo = (number: number) => {
     const n = Math.max(1, Math.min(TOTAL_PAGES, Math.round(number)));
@@ -109,7 +124,7 @@ function BookReader() {
       {filter && !contents.some((item) => `${item.title} ${item.children.map((child) => child.title).join(' ')}`.toLowerCase().includes(filter.toLowerCase())) && <p className="no-results" dir="rtl">لا توجد نتائج</p>}
       </nav><div className="sidebar-footer"><span className="verified-dot"><Check size={11} /></span><span>٢٠٤ صفحات · الإصدار ١.٠</span></div>
     </aside></>}
-    <main ref={stage} className="reading-stage"><div className="book-intro"><div className="book-breadcrumb"><span>الدليل</span><ChevronRight size={12} /><span>{current === 1 ? 'الغلاف' : active?.title ?? 'محتويات الكتاب'}</span></div><div className="document-status"><span /> External User Version</div></div><div className="book-pages" style={{ '--paper-width': `${794 * scale}px` } as CSSProperties}>{book.map((data) => <div key={data.number} className="page-section"><div className="page-caption"><span>{data.number === 1 ? 'الغلاف' : `صفحة ${data.number}`}</span><span>{String(data.number).padStart(3, '0')} / 204</span></div><Paper data={data} scale={scale} /></div>)}</div><div className="end-of-book"><BookOpen size={22} /><span>نهاية الكتاب</span><button onClick={() => goTo(1)}>العودة إلى البداية <ArrowUp size={14} /></button></div></main>
+    <main ref={stage} className="reading-stage"><div className="book-intro"><div className="book-breadcrumb"><span>الدليل</span><ChevronRight size={12} /><span>{current === 1 ? 'الغلاف' : active?.title ?? 'محتويات الكتاب'}</span></div><div className="document-status"><span /> External User Version</div></div><div className="book-pages" style={{ '--paper-width': `${794 * scale}px` } as CSSProperties}>{PAGE_NUMBERS.map((number) => <PageSection key={number} number={number} scale={scale} />)}</div><div className="end-of-book"><BookOpen size={22} /><span>نهاية الكتاب</span><button onClick={() => goTo(1)}>العودة إلى البداية <ArrowUp size={14} /></button></div></main>
     <footer className="reader-status"><div><span className="status-dot" /><span>{hydrated ? 'وضع القراءة' : 'الكتاب الإلكتروني'}</span><span className="status-divider">·</span><span>TMS2 User Guide</span></div><div><span className="footer-progress">{Math.round(current / TOTAL_PAGES * 100)}%</span><span>صفحة {current} من {TOTAL_PAGES}</span><button aria-label="العودة إلى أعلى الكتاب" onClick={() => goTo(1)}><ArrowUp size={15} /></button></div></footer>
   </div>;
 }

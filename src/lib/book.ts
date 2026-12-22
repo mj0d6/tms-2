@@ -4,9 +4,20 @@ export interface BookText {
 }
 export interface BookImage { x: number; y: number; w: number; h: number; url: string; alt: string }
 export interface BookRule { x: number; y: number; w: number; h: number; color: string }
-export interface BookTable { x: number; y: number; w: number; h: number; rows: string[][]; columnWidths: number[] }
+export interface BookTableCellStyle {
+  background: string;
+  color: string;
+  bold: boolean;
+  align: 'left' | 'center' | 'right';
+}
+export interface BookTable {
+  x: number; y: number; w: number; h: number; rows: string[][]; columnWidths: number[];
+  rowHeights?: number[]; styles?: BookTableCellStyle[][]; fontSize?: number;
+}
 export interface BookPage { number: number; width: number; height: number; texts: BookText[]; images: BookImage[]; rules: BookRule[]; tables: BookTable[] }
 export const TOTAL_PAGES = 204;
+export const PAGE_NUMBERS = Array.from({ length: TOTAL_PAGES }, (_, index) => index + 1);
+export const COVER_PAGE: BookPage = { number: 1, width: 1489, height: 2105, texts: [], images: [], rules: [], tables: [] };
 export const contents = [
   { number: '1', title: 'Introduction', page: 8, children: [{title:'Purpose of this document',page:8},{title:'TMS2 Overview',page:8},{title:'Document Audience',page:8},{title:'How to use the Guide',page:9}] },
   { number: '2', title: 'Market Models and Configuration Approach', page: 11, children: [{title:'Supported Market Models in TMS2',page:11},{title:'Choosing the Right Model',page:14},{title:'Onboarding Steps per Market Model',page:15}] },
