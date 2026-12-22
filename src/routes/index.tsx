@@ -8,7 +8,7 @@ import ribbon from '@/assets/book/cover-ribbon.png.asset.json';
 import footerOrnament from '@/assets/book/footer-ornament.png.asset.json';
 
 export const Route = createFileRoute('/')({
-  validateSearch: (search): { q?: string } => ({ q: typeof search['q'] === 'string' ? search['q'] : undefined }),
+  validateSearch: (search): { q?: string } => typeof search['q'] === 'string' ? { q: search['q'] } : {},
   head: () => ({ meta: [
     { title: 'TMS2 User Guide | الكتاب الإلكتروني' },
     { name: 'description', content: 'دليل TMS2 للمستخدمين الخارجيين، في كتاب إلكتروني من ٢٠٤ صفحات مع الفهرس والقراءة المتتابعة.' },
@@ -73,7 +73,7 @@ function BookReader() {
   const { q } = useSearch({ from: '/' });
   const navigate = useNavigate({ from: '/' });
   const filter = q ?? '';
-  const setFilter = (value: string) => { void navigate({ to: '.', search: { q: value || undefined }, replace: true }); };
+  const setFilter = (value: string) => { void navigate({ to: '.', search: value ? { q: value } : {}, replace: true }); };
   const [current, setCurrent] = useState(1);
   const [pageInput, setPageInput] = useState('1');
   const [zoom, setZoom] = useState(100);
