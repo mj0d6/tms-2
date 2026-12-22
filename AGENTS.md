@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Use TanStack Start file-based routing with the reader at `/`; the project stack is fixed.
+- Keep the book as static per-page structured content in `public/book` and renderer types in `src/lib`; it needs no database or accounts.
+- Render selectable positioned text and semantic tables, with original cropped artwork served through asset pointers; never substitute a PDF embed or whole-page raster for book content.
