@@ -20,6 +20,7 @@ WORK = Path('/tmp/book-work')
 RENDER = WORK / 'render'
 CROPS = WORK / 'crops'
 TEMP_PAGES = WORK / 'pages'
+WORDS = WORK / 'words'
 FINAL_PAGES = ROOT / 'public/book/pages'
 POINTERS = ROOT / 'src/assets/book'
 TOTAL = 204
@@ -62,22 +63,54 @@ def merge_regions(regions: list[tuple[int, int, int, int]]) -> list[tuple[int, i
     return merged
 
 
+def is_flipped(page: int) -> bool:
+    # The scan alternates: even pages up to 60 and odd pages from 61 are stored upside down.
+    return (page <= 60 and page % 2 == 0) or (page >= 61 and page % 2 == 1)
+
+
 def correct_orientation(image: Image.Image, page: int) -> Image.Image:
-    if page == 1:
-        return image
-    probe = image.copy()
-    probe.thumbnail((1200, 1700))
-    try:
-        osd = pytesseract.image_to_osd(probe, config='--psm 0')
-        rotation = int(next(line.split(':')[1] for line in osd.splitlines() if line.startswith('Rotate:')))
-        if rotation in (90, 180, 270):
-            return image.rotate(-rotation, expand=True)
-    except Exception as exc:
-        print(f'OSD warning page {page}: {exc}', flush=True)
-    return image
+    return image.rotate(180) if is_flipped(page) else image
 
 
-def ocr_words(image: Image.Image) -> list[dict]:
+def remove_leaders(image: Image.Image) -> tuple[Image.Image, list[tuple[int, int, int]]]:
+    """Erase dotted leader runs (table of contents) so they are not read as letters."""
+    rgb = np.array(image)
+    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    binary = (gray < 215).astype(np.uint8)
+    count, _, stats, centroids = cv2.connectedComponentsWithStats(binary, 8)
+    dots = [(centroids[i][0], centroids[i][1], stats[i]) for i in range(1, count) if stats[i][2] <= 12 and stats[i][3] <= 12 and stats[i][4] >= 3]
+    dots.sort(key=lambda d: (round(d[1] / 8), d[0]))
+    runs, current = [], []
+    for dot in sorted(dots, key=lambda d: d[1]):
+        pass
+    rows: dict[int, list] = {}
+    for dot in dots:
+        for key in rows:
+            if abs(key - dot[1]) <= 5:
+                rows[key].append(dot)
+                break
+        else:
+            rows[int(dot[1])] = [dot]
+    leaders = []
+    for key, row in rows.items():
+        row.sort(key=lambda d: d[0])
+        current = [row[0]]
+        for dot in row[1:] + [None]:
+            if dot is not None and dot[0] - current[-1][0] <= 26:
+                current.append(dot)
+                continue
+            if len(current) >= 8:
+                x0 = int(current[0][2][0]) - 1
+                x1 = int(current[-1][2][0] + current[-1][2][2]) + 1
+                for _, _, st in current:
+                    rgb[st[1] - 1:st[1] + st[3] + 1, st[0] - 1:st[0] + st[2] + 1] = 255
+                leaders.append((x0, x1, int(np.median([d[1] for d in current]))))
+            if dot is not None:
+                current = [dot]
+    return Image.fromarray(rgb), leaders
+
+
+def ocr_words(image: Image.Image, scale: float = 1.0) -> list[dict]:
     data = pytesseract.image_to_data(image, lang='eng', config='--psm 3', output_type=Output.DICT)
     words = []
     for i, raw in enumerate(data['text']):
@@ -88,7 +121,7 @@ def ocr_words(image: Image.Image) -> list[dict]:
             confidence = -1
         if not text or confidence < 12:
             continue
-        x, y, w, h = (int(data[k][i]) for k in ('left', 'top', 'width', 'height'))
+        x, y, w, h = (float(data[k][i]) * scale for k in ('left', 'top', 'width', 'height'))
         if w >= 2 and h >= 3:
             words.append({
                 'x': x, 'y': y, 'w': w, 'h': h, 'text': text, 'confidence': confidence,
@@ -328,35 +361,129 @@ def line_text(line: list[dict]) -> str:
     return ' '.join(word['text'] for word in sorted(line, key=lambda w: w['x']))
 
 
+DESCENDERS = set('gjpqy,;()[]{}Q/|_')
+TALL = set('ABCDEFGHIJKLMNOPRSTUVWXYZbdfhklt0123456789')
+BASELINE = 0.9  # Barlow: baseline sits 0.9em below the top of a line-height:1 box
+CAP = 0.70
+
+
+def ink_color(rgb: np.ndarray, region) -> str:
+    x, y, w, h = [int(round(v)) for v in region]
+    crop = rgb[max(0, y):y + h, max(0, x):x + w]
+    if crop.size == 0:
+        return '#555555'
+    gray = cv2.cvtColor(crop, cv2.COLOR_RGB2GRAY).astype(float)
+    low = float(gray.min())
+    pixels = crop[gray <= low + (255 - low) * 0.3]
+    color = np.median(pixels, axis=0) if len(pixels) >= 3 else np.array([85, 85, 85])
+    luma = float(np.dot(color, [0.299, 0.587, 0.114]))
+    if luma > 150:
+        color = color * (150 / luma)
+    return hex_color(color)
+
+
+def stroke_ratio(rgb: np.ndarray, word: dict) -> float:
+    x, y, w, h = [int(round(word[k])) for k in ('x', 'y', 'w', 'h')]
+    crop = rgb[max(0, y):y + h, max(0, x):x + w]
+    if crop.size == 0:
+        return 0.0
+    gray = cv2.cvtColor(crop, cv2.COLOR_RGB2GRAY).astype(float)
+    low = float(gray.min())
+    ink = np.clip((255 - gray) / max(1.0, 255 - low), 0, 1)
+    binary = (ink > 0.45).astype(np.uint8)
+    if binary.sum() < 6:
+        return 0.0
+    distance = cv2.distanceTransform(binary, cv2.DIST_L2, 3)
+    return float(ink.sum() / max(1, binary.sum())) * float(np.percentile(distance[binary > 0], 85)) * 2
+
+
+def segment_metrics(words: list[dict]) -> tuple[float, float]:
+    clean = [w for w in words if not (set(w['text']) & DESCENDERS)]
+    tall = [w['h'] for w in clean if set(w['text']) & TALL]
+    if tall:
+        height = float(np.median(tall))
+    else:
+        tall_any = [w['h'] for w in words if set(w['text']) & TALL]
+        height = float(np.median(tall_any)) * 0.8 if tall_any else float(np.median([w['h'] for w in words])) * 1.25
+    bottoms = [w['y'] + w['h'] for w in (clean or words)]
+    baseline = float(np.median(bottoms)) if clean else float(np.median(bottoms)) - height * 0.25
+    return height, baseline
+
+
 def make_texts(rgb: np.ndarray, words: list[dict], excluded) -> list[dict]:
+    page_height, page_width = rgb.shape[:2]
     remaining = []
     for word in words:
         cx, cy = word['x'] + word['w'] / 2, word['y'] + word['h'] / 2
-        if cy > rgb.shape[0] - 450 and cx > rgb.shape[1] * 0.7 and word['text'].strip().lower() in {'public', 'عام', '-'}:
+        if cy > page_height - 450 and cx > page_width * 0.7 and word['text'].strip().lower() in {'public', 'عام', '-'}:
             continue
-        if cy > rgb.shape[0] - 220 and not word['text'].strip().isdigit():
+        if cy > page_height - 220 and not word['text'].strip().isdigit():
+            continue
+        if cy < 60 or word['h'] > 90:
             continue
         if not any(x - 2 <= cx <= x + w + 2 and y - 2 <= cy <= y + h + 2 for x, y, w, h in excluded):
             remaining.append(word)
-    lines = {}
+    lines: dict = {}
     for word in remaining:
         lines.setdefault(word['line'], []).append(word)
     texts = []
     for line in sorted(lines.values(), key=lambda ln: (min(w['y'] for w in ln), min(w['x'] for w in ln))):
-        x, y = min(w['x'] for w in line), min(w['y'] for w in line)
-        x2, y2 = max(w['x'] + w['w'] for w in line), max(w['y'] + w['h'] for w in line)
-        content = line_text(line)
-        crop = rgb[y:y2, x:x2]
-        gray = cv2.cvtColor(crop, cv2.COLOR_RGB2GRAY) if crop.size else np.array([[255]])
-        density = float(np.mean(gray < 155))
-        size = round(max(8, float(np.median([w['h'] for w in line])) * 1.16), 2)
-        texts.append({
-            'x': x, 'y': max(0, y - 1), 'w': x2 - x + 2, 'h': y2 - y + 2,
-            'text': content, 'size': size, 'color': color_pixels(rgb, (x, y, x2 - x, y2 - y)),
-            'bold': bool(density > 0.16 or (size > 31 and density > 0.09)),
-            **({'italic': True} if content.strip().lower().startswith('figure ') else {}),
-        })
-    page_height, page_width = rgb.shape[:2]
+        line.sort(key=lambda w: w['x'])
+        height, baseline = segment_metrics(line)
+        size = height / CAP
+        segments, current = [], [line[0]]
+        for word in line[1:]:
+            if word['x'] - (current[-1]['x'] + current[-1]['w']) > size * 1.25:
+                segments.append(current)
+                current = [word]
+            else:
+                current.append(word)
+        segments.append(current)
+        for segment in segments:
+            if all(len(w['text']) == 1 and not w['text'].isalnum() for w in segment) and segment[0]['text'] not in '-•o':
+                continue
+            x = min(w['x'] for w in segment)
+            x2 = max(w['x'] + w['w'] for w in segment)
+            y = min(w['y'] for w in segment)
+            y2 = max(w['y'] + w['h'] for w in segment)
+            ratios = [stroke_ratio(rgb, w) / size for w in segment]
+            flags = [r > BOLD_THRESHOLD for r in ratios]
+            for i, word in enumerate(segment):
+                if sum(ch.isalnum() for ch in word['text']) < 3 and len(segment) > 1:
+                    neighbours = [flags[j] for j in (i - 1, i + 1) if 0 <= j < len(segment)]
+                    flags[i] = all(neighbours) if flags[i] else any(neighbours) and all(neighbours)
+            content = ' '.join(w['text'] for w in segment)
+            item = {
+                'x': round(x, 1), 'y': round(baseline - BASELINE * size, 1), 'w': round(x2 - x, 1), 'h': round(y2 - y, 1),
+                'text': content, 'size': round(size, 2), 'color': ink_color(rgb, (x, y, x2 - x, y2 - y)),
+                'bold': all(flags),
+            }
+            if any(flags) and not all(flags):
+                runs = []
+                for word, flag in zip(segment, flags):
+                    if runs and runs[-1]['bold'] == flag:
+                        runs[-1]['text'] += ' ' + word['text']
+                    else:
+                        runs.append({'text': (' ' if runs else '') + word['text'], 'bold': flag})
+                item['runs'] = runs
+            if content.strip().lower().startswith('figure '):
+                item['italic'] = True
+            texts.append(item)
+    # Snap near-identical sizes on the page so that lines of one paragraph share a size.
+    ordered = sorted(texts, key=lambda t: t['size'])
+    group: list[dict] = []
+    for text in ordered + [None]:
+        if text is not None and (not group or text['size'] <= group[0]['size'] * 1.09):
+            group.append(text)
+            continue
+        if group:
+            snapped = round(float(np.median([t['size'] for t in group])), 2)
+            for member in group:
+                baseline = member['y'] + BASELINE * member['size']
+                member['size'] = snapped
+                member['y'] = round(baseline - BASELINE * snapped, 1)
+        group = [text] if text is not None else []
+    texts.sort(key=lambda t: (t['y'], t['x']))
     texts.append({
         'x': int(page_width * 0.815), 'y': page_height - 196, 'w': int(page_width * 0.13), 'h': 28,
         'text': 'Public - عام', 'size': 23, 'color': '#66877a', 'bold': False,
@@ -364,21 +491,32 @@ def make_texts(rgb: np.ndarray, words: list[dict], excluded) -> list[dict]:
     return texts
 
 
+BOLD_THRESHOLD = 0.105
+BIG = 300 / 180
+
+
+def leader_rules(rgb: np.ndarray, leaders, excluded) -> list[dict]:
+    rules = []
+    for x0, x1, y in leaders:
+        x, w, cy = x0 / BIG, (x1 - x0) / BIG, y / BIG
+        if w < 40 or any(bx <= x + w / 2 <= bx + bw and by <= cy <= by + bh for bx, by, bw, bh in excluded):
+            continue
+        rules.append({'x': round(x, 1), 'y': round(cy - 1.5, 1), 'w': round(w, 1), 'h': 3, 'color': ink_color(rgb, (x, cy - 3, w, 6)), 'dotted': True})
+    return rules
+
+
 def render_page(page: int) -> Path:
     output = RENDER / f'page-{page:03d}'
-    result = subprocess.run(['pdftoppm', '-f', str(page), '-l', str(page), '-r', '180', '-singlefile', '-png', PDF, str(output)], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+    result = subprocess.run(['pdftoppm', '-f', str(page), '-l', str(page), '-r', '300', '-singlefile', '-png', PDF, str(output)], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
     if result.returncode == 0 and output.with_suffix('.png').exists():
         return output.with_suffix('.png')
-    print(f'Retrying page {page} at 150 dpi: {result.stderr.strip()}', flush=True)
-    output150 = RENDER / f'page-{page:03d}-150'
-    subprocess.run(['pdftocairo', '-f', str(page), '-l', str(page), '-r', '150', '-singlefile', '-png', PDF, str(output150)], check=True)
-    return output150.with_suffix('.png')
+    raise RuntimeError(result.stderr.strip())
 
 
 def process_page(page: int) -> dict:
     started = time.time()
-    image = Image.open(render_page(page)).convert('RGB')
-    image = correct_orientation(image, page)
+    big = correct_orientation(Image.open(render_page(page)).convert('RGB'), page)
+    image = big.resize((1489, 2105), Image.LANCZOS)
     image.save(RENDER / f'upright-{page:03d}.png')
     width, height = image.size
     base = {'number': page, 'width': width, 'height': height, 'texts': [], 'images': [], 'rules': [], 'tables': []}
@@ -386,7 +524,9 @@ def process_page(page: int) -> dict:
         base['elapsed'] = round(time.time() - started, 2)
         return base
     rgb = np.array(image)
-    words = ocr_words(image)
+    cleaned, leaders = remove_leaders(big)
+    words = ocr_words(cleaned, 1 / BIG)
+    (WORDS / f'page-{page:03d}.json').write_text(json.dumps({'words': words, 'leaders': leaders}), encoding='utf-8')
     detected_tables = detect_tables(rgb, words)
     initial_boxes = [table['box'] for table in detected_tables]
     screenshots = detect_screenshots(rgb, words, initial_boxes)
@@ -412,7 +552,7 @@ def process_page(page: int) -> dict:
     excluded = screenshots + table_boxes
     base.update({
         'texts': make_texts(rgb, words, excluded), 'images': images,
-        'rules': detect_rules(rgb, excluded), 'tables': tables,
+        'rules': detect_rules(rgb, excluded) + leader_rules(rgb, leaders, excluded), 'tables': tables,
         'elapsed': round(time.time() - started, 2),
     })
     image.close()
@@ -454,7 +594,7 @@ def main() -> int:
     parser.add_argument('--write-final', action='store_true')
     parser.add_argument('--workers', type=int, default=3)
     args = parser.parse_args()
-    for folder in (RENDER, CROPS, TEMP_PAGES, FINAL_PAGES, POINTERS):
+    for folder in (RENDER, CROPS, TEMP_PAGES, WORDS, FINAL_PAGES, POINTERS):
         folder.mkdir(parents=True, exist_ok=True)
     pages = [int(value) for value in args.pages.split(',')] if args.pages else list(range(1, TOTAL + 1))
     if args.write_final:
