@@ -130,7 +130,7 @@ def one(n: int):
         fresh['texts'] = [t for t in fresh['texts'] if t['y'] > 1850 or (n == 3 and t['y'] < 370)]
         fresh['rules'] = [r for r in fresh['rules'] if not r.get('dotted')]
     fresh['rules']=[r for r in fresh['rules'] if r['y'] < 1850]
-    fresh['texts']=[t for t in fresh['texts'] if t['size'] <= 50]
+    fresh['texts']=[t for t in fresh['texts'] if t['size'] <= 50 and t['text'] != 'Public - عام']
     # Each scanned page has a printed page number even when OCR misses it.
     fresh['texts'] = [t for t in fresh['texts'] if not(t['y'] > 1770 and t['x'] < 200)]
     fresh['texts'].append({'x':105,'y':1880,'w':65,'h':24,'text':str(n),'size':22,'color':'#667077','bold':False})
