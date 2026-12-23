@@ -76,6 +76,21 @@ beforeEach(() => {
 afterEach(() => vi.useRealTimers());
 
 describe("typing during a voice call", () => {
+  it("starts every new call with the approved replacement voice", async () => {
+    const call = await openCall();
+    expect(mocks.connect).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        session: expect.objectContaining({
+          audio: { output: { voice: "cedar" } },
+          delegation: { type: "client" },
+          store: false,
+        }),
+      }),
+      expect.anything(),
+    );
+    await call.browser({ type: "session.close" });
+  });
+
   it("speaks the guide's answer to a typed question and sends its page reference", async () => {
     const call = await openCall();
     await call.browser({ type: "app.text", id: "t1", text: "وش شروط Merchant Group Name؟" });
