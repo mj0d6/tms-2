@@ -13,7 +13,7 @@ def matrix_rows(n):
             add('Configuration' if screen == 'Device Type' else '',screen,['List & View'],[{0,1}])
         add('Parameter','Supporting Card Scheme',['Add','Edit','Delete','Approve/Reject'],[{0},{0},{0},{1}])
         add('','Card Group Configuration',['Add','Edit','Delete'],[{0}]*3)
-        add('','EMV Terminal Data',['List & View'],[{0}])
+        add('','EMV Terminal Data',['List & View'],[{0,1}])
         add('','EMV Group Configuration',['Add','Edit','Delete'],[{0}]*3)
         add('','Terminal Parameters',['Add','Edit','Delete','Approve/Reject'],[{0},{0},{0},{1}])
         add('','Parameter View',['View'],[{0,4}])
@@ -21,9 +21,9 @@ def matrix_rows(n):
         add('','Merchant Group',['Add','Edit','Delete','Approve/Reject'],[{0},{0},{0},{1}])
         for screen in ['Merchant','Store']:
             add('',screen,['Add','Edit','Delete','Approve/Reject'],[{0,2},{0,2},{0,2},{1,3}])
-        add('','Department',['Add'],[{0,2}])
+        add('','',['Add'],[{0,2}])
     elif n == 201:
-        add('Onboarding','Department',['Edit','Delete','Approve/Reject'],[{0,2},{0,2},{1,3}])
+        add('','Department',['Edit','Delete','Approve/Reject'],[{0,2},{0,2},{1,3}])
         add('','Terminal',['Add','Edit','Delete','Approve/Reject'],[{0,2,4},{0,2,4},{0,2,4},{1,3}])
         add('','Parameter Mapping',['Merchant Mapping','Store Mapping','Department Mapping','Terminal Mapping'],[{0}]*4)
         add('POS Monitoring','Monitoring Tiles View',['View Terminal Status'],[{0,4}])

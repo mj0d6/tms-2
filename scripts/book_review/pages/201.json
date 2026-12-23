@@ -1,0 +1,2949 @@
+{
+ "replaceTables": [
+  {
+   "x": 114,
+   "y": 213,
+   "w": 1208,
+   "h": 1552,
+   "rows": [
+    [
+     "Category",
+     "Screen",
+     "Action",
+     "Acquirer\nMaker",
+     "Acquirer\nChecker",
+     "Aggregator\nMaker",
+     "Aggregator\nChecker",
+     "MSP"
+    ],
+    [
+     "",
+     "Department",
+     "Edit",
+     "✓",
+     "",
+     "✓",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Delete",
+     "✓",
+     "",
+     "✓",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Approve/Reject",
+     "",
+     "✓",
+     "",
+     "✓",
+     ""
+    ],
+    [
+     "",
+     "Terminal",
+     "Add",
+     "✓",
+     "",
+     "✓",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "Edit",
+     "✓",
+     "",
+     "✓",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "Delete",
+     "✓",
+     "",
+     "✓",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "Approve/Reject",
+     "",
+     "✓",
+     "",
+     "✓",
+     ""
+    ],
+    [
+     "",
+     "Parameter Mapping",
+     "Merchant Mapping",
+     "✓",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Store Mapping",
+     "✓",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Department Mapping",
+     "✓",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "Terminal Mapping",
+     "✓",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "POS Monitoring",
+     "Monitoring Tiles View",
+     "View Terminal Status",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Ticketing Screen List",
+     "View Ticket",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "Update Ticket",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "Close Ticket",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Manual Ticketing Screen",
+     "Open Ticket",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "View Ticket",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "Update Ticket",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "",
+     "Close Ticket",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Fault Monitoring",
+     "View Fault",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "POI Terminal Locator",
+     "View Terminal",
+     "✓",
+     "",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "Reports",
+     "SLM Call",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "SLM Call Violated",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "FLM Call",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "FLM Call Violated",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "POI Transaction",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Reconciliation",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Card Transaction",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Fault Detail",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Active Terminal",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Ticket Ageing",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Battery Status",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Device Status",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Current Status",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Google Map",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Terminal Archive",
+     "Download",
+     "✓",
+     "✓",
+     "✓",
+     "✓",
+     "✓"
+    ],
+    [
+     "",
+     "Incident",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Faulty Terminal",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Application Download",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Current/Pending\nApplication Download",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ]
+   ],
+   "columnWidths": [
+    9.5,
+    22.2,
+    21.1,
+    9,
+    9,
+    11.1,
+    11.1,
+    7
+   ],
+   "rowHeights": [
+    4.123711340206185,
+    2.190721649484536,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.3195876288659796,
+    2.384020618556701,
+    2.384020618556701,
+    2.384020618556701,
+    2.384020618556701,
+    2.3195876288659796,
+    2.384020618556701,
+    2.384020618556701,
+    2.3195876288659796,
+    2.384020618556701,
+    2.3195876288659796,
+    2.384020618556701,
+    2.384020618556701,
+    2.384020618556701,
+    2.3195876288659796,
+    2.384020618556701,
+    2.384020618556701,
+    2.3195876288659796,
+    2.384020618556701,
+    2.384020618556701,
+    4.639175257731959
+   ],
+   "styles": [
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#cae8d8",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#202020",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ]
+   ],
+   "fontSize": 22,
+   "rowSpans": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     11,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     10,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     19,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ]
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "pending"
+ },
+ "pending": [],
+ "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا.",
+ "replaceRules": []
+}

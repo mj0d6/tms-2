@@ -64,6 +64,8 @@ def apply_page(n: int, review: dict) -> int:
     if 'replaceTables' in review and page['tables'] != review['replaceTables']:
         changed += len(page['tables'])
         page['tables'] = review['replaceTables']
+    if 'replaceRules' in review:
+        page['rules'] = review['replaceRules']
     drop = set(review.get('dropTextsMatching', []))
     kept = [text for text in page['texts'] if text['text'] not in drop]
     changed += len(page['texts']) - len(kept)

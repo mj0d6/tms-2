@@ -1,0 +1,251 @@
+{
+ "replaceTables": [
+  {
+   "x": 102,
+   "y": 286,
+   "w": 1205,
+   "h": 173,
+   "rows": [
+    [
+     "Category",
+     "Screen",
+     "Action",
+     "Acquirer\nMaker",
+     "Acquirer\nChecker",
+     "Aggregator\nMaker",
+     "Aggregator\nChecker",
+     "MSP"
+    ],
+    [
+     "",
+     "Key Exchange",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ],
+    [
+     "",
+     "Current/Pending Key\nExchange",
+     "Download",
+     "✓",
+     "✓",
+     "",
+     "",
+     "✓"
+    ]
+   ],
+   "columnWidths": [
+    9.5,
+    22.2,
+    21.1,
+    9,
+    9,
+    11.1,
+    11.1,
+    7
+   ],
+   "rowHeights": [
+    36.99421965317919,
+    20.809248554913296,
+    42.19653179190752
+   ],
+   "styles": [
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#42786f",
+      "color": "#ffffff",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#677278",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#8fc98f",
+      "bold": false,
+      "align": "center"
+     }
+    ]
+   ],
+   "fontSize": 22,
+   "rowSpans": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ]
+  }
+ ],
+ "checks": {
+  "text": "matched",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "pending"
+ },
+ "pending": [],
+ "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا.",
+ "replaceRules": []
+}

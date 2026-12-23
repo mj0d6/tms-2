@@ -82,4 +82,12 @@ describe("Page-by-page conformity ledger", () => {
     expect(cells(204)).toEqual(
       expect.arrayContaining(["TMS II – Create Account", "TMS II – Reset & Delete Account", "Yes", "No"]),
     ));
+  it("preserves the source access checks for EMV Terminal Data and Google Map", () => {
+    const emv = pages[199]?.tables[0]?.rows.find((row) => row[1] === "EMV Terminal Data");
+    const map = pages[200]?.tables[0]?.rows.find((row) => row[1] === "Google Map");
+    expect(emv?.slice(3)).toEqual(["✓", "✓", "", "", ""]);
+    expect(map?.slice(3)).toEqual(["✓", "✓", "", "", "✓"]);
+    expect(pages[199]?.tables[0]?.rows[36]?.[1]).toBe("");
+    expect(pages[200]?.tables[0]?.rows[1]?.[0]).toBe("");
+  });
 });

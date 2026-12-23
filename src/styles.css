@@ -261,6 +261,7 @@ button:focus-visible,input:focus-visible { outline: 2px solid var(--ring); outli
 .book-cell-item { position: relative; padding-left: 4em; }
 .book-cell-dash { position: absolute; left: 2em; }
 .book-matrix td,.book-matrix th { padding: 2px 6px; line-height: 1.25; }
+.book-matrix-check { font-size: 1.6em; line-height: 0; vertical-align: middle; }
 .book-table .book-category-cell { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center !important; }
 .cover-logo { position: absolute; top: 10.9%; right: 8.2%; width: 33%; height: 10%; object-fit: contain; }
 .cover-ribbon { position: absolute; top: 7.5%; left: 4.5%; width: 9.5%; height: 88%; object-fit: fill; }

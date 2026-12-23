@@ -2189,37 +2189,40 @@
   "approved": true
  },
  "200": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
   "pending": [],
-  "approved": false
+  "approved": false,
+  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا."
  },
  "201": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
   "pending": [],
-  "approved": false
+  "approved": false,
+  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا."
  },
  "202": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
   "pending": [],
-  "approved": false
+  "approved": false,
+  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا."
  },
  "203": {
   "corrections": 7,

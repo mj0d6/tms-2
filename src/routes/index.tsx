@@ -60,7 +60,7 @@ function Paper({ data, scale }: { data: BookPage; scale: number }) {
           const rowSpan = table.rowSpans?.[j]?.[k] ?? 1;
           if (rowSpan === 0) return null;
           const style = { background: cellStyle?.background, color: cellStyle?.color, fontWeight: cellStyle?.bold ? 700 : 400, textAlign: cellStyle?.align ?? 'left', verticalAlign: cellStyle?.valign };
-          const content = table.rich ? <RichCell cell={cell} justify={cellStyle?.align === 'justify'} /> : cell;
+          const content = table.rowSpans && cell === '✓' ? <span className="book-matrix-check">✓</span> : table.rich ? <RichCell cell={cell} justify={cellStyle?.align === 'justify'} /> : cell;
           return j === 0 ? <th key={k} style={style}>{content}</th> : <td key={k} rowSpan={rowSpan} style={style} className={table.rowSpans && k === 0 ? 'book-category-cell' : undefined}>{content}</td>;
         })}</tr>)}</tbody></table>)}
       </>}
