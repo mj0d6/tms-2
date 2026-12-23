@@ -80,9 +80,6 @@ def remove_leaders(image: Image.Image) -> tuple[Image.Image, list[tuple[int, int
     count, _, stats, centroids = cv2.connectedComponentsWithStats(binary, 8)
     dots = [(centroids[i][0], centroids[i][1], stats[i]) for i in range(1, count) if stats[i][2] <= 12 and stats[i][3] <= 12 and stats[i][4] >= 3]
     dots.sort(key=lambda d: (round(d[1] / 8), d[0]))
-    runs, current = [], []
-    for dot in sorted(dots, key=lambda d: d[1]):
-        pass
     rows: dict[int, list] = {}
     for dot in dots:
         for key in rows:
@@ -298,7 +295,7 @@ def cell_text(words: list[dict], x0: int, y0: int, x1: int, y1: int) -> tuple[st
     inside = [w for w in words if x0 <= w['x'] + w['w'] / 2 < x1 and y0 <= w['y'] + w['h'] / 2 < y1]
     lines = {}
     for word in inside:
-        lines.setdefault(word['line'], []).append(word)
+        lines.setdefault(tuple(word['line']), []).append(word)
     ordered = sorted(lines.values(), key=lambda line: min(w['y'] for w in line))
     return '\n'.join(' '.join(w['text'] for w in sorted(line, key=lambda w: w['x'])) for line in ordered), inside
 
@@ -398,7 +395,7 @@ def stroke_ratio(rgb: np.ndarray, word: dict) -> float:
 
 
 def segment_metrics(words: list[dict]) -> tuple[float, float]:
-    clean = [w for w in words if not (set(w['text']) & DESCENDERS)]
+    clean = [w for w in words if len(w['text']) > 1 and not (set(w['text']) & DESCENDERS)]
     tall = [w['h'] for w in clean if set(w['text']) & TALL]
     if tall:
         height = float(np.median(tall))
@@ -417,7 +414,7 @@ def make_texts(rgb: np.ndarray, words: list[dict], excluded) -> list[dict]:
         cx, cy = word['x'] + word['w'] / 2, word['y'] + word['h'] / 2
         if cy > page_height - 450 and cx > page_width * 0.7 and word['text'].strip().lower() in {'public', 'عام', '-'}:
             continue
-        if cy > page_height - 220 and not word['text'].strip().isdigit():
+        if cy > page_height - 250 and not word['text'].strip().isdigit():
             continue
         if cy < 60 or word['h'] > 90:
             continue
@@ -425,7 +422,7 @@ def make_texts(rgb: np.ndarray, words: list[dict], excluded) -> list[dict]:
             remaining.append(word)
     lines: dict = {}
     for word in remaining:
-        lines.setdefault(word['line'], []).append(word)
+        lines.setdefault(tuple(word['line']), []).append(word)
     texts = []
     for line in sorted(lines.values(), key=lambda ln: (min(w['y'] for w in ln), min(w['x'] for w in ln))):
         line.sort(key=lambda w: w['x'])
@@ -447,7 +444,7 @@ def make_texts(rgb: np.ndarray, words: list[dict], excluded) -> list[dict]:
             y = min(w['y'] for w in segment)
             y2 = max(w['y'] + w['h'] for w in segment)
             ratios = [stroke_ratio(rgb, w) / size for w in segment]
-            flags = [r > BOLD_THRESHOLD for r in ratios]
+            flags = [r > BOLD_THRESHOLD or size >= 31 for r in ratios]
             for i, word in enumerate(segment):
                 if sum(ch.isalnum() for ch in word['text']) < 3 and len(segment) > 1:
                     neighbours = [flags[j] for j in (i - 1, i + 1) if 0 <= j < len(segment)]
@@ -491,7 +488,7 @@ def make_texts(rgb: np.ndarray, words: list[dict], excluded) -> list[dict]:
     return texts
 
 
-BOLD_THRESHOLD = 0.105
+BOLD_THRESHOLD = 0.137
 BIG = 300 / 180
 
 
@@ -570,6 +567,8 @@ def upload_images(pages: list[dict]) -> None:
         raise RuntimeError(f'Asset upload failed: {result.stdout}\n{result.stderr}')
     for page in pages:
         for image in page['images']:
+            if '_pointer' not in image:
+                continue
             pointer = json.loads(Path(image.pop('_pointer')).read_text(encoding='utf-8'))
             image.pop('_file', None)
             if not pointer.get('url'):

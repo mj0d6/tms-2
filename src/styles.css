@@ -8,6 +8,9 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 400; font-display: swap; src: url("/__l5e/assets-v1/28e88684-cd0e-43c6-b31e-96a434ef59b3/barlow-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-style: normal; font-weight: 700; font-display: swap; src: url("/__l5e/assets-v1/76b527ee-62a6-477a-8408-8489ebe04acb/barlow-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-style: italic; font-weight: 400; font-display: swap; src: url("/__l5e/assets-v1/9721deb6-1835-40f3-918b-b0e44764d982/barlow-400-italic.woff2") format("woff2"); }
 
 @custom-variant dark (&:is(.dark *));
 
@@ -236,18 +239,23 @@ button:focus-visible,input:focus-visible { outline: 2px solid var(--ring); outli
 .page-section { width: var(--paper-width); flex-shrink: 0; scroll-margin-top: 170px; }
 .page-caption { display: flex; justify-content: space-between; align-items: center; margin-bottom: 11px; font-size: 9px; color: var(--muted-foreground); }
 .page-caption>span:last-child { font-size: 8px; letter-spacing: 1px; }
-.paper-wrap { position: relative; background: var(--paper); box-shadow: 0 2px 7px oklch(0.3 0.01 160 / 5%), 0 0 0 1px oklch(0.3 0.01 160 / 5%); scroll-margin-top: 170px; overflow: hidden; content-visibility: auto; contain-intrinsic-size: auto 1123px; }
-.paper { position: absolute; top: 0; left: 0; transform-origin: top left; background: var(--paper); overflow: hidden; font-family: 'Carlito', 'Calibri', sans-serif; }
+.paper-wrap { position: relative; background: var(--paper); box-shadow: 0 2px 7px oklch(0.3 0.01 160 / 5%), 0 0 0 1px oklch(0.3 0.01 160 / 5%); scroll-margin-top: 170px; overflow: hidden; }
+.paper { position: absolute; top: 0; left: 0; transform-origin: top left; background: var(--paper); overflow: hidden; font-family: 'Barlow', 'Calibri', sans-serif; }
 .book-text { position: absolute; line-height: 1; white-space: pre; transform-origin: left center; }
+.book-contents-line { position: absolute; display: flex; align-items: baseline; line-height: 1; white-space: pre; }
+.book-contents-line > span:not(.book-contents-dots) { flex-shrink: 0; }
+.book-contents-dots { flex: 1; min-width: 8px; border-bottom: 3px dotted currentColor; margin: 0 3px; }
 .book-text::selection { background: oklch(0.86 0.045 166); color: var(--foreground); }
 .book-image { position: absolute; object-fit: fill; }
-.book-footer-ornament { position: absolute; left: 0; bottom: 100px; width: 280px; height: 105px; object-fit: fill; }
+.book-footer-ornament { position: absolute; left: 0; bottom: 115px; width: 100%; height: 80px; object-fit: fill; }
 .paper-loading { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; color: var(--muted-foreground); font-size: 12px; }
 .paper-loading button { border: 1px solid var(--border); background: var(--paper); color: var(--primary); border-radius: 5px; padding: 9px 14px; }
 .book-rule { position: absolute; }
 .book-table { position: absolute; border-collapse: collapse; table-layout: fixed; font-size: 25px; color: var(--book-gray); }
 .book-table td,.book-table th { border: 1px solid var(--book-gray); text-align: left; vertical-align: middle; padding: 10px; font-weight: 400; white-space: pre-line; overflow-wrap: anywhere; }
 .book-table th { font-weight: 700; }
+.book-matrix td,.book-matrix th { padding: 2px 6px; line-height: 1.25; }
+.book-table .book-category-cell { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center !important; }
 .cover-logo { position: absolute; top: 10.9%; right: 8.2%; width: 33%; height: 10%; object-fit: contain; }
 .cover-ribbon { position: absolute; top: 7.5%; left: 4.5%; width: 9.5%; height: 88%; object-fit: fill; }
 .cover-title { position: absolute; top: 45.2%; left: 15%; right: 15%; text-align: center; }

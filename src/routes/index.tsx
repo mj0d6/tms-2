@@ -5,7 +5,8 @@ import { contents, COVER_PAGE, PAGE_NUMBERS, TOTAL_PAGES, type BookPage, type Bo
 import { useBookPage } from '@/hooks/use-book-page';
 import logo from '@/assets/book/sama-logo.png.asset.json';
 import ribbon from '@/assets/book/cover-ribbon.png.asset.json';
-import footerOrnament from '@/assets/book/footer-ornament.png.asset.json';
+import footerOrnament from '@/assets/book/footer-full.png.asset.json';
+import { fitTextScale } from '@/lib/book-layout';
 
 export const Route = createFileRoute('/')({
   validateSearch: (search): { q?: string } => typeof search['q'] === 'string' ? { q: search['q'] } : {},
@@ -24,10 +25,12 @@ function PositionedText({ text }: { text: BookText }) {
   useEffect(() => {
     const element = ref.current;
     if (!element) return;
-    const fit = () => { const width = element.scrollWidth; if (width > 0) element.style.transform = `scaleX(${text.w / width})`; };
+    let cancelled = false;
+    const fit = () => { if (!cancelled) element.style.transform = `scaleX(${fitTextScale(text.w, element.scrollWidth)})`; };
     void document.fonts.ready.then(fit);
+    return () => { cancelled = true; };
   }, [text]);
-  return <span ref={ref} className="book-text" style={{ left: text.x, top: text.y, fontSize: text.size, color: text.color, fontWeight: text.bold ? 700 : 400, fontStyle: text.italic ? 'italic' : 'normal' }}>{text.text}</span>;
+  return <span ref={ref} className="book-text" style={{ left: text.x, top: text.y, fontSize: text.size, color: text.color, fontWeight: text.bold ? 700 : 400, fontStyle: text.italic ? 'italic' : 'normal' }}>{text.runs ? text.runs.map((run, i) => <span key={i} style={{ fontWeight: run.bold ? 700 : 400 }}>{run.text}</span>) : text.text}</span>;
 }
 
 function Paper({ data, scale }: { data: BookPage; scale: number }) {
@@ -42,14 +45,17 @@ function Paper({ data, scale }: { data: BookPage; scale: number }) {
         <div className="cover-title"><h1>TMS2 User Guide</h1><p>External User Version</p><span>V1.0</span></div>
         <span className="cover-public">Public - عام</span>
       </> : <>
-        <img className="book-footer-ornament" src={footerOrnament.url} alt="" loading="lazy" decoding="async" width={280} height={105} />
-        {data.rules.map((rule, i) => <div key={`r${i}`} className="book-rule" style={{ left: rule.x, top: rule.y, width: rule.w, height: rule.h, background: rule.color }} />)}
+        <img className="book-footer-ornament" src={footerOrnament.url} alt="" loading="lazy" decoding="async" width={1489} height={80} />
+        {data.rules.map((rule, i) => <div key={`r${i}`} className="book-rule" style={{ left: rule.x, top: rule.y, width: rule.w, height: rule.h, ...(rule.dotted ? { borderBottom: `${rule.h}px dotted ${rule.color}` } : { background: rule.color }) }} />)}
         {data.images.map((image, i) => <img key={`i${i}`} src={image.url} alt={image.alt} loading="lazy" decoding="async" width={Math.round(image.w)} height={Math.round(image.h)} className="book-image" style={{ left: image.x, top: image.y, width: image.w, height: image.h }} />)}
         {data.texts.map((text, i) => <PositionedText key={`t${i}`} text={text} />)}
-        {data.tables.map((table, i) => <table key={`table${i}`} className="book-table" style={{ left: table.x, top: table.y, width: table.w, height: table.h, fontSize: table.fontSize ?? 25 }}><colgroup>{table.columnWidths.map((w, k) => <col key={k} style={{ width: `${w}%` }} />)}</colgroup><tbody>{table.rows.map((row, j) => <tr key={j} style={{ height: `${table.rowHeights?.[j] ?? 100 / table.rows.length}%` }}>{row.map((cell, k) => {
+        {data.contentsLines?.map((line, i) => <div key={`c${i}`} className="book-contents-line" style={{ left: line.x, top: line.y, width: line.w, fontSize: line.size, color: line.color, fontWeight: line.bold ? 700 : 400 }}><span style={{ width: line.titleX - line.x }}>{line.number}</span><span>{line.title}</span><span className="book-contents-dots" /><span>{line.page}</span></div>)}
+        {data.tables.map((table, i) => <table key={`table${i}`} className={`book-table ${table.rowSpans ? 'book-matrix' : ''}`} style={{ left: table.x, top: table.y, width: table.w, height: table.h, fontSize: table.fontSize ?? 25 }}><colgroup>{table.columnWidths.map((w, k) => <col key={k} style={{ width: `${w}%` }} />)}</colgroup><tbody>{table.rows.map((row, j) => <tr key={j} style={{ height: `${table.rowHeights?.[j] ?? 100 / table.rows.length}%` }}>{row.map((cell, k) => {
           const cellStyle = table.styles?.[j]?.[k];
+          const rowSpan = table.rowSpans?.[j]?.[k] ?? 1;
+          if (rowSpan === 0) return null;
           const style = { background: cellStyle?.background, color: cellStyle?.color, fontWeight: cellStyle?.bold ? 700 : 400, textAlign: cellStyle?.align ?? 'left' };
-          return j === 0 ? <th key={k} style={style}>{cell}</th> : <td key={k} style={style}>{cell}</td>;
+          return j === 0 ? <th key={k} style={style}>{cell}</th> : <td key={k} rowSpan={rowSpan} style={style} className={table.rowSpans && k === 0 ? 'book-category-cell' : undefined}>{cell}</td>;
         })}</tr>)}</tbody></table>)}
       </>}
     </div>
@@ -76,6 +82,7 @@ function BookReader() {
   const setFilter = (value: string) => { void navigate({ to: '.', search: value ? { q: value } : {}, replace: true }); };
   const [current, setCurrent] = useState(1);
   const [pageInput, setPageInput] = useState('1');
+  const pageInputRef = useRef<HTMLInputElement>(null);
   const [zoom, setZoom] = useState(100);
   const [availableWidth, setAvailableWidth] = useState(850);
   const [hydrated, setHydrated] = useState(false);
@@ -85,6 +92,9 @@ function BookReader() {
 
   useEffect(() => { setHydrated(true); if (window.innerWidth >= 1024) setSidebar(true); }, []);
   useEffect(() => {
+    if (document.activeElement !== pageInputRef.current) setPageInput(String(current));
+  }, [current]);
+  useEffect(() => {
     const element = stage.current;
     if (!element) return;
     const observer = new ResizeObserver(([entry]) => { if (entry) setAvailableWidth(entry.contentRect.width); });
@@ -92,20 +102,31 @@ function BookReader() {
     return () => observer.disconnect();
   }, []);
   useEffect(() => {
-    const observer = new IntersectionObserver((entries) => {
-      for (const entry of entries) if (entry.isIntersecting) {
-        const n = Number((entry.target as HTMLElement).dataset['page']);
-        if (n) setCurrent(n);
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const headerBottom = window.innerWidth < 768 ? 148 : 170;
+      const focusLine = headerBottom + 32;
+      let best = 1;
+      for (const element of document.querySelectorAll<HTMLElement>('[data-page]')) {
+        const bounds = element.getBoundingClientRect();
+        if (bounds.top <= focusLine) best = Number(element.dataset['page']) || best;
+        if (bounds.bottom > focusLine) break;
       }
-    }, { rootMargin: '-130px 0px -55% 0px', threshold: 0 });
-    document.querySelectorAll('[data-page]').forEach((element) => observer.observe(element));
-    return () => observer.disconnect();
+      if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) best = TOTAL_PAGES;
+      setCurrent(best);
+    };
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    update();
+    return () => { window.removeEventListener('scroll', onScroll); cancelAnimationFrame(frame); };
   }, [scale]);
 
   const goTo = (number: number) => {
     const n = Math.max(1, Math.min(TOTAL_PAGES, Math.round(number)));
     if (!Number.isFinite(n)) return;
-    document.getElementById(`page-${n}`)?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    const section = document.getElementById(`page-${n}`);
+    if (section) window.scrollTo({ top: window.scrollY + section.getBoundingClientRect().top - (window.innerWidth < 768 ? 148 : 170), behavior: 'instant' });
     setCurrent(n); setPageInput(String(n));
     if (window.innerWidth < 1024) setSidebar(false);
   };
@@ -117,7 +138,7 @@ function BookReader() {
     </header>
     <div className="reader-toolbar">
       <div className="toolbar-start"><button className={`tool-button contents-toggle ${sidebar ? 'selected' : ''}`} onClick={() => setSidebar(!sidebar)} aria-label="عرض الفهرس" aria-expanded={sidebar}><List size={18} /><span>الفهرس</span></button><span className="toolbar-line" /><span className="reading-mode"><ChevronsUpDown size={15} /> قراءة متتابعة</span></div>
-      <div className="toolbar-end"><div className="zoom-controls"><button className="icon-button" aria-label="تصغير الصفحة" disabled={zoom <= 75} onClick={() => setZoom(Math.max(75, zoom - 25))}><Minus size={16} /></button><button className="zoom-reset" aria-label="إعادة ضبط التكبير" onClick={() => setZoom(100)}>{zoom}%</button><button className="icon-button" aria-label="تكبير الصفحة" disabled={zoom >= 200} onClick={() => setZoom(Math.min(200, zoom + 25))}><Plus size={16} /></button></div><span className="toolbar-line" /><form className="page-navigation" onSubmit={(event) => { event.preventDefault(); goTo(Number(pageInput)); }}><label htmlFor="page-number">صفحة</label><input id="page-number" aria-label="رقم الصفحة" type="number" min="1" max={TOTAL_PAGES} value={pageInput} onChange={(event) => setPageInput(event.target.value)} onBlur={() => { if (!pageInput) setPageInput(String(current)); }} /><span className="page-total">/ {TOTAL_PAGES}</span><button type="button" className="icon-button jump-button" aria-label="الانتقال إلى الصفحة" onClick={() => goTo(Number(pageInput))}><ArrowDown size={15} /></button></form></div>
+      <div className="toolbar-end"><div className="zoom-controls"><button className="icon-button" aria-label="تصغير الصفحة" disabled={zoom <= 75} onClick={() => setZoom(Math.max(75, zoom - 25))}><Minus size={16} /></button><button className="zoom-reset" aria-label="إعادة ضبط التكبير" onClick={() => setZoom(100)}>{zoom}%</button><button className="icon-button" aria-label="تكبير الصفحة" disabled={zoom >= 200} onClick={() => setZoom(Math.min(200, zoom + 25))}><Plus size={16} /></button></div><span className="toolbar-line" /><form className="page-navigation" onSubmit={(event) => { event.preventDefault(); goTo(Number(pageInput)); }}><label htmlFor="page-number">صفحة</label><input ref={pageInputRef} id="page-number" aria-label="رقم الصفحة" type="number" min="1" max={TOTAL_PAGES} value={pageInput} onChange={(event) => setPageInput(event.target.value)} onBlur={() => { if (!pageInput) setPageInput(String(current)); }} /><span className="page-total">/ {TOTAL_PAGES}</span><button type="button" className="icon-button jump-button" aria-label="الانتقال إلى الصفحة" onClick={() => goTo(Number(pageInput))}><ArrowDown size={15} /></button></form></div>
     </div>
     {sidebar && <><button className="sidebar-backdrop" aria-label="إغلاق الفهرس" onClick={() => setSidebar(false)} /><aside className="reader-sidebar" aria-label="فهرس الكتاب">
       <div className="sidebar-heading"><span>محتويات الكتاب</span><button className="icon-button" aria-label="إخفاء الفهرس" onClick={() => setSidebar(false)}><PanelLeftClose size={17} /></button></div>

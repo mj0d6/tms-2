@@ -7,6 +7,15 @@ const directory = resolve(process.cwd(), 'public/book/pages');
 const pages = PAGE_NUMBERS.map((number) => JSON.parse(readFileSync(resolve(directory, `page-${String(number).padStart(3, '0')}.json`), 'utf8')) as BookPage);
 
 describe('Complete original book', () => {
+  it('keeps all five original contents pages with readable titles and page numbers', () => {
+    expect(pages.slice(2, 7).map((p) => p.contentsLines?.length)).toEqual([28, 30, 30, 30, 14]);
+    const lines = pages.slice(2, 7).flatMap((p) => p.contentsLines ?? []);
+    expect(lines.find((line) => line.number === '3.3')?.title).toBe('Search, Filter & Sort');
+    expect(lines.find((line) => line.number === '7.3.1')).toMatchObject({ title: 'List & View EMV Terminal Data', page: 51 });
+    expect(lines.find((line) => line.number === '8.2.3')).toMatchObject({ title: 'Delete Merchant Group', page: 77 });
+    expect(lines.find((line) => line.number === 'C.')).toMatchObject({ title: 'User Access Form & Standards', page: 203 });
+  });
+
   it('preserves all 204 pages in their original order', () => {
     expect(readdirSync(directory).filter((name) => name.endsWith('.json'))).toHaveLength(204);
     expect(pages.map((page) => page.number)).toEqual(Array.from({ length: 204 }, (_, index) => index + 1));

@@ -1,9 +1,11 @@
 export interface BookText {
   x: number; y: number; w: number; h: number; text: string;
   size: number; color: string; bold: boolean; italic?: boolean;
+  runs?: { text: string; bold: boolean }[];
 }
 export interface BookImage { x: number; y: number; w: number; h: number; url: string; alt: string }
-export interface BookRule { x: number; y: number; w: number; h: number; color: string }
+export interface BookRule { x: number; y: number; w: number; h: number; color: string; dotted?: boolean }
+export interface BookContentsLine { x: number; y: number; w: number; titleX: number; number: string; title: string; page: number; bold: boolean; size: number; color: string }
 export interface BookTableCellStyle {
   background: string;
   color: string;
@@ -13,8 +15,9 @@ export interface BookTableCellStyle {
 export interface BookTable {
   x: number; y: number; w: number; h: number; rows: string[][]; columnWidths: number[];
   rowHeights?: number[]; styles?: BookTableCellStyle[][]; fontSize?: number;
+  rowSpans?: number[][];
 }
-export interface BookPage { number: number; width: number; height: number; texts: BookText[]; images: BookImage[]; rules: BookRule[]; tables: BookTable[] }
+export interface BookPage { number: number; width: number; height: number; texts: BookText[]; images: BookImage[]; rules: BookRule[]; tables: BookTable[]; contentsLines?: BookContentsLine[] }
 export const TOTAL_PAGES = 204;
 export const PAGE_NUMBERS = Array.from({ length: TOTAL_PAGES }, (_, index) => index + 1);
 export const COVER_PAGE: BookPage = { number: 1, width: 1489, height: 2105, texts: [], images: [], rules: [], tables: [] };
