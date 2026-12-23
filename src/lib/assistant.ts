@@ -1,5 +1,7 @@
 export const NO_ANSWER =
   "هذه المعلومة غير واردة في دليل نظام TMS2 المرفق، وأقدر أساعدك فقط في الإجراءات والتفاصيل الموجودة داخل الدليل";
+/** Longest question that can be typed during a voice call. */
+export const MAX_VOICE_TEXT = 4000;
 export interface Citation {
   id: string;
   source: string;

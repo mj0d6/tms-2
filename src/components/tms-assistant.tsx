@@ -15,7 +15,7 @@ import {
 } from "@/components/ai-elements/prompt-input";
 import { Shimmer } from "@/components/ai-elements/shimmer";
 import { useLiveVoice } from "@/hooks/use-live-voice";
-import type { Citation, ChatTurn } from "@/lib/assistant";
+import { MAX_VOICE_TEXT, type Citation, type ChatTurn } from "@/lib/assistant";
 interface Turn extends ChatTurn {
   id: string;
   parts: { type: "text"; text: string }[];
@@ -32,15 +32,33 @@ export function TmsAssistant({ goTo }: { goTo: (page: number) => void }) {
     [status, setStatus] = useState("أراجع الدليل"),
     [sources, setSources] = useState<{ sources: number; pages: number } | null>(null),
     [draft, setDraft] = useState(""),
-    [stopped, setStopped] = useState(false);
+    [stopped, setStopped] = useState(false),
+    [reviewing, setReviewing] = useState(false);
   const input = useRef<HTMLTextAreaElement>(null),
     currentRequest = useRef<AbortController | null>(null),
     voiceBatch = useRef(0);
   const call = useLiveVoice({
     history: messages.map(({ role, text }) => ({ role, text })),
     onEvent: (event) => {
-      if (event.type === "app.delegation.pending") setStatus("أراجع الدليل");
-      if (event.type === "app.knowledge.sources" && Array.isArray(event["sources"])) {
+      if (event.type === "app.delegation.pending") {
+        setStatus("أراجع الدليل");
+        setReviewing(true);
+      }
+      if (["app.knowledge.sources", "app.stopping", "app.closed"].includes(event.type))
+        setReviewing(false);
+      if (event.type === "app.text.error") {
+        const rejected = messages.find((message) => message.id === event["id"]);
+        if (rejected) {
+          setMessages((prev) => prev.filter((message) => message.id !== rejected.id));
+          setDraft((current) => current || rejected.text);
+        }
+        setError("ما وصل سؤالك للمكالمة. راجعه وأرسله مرة ثانية.");
+      }
+      if (
+        event.type === "app.knowledge.sources" &&
+        Array.isArray(event["sources"]) &&
+        event["sources"].length
+      ) {
         const citations = event["sources"] as Citation[];
         setMessages((prev) => [
           ...prev,
@@ -78,7 +96,13 @@ export function TmsAssistant({ goTo }: { goTo: (page: number) => void }) {
               break;
             }
           }
-          if (i >= 0) {
+          // Speech that continues past a typed question or its references moves below them,
+          // but only once the current sentence is finished.
+          const movesDown =
+            i >= 0 &&
+            prev.slice(i + 1).some((x) => x.sources || !x.voice) &&
+            /[.!?؟]\s*$/.test(prev[i]!.text);
+          if (i >= 0 && !movesDown) {
             const next = [...prev],
               old = next[i]!;
             const text = old.text + delta;
@@ -107,6 +131,8 @@ export function TmsAssistant({ goTo }: { goTo: (page: number) => void }) {
     },
   });
   const active = ["connecting", "connected", "stopping"].includes(call.status);
+  const inCall = call.status === "connected";
+  const locked = busy || (active && !inCall);
   useEffect(() => {
     if (open) {
       void fetch("/api/assistant")
@@ -119,8 +145,25 @@ export function TmsAssistant({ goTo }: { goTo: (page: number) => void }) {
     }
   }, [open]);
   useEffect(() => () => currentRequest.current?.abort(), []);
+  function sendToCall(text: string) {
+    input.current?.focus();
+    if (text.trim().length > MAX_VOICE_TEXT) {
+      setError(`السؤال طويل على المكالمة. اختصره إلى ${MAX_VOICE_TEXT} حرف أو أقل.`);
+      return;
+    }
+    const id = crypto.randomUUID();
+    if (!call.sendText(id, text)) {
+      setDraft(text);
+      setError("ما وصل سؤالك للمكالمة. راجعه وأرسله مرة ثانية.");
+      return;
+    }
+    setError("");
+    setDraft("");
+    setMessages((prev) => [...prev, { id, role: "user", text, parts: [{ type: "text", text }] }]);
+  }
   async function send(text: string) {
-    if (!text.trim() || busy || active) return;
+    if (!text.trim() || locked) return;
+    if (inCall) return sendToCall(text);
     setBusy(true);
     setStopped(false);
     setError("");
@@ -250,7 +293,7 @@ export function TmsAssistant({ goTo }: { goTo: (page: number) => void }) {
                     "هل Parameter Mapping يحتاج موافقة؟",
                     "وش شروط Merchant Group Name؟",
                   ].map((text) => (
-                    <button key={text} disabled={busy || active} onClick={() => void send(text)}>
+                    <button key={text} disabled={locked} onClick={() => void send(text)}>
                       {text}
                       <ArrowUpRight size={15} />
                     </button>
@@ -291,7 +334,7 @@ export function TmsAssistant({ goTo }: { goTo: (page: number) => void }) {
                 )}
               </Message>
             ))}
-            {busy && !stopped && <Shimmer>{status}</Shimmer>}
+            {((busy && !stopped) || reviewing) && <Shimmer>{status}</Shimmer>}
           </ConversationContent>
           <ConversationScrollButton aria-label="آخر الرسائل" />
         </Conversation>
@@ -352,17 +395,17 @@ export function TmsAssistant({ goTo }: { goTo: (page: number) => void }) {
             <PromptInputTextarea
               ref={input}
               aria-label="اكتب سؤالك عن TMS2"
-              placeholder={active ? "أنه المكالمة للانتقال إلى الكتابة" : "اكتب سؤالك عن TMS2…"}
+              placeholder={inCall ? "اكتب سؤالك، والرد بالصوت…" : "اكتب سؤالك عن TMS2…"}
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
-              disabled={busy || active}
+              disabled={locked}
             />
             <PromptInputFooter>
               <small>الإجابة من المصادر المعتمدة فقط</small>
               <PromptInputSubmit
                 status={busy && !stopped ? "submitted" : "ready"}
                 onStop={stopText}
-                disabled={active || (busy && stopped) || (!busy && !draft.trim())}
+                disabled={(active && !inCall) || (busy && stopped) || (!busy && !draft.trim())}
                 aria-label={busy ? "إيقاف انتظار الرد" : "إرسال السؤال"}
               />
             </PromptInputFooter>

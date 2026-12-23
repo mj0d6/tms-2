@@ -124,7 +124,12 @@ export function useLiveVoice(
     void controller.current?.resumePlayback();
   }, []);
 
-  return { ...call, audioRef, start, stop, setMuted, resumePlayback };
+  const sendText = useCallback(
+    (id: string, text: string) => controller.current?.sendText(id, text) ?? false,
+    [],
+  );
+
+  return { ...call, audioRef, start, stop, setMuted, sendText, resumePlayback };
 }
 
 type LiveOptions = {
@@ -204,6 +209,16 @@ function createLiveVoice(options: LiveOptions) {
       track.enabled = !muted;
     });
     return true;
+  }
+
+  function sendText(id: string, text: string) {
+    if (state !== "active" || socket?.readyState !== WebSocket.OPEN) return false;
+    try {
+      send({ type: "app.text", id, text });
+      return true;
+    } catch {
+      return false;
+    }
   }
 
   async function resumePlayback() {
@@ -414,5 +429,5 @@ function createLiveVoice(options: LiveOptions) {
     }
   }
 
-  return { start, stop, setMuted, resumePlayback };
+  return { start, stop, setMuted, sendText, resumePlayback };
 }
