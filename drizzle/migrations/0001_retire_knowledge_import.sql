@@ -1,0 +1,1 @@
+COMMENT ON TABLE public.knowledge_import IS 'DEPRECATED: completed initial knowledge import; application reads knowledge_chunks only';

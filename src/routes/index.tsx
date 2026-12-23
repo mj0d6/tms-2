@@ -7,6 +7,7 @@ import logo from '@/assets/book/sama-logo.png.asset.json';
 import ribbon from '@/assets/book/cover-ribbon.png.asset.json';
 import footerOrnament from '@/assets/book/footer-full.png.asset.json';
 import { fitTextScale } from '@/lib/book-layout';
+import { TmsAssistant } from '@/components/tms-assistant';
 
 export const Route = createFileRoute('/')({
   validateSearch: (search): { q?: string } => typeof search['q'] === 'string' ? { q: search['q'] } : {},
@@ -150,6 +151,7 @@ function BookReader() {
       </nav><div className="sidebar-footer"><span className="verified-dot"><Check size={11} /></span><span>٢٠٤ صفحات · الإصدار ١.٠</span></div>
     </aside></>}
     <main ref={stage} className="reading-stage"><div className="book-intro"><div className="book-breadcrumb"><span>الدليل</span><ChevronRight size={12} /><span>{current === 1 ? 'الغلاف' : active?.title ?? 'محتويات الكتاب'}</span></div><div className="document-status"><span /> External User Version</div></div><div className="book-pages" style={{ '--paper-width': `${794 * scale}px` } as CSSProperties}>{PAGE_NUMBERS.map((number) => <PageSection key={number} number={number} scale={scale} />)}</div><div className="end-of-book"><BookOpen size={22} /><span>نهاية الكتاب</span><button onClick={() => goTo(1)}>العودة إلى البداية <ArrowUp size={14} /></button></div></main>
+    <TmsAssistant goTo={goTo} />
     <footer className="reader-status"><div><span className="status-dot" /><span>{hydrated ? 'وضع القراءة' : 'الكتاب الإلكتروني'}</span><span className="status-divider">·</span><span>TMS2 User Guide</span></div><div><span className="footer-progress">{Math.round(current / TOTAL_PAGES * 100)}%</span><span>صفحة {current} من {TOTAL_PAGES}</span><button aria-label="العودة إلى أعلى الكتاب" onClick={() => goTo(1)}><ArrowUp size={15} /></button></div></footer>
   </div>;
 }

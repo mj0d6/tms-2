@@ -312,3 +312,36 @@ button:focus-visible,input:focus-visible { outline: 2px solid var(--ring); outli
   .reader-status>div:first-child>span:last-child,.status-divider { display: none; }
 }
 @media print { .reader-header,.reader-toolbar,.reader-sidebar,.reader-status,.book-intro,.page-caption,.end-of-book { display: none; } .reading-stage,.with-sidebar .reading-stage { padding: 0; margin: 0; } .book-pages { display: block; padding: 0; } .page-section { break-after: page; } .paper-wrap { box-shadow: none; content-visibility: visible; } }
+
+/* The assistant is an overlay: book geometry and scroll remain unchanged. */
+.assistant-launch { position:fixed; bottom:58px; right:24px; z-index:55; display:flex; align-items:center; gap:10px; background:var(--primary); color:var(--primary-foreground); border:1px solid var(--border); border-radius:30px; padding:14px 22px; box-shadow:0 8px 28px color-mix(in oklch,var(--foreground) 16%,transparent); font-weight:600; cursor:pointer; }
+.assistant-panel { position:fixed; z-index:70; top:20px; bottom:48px; right:20px; width:440px; max-width:calc(100vw - 40px); display:flex; flex-direction:column; min-height:0; background:var(--background); color:var(--foreground); border:1px solid var(--border); border-radius:20px; box-shadow:0 12px 64px color-mix(in oklch,var(--foreground) 20%,transparent); overflow:hidden; }
+.assistant-panel[hidden] { display:none; }
+.assistant-heading { display:flex; align-items:center; gap:12px; padding:20px; border-bottom:1px solid var(--border); }
+.assistant-heading > div:nth-child(2) { flex:1; min-width:0; }
+.assistant-heading strong { font-size:18px; }
+.assistant-heading p { font-size:12px; color:var(--muted-foreground); margin-top:5px; }
+.assistant-avatar,.assistant-welcome-icon { display:inline-flex; align-items:center; justify-content:center; background:var(--secondary); color:var(--primary); border-radius:15px; width:48px; height:48px; flex-shrink:0; }
+.assistant-notice { font-size:11px; text-align:center; background:var(--muted); padding:9px; color:var(--muted-foreground); }
+.assistant-knowledge { display:flex; align-items:center; justify-content:center; gap:8px; padding:10px; font-size:11px; color:var(--primary); }
+.assistant-conversation { min-height:0; flex:1; }
+.assistant-messages { gap:24px; padding:20px; }
+.assistant-welcome { text-align:center; padding:22px 2px; }
+.assistant-welcome-icon { width:64px;height:64px;border-radius:22px;margin-bottom:18px; }
+.assistant-welcome h2 { font-size:22px;font-weight:650; }
+.assistant-welcome p { font-size:14px;line-height:1.9;color:var(--muted-foreground);margin:12px 0 22px; }
+.assistant-welcome button { display:flex;align-items:center;justify-content:space-between;width:100%;text-align:right;padding:13px 12px;border:1px solid var(--border);border-radius:12px;margin-top:8px;font-size:13px;background:var(--card);cursor:pointer;gap:8px; }
+.assistant-welcome small { display:block;font-size:11px;line-height:1.8;color:var(--muted-foreground);margin-top:18px; }
+.assistant-message small { color:var(--muted-foreground); font-size:10px; }
+.assistant-message p { line-height:1.9; }
+.assistant-citations { display:flex;flex-wrap:wrap;gap:6px; }
+.assistant-citations button { display:flex;gap:6px;align-items:center;color:var(--primary);background:var(--secondary);border:1px solid var(--border);padding:7px 9px;border-radius:8px;font-size:11px;cursor:pointer; }
+.assistant-call { display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid var(--border); }
+.assistant-call audio { width:100%;height:32px; }
+.inactive-audio { position:absolute;width:1px!important;height:1px!important;opacity:0;pointer-events:none; }
+.assistant-call > span { font-size:12px;flex:1; }
+.assistant-error { padding:8px 16px;color:var(--destructive);font-size:12px;line-height:1.7; }
+.assistant-composer { padding:0 16px 8px; }
+.assistant-composer small { font-size:10px;color:var(--muted-foreground); }
+.assistant-disclaimer { color:var(--muted-foreground);font-size:9px;text-align:center;padding:0 10px 12px; }
+@media(max-width:767px) { .assistant-panel { top:8px;bottom:8px;right:8px;max-width:calc(100vw - 16px);width:100%;border-radius:16px; } .assistant-launch { bottom:52px;right:12px;padding:12px 16px;font-size:13px; } .assistant-heading {padding:14px;} .assistant-messages {padding:16px;} }

@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798050476032,
+      "tag": "0000_tms2_knowledge",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798050726270,
+      "tag": "0001_retire_knowledge_import",
+      "breakpoints": true
+    }
+  ]
+}
