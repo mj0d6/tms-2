@@ -1,0 +1,111 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory/\nOptional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Arabic Receipt 1",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 50",
+     "Arabic Receipt 1"
+    ],
+    [
+     "Arabic Receipt 2",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 50",
+     "Arabic Receipt 2"
+    ],
+    [
+     "Transaction Currency\nExponent",
+     "O",
+     "Numeric characters\nwith length less than\nor equal to 2",
+     "Transaction Currency Exponent"
+    ],
+    [
+     "Currency Symbol\nArabic",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 4",
+     "Currency Symbol Arabic"
+    ],
+    [
+     "Currency Symbol\nEnglish (ALPHA)",
+     "O",
+     "Alphanumeric\ncharacters with\nlength less than or\nequal to 3",
+     "Currency Symbol English"
+    ],
+    [
+     "Retailer Language\nIndicator",
+     "O",
+     "Numeric characters\nwith length less than\nor equal to 1",
+     "Retailer Language Indicator (Default 2)"
+    ],
+    [
+     "Reconciliation Time",
+     "M",
+     "Numeric with length\n4",
+     "Reconciliation Time (HHMM) value specify the terminal reconciliation\ntime during the day.\n\n<b>HHMM</b>: First 2-digit hours and should not exceed 23hrs, second 2-digit\nminutes and should not exceed 59mins."
+    ],
+    [
+     "Retailer Name Arabic",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 50",
+     "The retailer's <b>name in Arabic</b>."
+    ],
+    [
+     "Retailer Address 1\nArabic",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 50",
+     "The retailer's address 1 in Arabic."
+    ],
+    [
+     "Retailer Address 2\nArabic",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 50",
+     "The retailer's address 2 in Arabic."
+    ],
+    [
+     "Retailer Address 2\nEnglish",
+     "O",
+     "Alphanumeric with\nlength 3-32",
+     "The retailer's address 1 in English."
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#272727",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 214,
+   "h": 1528,
+   "rowHeights": [
+    5.955,
+    7.919,
+    7.984,
+    7.984,
+    7.984,
+    9.948,
+    7.984,
+    14.398,
+    7.984,
+    7.919,
+    7.984,
+    5.955
+   ]
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory/\nOptional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "",
+     "",
+     "",
+     "<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Minimum Card Holders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>minimum number of card holder</b> allowed if the amount to be split\nusing the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Maximum Card\nHolders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>maximum number of card holder</b> allowed if the amount to be\nsplit using the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "valign": {
+    "1": [
+     "middle",
+     "middle",
+     "middle",
+     "bottom"
+    ]
+   },
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 283,
+   "h": 671,
+   "rowHeights": [
+    13.711,
+    20.715,
+    32.787,
+    32.787
+   ]
+  }
+ }
+}

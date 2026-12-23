@@ -1,0 +1,133 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory/\nOptional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "",
+     "",
+     "Drop-down",
+     "- <b>If the Retailer ID is Inherited</b>: The field is read-only and the MCC\n  value will be inherited from the merchant.\n~1\n- <b>If a new Retailer ID</b>: The user can either use the same merchant\n  populated MCC or select a new value."
+    ],
+    [
+     "MSP Vendor",
+     "M",
+     "Drop-down",
+     "The <b>MSP</b> of the store. The list of MSP will be based on the selected bank\nand merchant. The store can be linked to one or more MSP."
+    ],
+    [
+     "Store ID",
+     "M",
+     "Numeric with length\n4",
+     "The <b>unique ID for the store within the merchant</b>. This ID will be required\nlater to be used for the <b>batch upload</b> and <b>search</b>.\n\n<i>*This ID is not unique across the system, but within the same merchant.</i>"
+    ],
+    [
+     "Store Name",
+     "M",
+     "Alphanumeric with\nlength 3 - 35",
+     "The <b>name</b> of the store."
+    ],
+    [
+     "Store Address",
+     "M",
+     "Alphanumeric and\n@#,./- characters\nwith length less than\n150",
+     "The <b>address</b> of the store. The configured address value is set at this level\nonly and will be cascaded to the associated department and terminal."
+    ],
+    [
+     "Store Mobile Number",
+     "M",
+     "Phone Number\nformat",
+     "The <b>contact number</b> of the store."
+    ],
+    [
+     "Store Email ID",
+     "M",
+     "Email format",
+     "The <b>email</b> of the store."
+    ],
+    [
+     "Country Name",
+     "M",
+     "Drop-down",
+     "The <b>country</b> of the store."
+    ],
+    [
+     "Region Name",
+     "M",
+     "Drop-down",
+     "The <b>region</b> of the store. The list of regions will be based on the selected\ncountry."
+    ],
+    [
+     "City Name",
+     "M",
+     "Drop-down",
+     "The <b>city</b> of the store. The list of cities will be based on the selected region."
+    ],
+    [
+     "Activation Status",
+     "M",
+     "Drop-down",
+     "This field is to capture the <b>activation status</b> of the store.\n- <b>Active</b>: Active store.\n- <b>Inactive</b>: Inactive store and all of the cascaded records."
+    ],
+    [
+     "English Receipt 1",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt 1"
+    ],
+    [
+     "English Receipt 2",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt 2"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "valign": {
+    "1": [
+     "middle",
+     "middle",
+     "top",
+     "top"
+    ]
+   },
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 286,
+   "h": 1490,
+   "rowHeights": [
+    6.174,
+    12.282,
+    6.174,
+    12.752,
+    6.174,
+    10.201,
+    6.174,
+    4.027,
+    4.094,
+    6.107,
+    4.094,
+    9.463,
+    6.107,
+    6.174
+   ]
+  }
+ }
+}

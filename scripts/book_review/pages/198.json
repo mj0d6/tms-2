@@ -1,0 +1,118 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Terminal Type",
+     "M",
+     "Drop-down",
+     "The type (Integrated POS, Mobile POS, NOMAD POS, Standalone POS, Soft\nPOS) of the terminal."
+    ],
+    [
+     "Activation Status",
+     "M",
+     "Drop-down",
+     "The <b>activation status</b> of the terminal. Inactive terminal will not be able to\nperform any transaction."
+    ],
+    [
+     "Suspend reason",
+     "C",
+     "Drop-down",
+     "The suspend/inactivation reason of the terminal.\n\n<i>*This field will be present and mandatory in case the Activation Status\nfield selection was “Inactive”.</i>"
+    ],
+    [
+     "English Receipt\nHeader 1",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt Header 1"
+    ],
+    [
+     "English Receipt\nHeader 2",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt Header 2"
+    ],
+    [
+     "Arabic Receipt Header\n1",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 50",
+     "Arabic Receipt 1"
+    ],
+    [
+     "Arabic Receipt Header\n2",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 50",
+     "Arabic Receipt 2"
+    ],
+    [
+     "Transaction Currency\nExponent",
+     "O",
+     "Numeric characters\nwith length less than\nor equal to 2",
+     "Transaction Currency Exponent"
+    ],
+    [
+     "Currency Symbol\nArabic",
+     "O",
+     "Arabic characters\nwith length less than\nor equal 4",
+     "Currency Symbol Arabic"
+    ],
+    [
+     "Currency Symbol\nEnglish (ALPHA)",
+     "O",
+     "Alphanumeric\ncharacters with\nlength less than or\nequal to 3",
+     "Currency Symbol English"
+    ],
+    [
+     "Retailer Language\nIndicator",
+     "O",
+     "Numeric characters\nwith length less than\nor equal to 1",
+     "Retailer Language Indicator (Default 2)"
+    ],
+    [
+     "Terminal Currency\nCode",
+     "M",
+     "Drop-down",
+     "Terminal Currency Code."
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 283,
+   "h": 1503,
+   "rowHeights": [
+    6.121,
+    6.055,
+    6.055,
+    12.708,
+    6.055,
+    6.055,
+    8.117,
+    8.184,
+    8.117,
+    8.117,
+    10.18,
+    8.117,
+    6.121
+   ]
+  }
+ }
+}

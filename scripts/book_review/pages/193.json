@@ -1,0 +1,104 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Arabic Receipt 1",
+     "O",
+     "Arabic characters\nwith length less\nthan or equal 50",
+     "Arabic Receipt Header1"
+    ],
+    [
+     "Arabic Receipt 2",
+     "O",
+     "Arabic characters\nwith length less\nthan or equal 50",
+     "Arabic Receipt Header 2"
+    ],
+    [
+     "Transaction Currency\nExponent",
+     "O",
+     "Numeric characters\nwith length less\nthan or equal to 2",
+     "Transaction Currency Exponent"
+    ],
+    [
+     "Currency Symbol\nArabic",
+     "O",
+     "Arabic characters\nwith length less\nthan or equal 4",
+     "Currency Symbol Arabic"
+    ],
+    [
+     "Currency Symbol\nEnglish",
+     "O",
+     "Alphanumeric\ncharacters with\nlength less than or\nequal to 3",
+     "Currency Symbol English"
+    ],
+    [
+     "Retailer Language\nIndicator",
+     "O",
+     "Numeric characters\nwith length less\nthan or equal to 1",
+     "Retailer Language Indicator (Default 2)"
+    ],
+    [
+     "Terminal Currency\nCode",
+     "O",
+     "Drop-down",
+     "Currency Code"
+    ],
+    [
+     "Reconciliation Time",
+     "M",
+     "Numeric with length\n4",
+     "Reconciliation Time (HHMM) value specify the terminal reconciliation\ntime during the day.\n\n<b>HHMM:</b> First 2-digit hours and should not exceed 23hrs, second 2-digit\nminutes and should not exceed 59mins."
+    ],
+    [
+     "Split Payment",
+     "O",
+     "Drop-down",
+     "The split payment value of the department is to indicate the <b>enablement\nof split payment</b>, where “Yes” will enable split payments on the terminal,\nand “No” will disable it."
+    ],
+    [
+     "Minimum Amount",
+     "C",
+     "Numeric with length\n1-6",
+     "The <b>minimum amount</b> allowed if the amount to be split using the split\npayment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#1f1f1f",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 215,
+   "h": 1505,
+   "rowHeights": [
+    6.113,
+    8.04,
+    8.04,
+    8.106,
+    8.106,
+    10.1,
+    8.106,
+    6.047,
+    14.618,
+    8.106,
+    14.618
+   ]
+  }
+ }
+}

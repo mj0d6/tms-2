@@ -1,0 +1,62 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Maximum Amount",
+     "C",
+     "Numeric with length\n1-6",
+     "The <b>maximum amount</b> allowed if the amount to be split using the split\npayment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Minimum Card\nHolders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>minimum number of card holder</b> allowed if the amount to be split\nusing the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Maximum Card\nHolders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>maximum number of card holder</b> allowed if the amount to be split\nusing the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Activation Status",
+     "M",
+     "Drop-down",
+     "This field is to capture the <b>activation status</b> of the department.\n- <b>Active</b>: Active department.\n- <b>Inactive</b>: Inactive department and all of the cascaded records."
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 282,
+   "h": 895,
+   "rowHeights": [
+    10.279,
+    24.693,
+    24.693,
+    24.581,
+    15.754
+   ]
+  }
+ }
+}

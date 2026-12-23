@@ -1,0 +1,63 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "The User Access Request Form is an embedded picture in the guide; it is shown as the original cropped figure. The OCR had turned it into two garbled tables.",
+ "replaceTables": [],
+ "images": [
+  {
+   "x": 240,
+   "y": 645,
+   "w": 1040,
+   "h": 942,
+   "alt": "Figure 233. User Access Request Form",
+   "pointer": "src/assets/book/review-203-form-0b7380b57d07.png.asset.json"
+  }
+ ],
+ "dropTextsMatching": [
+  "Public=ple"
+ ],
+ "texts": {
+  "2": {
+   "runs": [
+    {
+     "text": "delete), the ",
+     "bold": false
+    },
+    {
+     "text": "User Access Request Form",
+     "bold": true
+    },
+    {
+     "text": " must be completed and submitted to the designated support",
+     "bold": false
+    }
+   ]
+  }
+ },
+ "addTexts": [
+  {
+   "x": 136.2,
+   "y": 536.8,
+   "w": 264.5,
+   "h": 27.6,
+   "text": "Access Request Form",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": true
+  },
+  {
+   "x": 136.2,
+   "y": 595.8,
+   "w": 979,
+   "h": 27.6,
+   "text": "The following shows a sample of the User Access Request Form to be completed:",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false
+  }
+ ]
+}

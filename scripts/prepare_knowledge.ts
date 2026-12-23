@@ -39,7 +39,7 @@ for (let n = 2; n <= 204; n++) {
     page.texts.map((x: { text: string }) => x.text).join("\n") +
     "\n" +
     page.tables
-      .map((t: { rows: string[][] }) => t.rows.map((r) => r.join(" | ")).join("\n"))
+      .map((t: { rows: string[][] }) => t.rows.map((r) => r.join(" | ").replace(/<\/?[biu]>/g, "").replace(/\n~[\d.]+(?=\n)/g, "\n")).join("\n"))
       .join("\n");
   csv.push(
     [`tms2-${n}`, "tms2-v1", String(n), "Pending source review", content, "false", ""]

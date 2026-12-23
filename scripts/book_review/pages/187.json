@@ -1,0 +1,84 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory/\nOptional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Bank Name",
+     "M",
+     "Drop-down",
+     "The <b>acquiring bank</b> of the store."
+    ],
+    [
+     "Merchant ID",
+     "M",
+     "Drop-down",
+     "The <b>ID of the store merchant</b>. The list of merchant IDs displayed will be\nbased on the bank selection.\n\n<i>*The user can either select the Merchant ID or Name to link the store to\nthe merchant.</i>"
+    ],
+    [
+     "Merchant Name",
+     "M",
+     "Drop-down",
+     "The <b>name of the store merchant</b>. The list of merchant names displayed\nwill be based on the bank selection.\n\n<i>*The user can either select the Merchant ID or Name to link the store to\nthe merchant.</i>"
+    ],
+    [
+     "Assign Retailer ID",
+     "M",
+     "Radio button",
+     "The <b>“Assign Retailer ID”</b> value is to indicates whether the retailer ID\nvalue will be set at this level or will inherit the merchant retailer ID, if the\nfield is set to:\n\n- <b>No</b>: The retailer ID field is read-only and the retailer ID value\n  will be inherited from the merchant.\n\n- <b>Yes</b>: The new retailer ID must be provided at this level."
+    ],
+    [
+     "Retailer ID",
+     "M",
+     "Read-only\n~0.6\n<b><i><u>Or</u></i></b>\n~0.6\nNumeric with length\n12-15",
+     "The <b>retailer ID</b> of the store. This ID will be cascaded to the terminals and\nused in <b>financial transaction</b> unless it has been overwritten by the lower\nlevels (department).\n\nThis field will be a read-only or accept user-entry based on the selected\noption for <b><u>“Assign Retailer ID” field</u></b> as mentioned above.\n\n<i>*The value of retailer ID is <b>unique</b> across the system (merchant, store,\ndepartment)</i>"
+    ],
+    [
+     "Merchant Category\nName",
+     "M",
+     "Read-only\n~0.6\n<b><i><u>Or</u></i></b>",
+     "The <b>merchant category name</b> of the store that represent the <b>business\ntype</b> of the store. This field will be based on the selected option for\n<b><u>“Assign Retailer ID” field</u></b>:"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "valign": {
+    "6": [
+     "middle",
+     "middle",
+     "bottom",
+     "top"
+    ]
+   },
+   "color": "#171717",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 278,
+   "h": 1492,
+   "rowHeights": [
+    6.166,
+    4.021,
+    14.745,
+    14.745,
+    23.391,
+    25.469,
+    11.461
+   ]
+  }
+ }
+}

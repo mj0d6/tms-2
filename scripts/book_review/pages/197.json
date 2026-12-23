@@ -1,0 +1,104 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "NSP",
+     "M",
+     "Drop-down",
+     "The <b>network service provider (NSP)</b> of the terminal, the list of NSP\ndisplayed will be based on the MSP selection."
+    ],
+    [
+     "Incident TAT",
+     "M",
+     "Numeric without all\nzeros with length 1-\n4",
+     "The <b>turnaround time</b> for the incident vendor. This value represents the\nduration for the incident vendor to close the ticket."
+    ],
+    [
+     "FLM TAT",
+     "M",
+     "Numeric without all\nzeros with length 1-\n4",
+     "The <b>turnaround time</b> for the FLM. This value represents the duration for\nthe FLM to close the ticket."
+    ],
+    [
+     "SLM TAT",
+     "M",
+     "Numeric without all\nzeros with length 1-\n4",
+     "The <b>turnaround time</b> for the SLM. This value represents the duration for\nthe SLM to close the ticket."
+    ],
+    [
+     "Synchronization\nInterval (In min)",
+     "M",
+     "Numeric without all\nzeros with length 1-\n4",
+     "The <b>synchronization interval</b> represents the interval period of the\nterminal heartbeat/sync request that is being sent from the terminal to\nthe TMS2.\n\n<i>E.g., If the value was set to 180 minutes, then every 3 hours the terminal\nshould sends a heartbeat/sync request to the TMS2 system.</i>"
+    ],
+    [
+     "Authorization Type",
+     "M",
+     "Drop-down",
+     "The authentication type (Biometric, EMV, Magnetic Stripe) of the terminal."
+    ],
+    [
+     "POI Terminal Business\nFlag",
+     "M",
+     "Drop-down",
+     "The <b>business flag</b> of the terminal. Based on the flag, terminal tickets\nestimated time will be calculated."
+    ],
+    [
+     "POI Terminal Business\nStart Time",
+     "C",
+     "Time",
+     "The <b>business start time</b> of the terminal. Based on the start time, terminal\ntickets estimation time will be calculated.\n\n<i>*This field will be present and mandatory in case the POI Terminal\nBusiness Flag field selection was “Yes”.</i>"
+    ],
+    [
+     "POI Terminal Business\nEnd Time",
+     "C",
+     "Time",
+     "The <b>business end time</b> of the terminal. Based on the end time, terminal\ntickets estimation time will be calculated.\n\n<i>*This field will be present and mandatory in case the POI Terminal\nBusiness Flag field selection was “Yes”.</i>"
+    ],
+    [
+     "POI Terminal service\ndays",
+     "M",
+     "Drop-down",
+     "The <b>service days</b> of the terminal. Based on the selected days, the\nestimation of tickets, scheduling of the application download, parameter\ndownload will be initiated."
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#161616",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 213,
+   "h": 1493,
+   "rowHeights": [
+    6.162,
+    6.028,
+    8.171,
+    8.171,
+    8.171,
+    15.539,
+    4.019,
+    6.095,
+    14.735,
+    14.735,
+    8.171
+   ]
+  }
+ }
+}

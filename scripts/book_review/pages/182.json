@@ -1,0 +1,97 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Bank Name",
+     "M",
+     "Drop-down",
+     "The <b>acquiring bank</b> of the merchant group. Based on the selection, this\ngroup will available for that specific acquirer merchants."
+    ],
+    [
+     "Merchant Group\nName",
+     "M",
+     "Alphanumeric with\nlength 3-35",
+     "The <b>name</b> representing the merchant group."
+    ],
+    [
+     "Merchant Group\nAddress",
+     "M",
+     "Alphanumeric and\n@#,./- characters\nwith length less\nthan 150",
+     "The <b>address</b> of the merchant group."
+    ],
+    [
+     "Merchant Group\nContact",
+     "M",
+     "Phone Number\nFormat",
+     "The <b>contact number</b> for the merchant group."
+    ],
+    [
+     "Merchant Group\nEmail",
+     "M",
+     "Email Format",
+     "The <b>email</b> for the merchant group."
+    ],
+    [
+     "Country Name",
+     "M",
+     "Drop-down",
+     "The <b>country</b> of the merchant group."
+    ],
+    [
+     "Region Name",
+     "M",
+     "Drop-down",
+     "The <b>region</b> of the merchant group within the selected country."
+    ],
+    [
+     "City Name",
+     "M",
+     "Drop-down",
+     "The <b>city</b> of the merchant group within the selected region."
+    ],
+    [
+     "Activation Status",
+     "M",
+     "Drop-down",
+     "The <b>activation status</b> of the merchant group."
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 520,
+   "h": 656,
+   "rowHeights": [
+    11.28,
+    10.823,
+    10.823,
+    20.427,
+    10.823,
+    10.976,
+    6.25,
+    6.098,
+    6.25,
+    6.25
+   ]
+  }
+ }
+}

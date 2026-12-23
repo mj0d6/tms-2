@@ -1,0 +1,125 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Address",
+     "M",
+     "Read-only",
+     "The <b>address</b> of the terminal, the value will be auto populated based on\nthe store selection."
+    ],
+    [
+     "POI Terminal Contact\nName",
+     "M",
+     "Alphanumeric with\nlength 3-35",
+     "The name of the contact person for the terminal."
+    ],
+    [
+     "POI Terminal Contact\nNumber",
+     "M",
+     "Phone Number\nformat",
+     "The <b>contact number</b> for the terminal."
+    ],
+    [
+     "POI Terminal Contact\nEmail",
+     "M",
+     "Email format",
+     "The <b>email</b> for the terminal."
+    ],
+    [
+     "Terminal Serial\nnumber",
+     "M",
+     "Alphanumeric with\nlength 6-20",
+     "The <b>serial number</b> of the terminal.\n\n*The serial number is <b>unique</b> across the TMS2 system."
+    ],
+    [
+     "Terminal ID",
+     "M",
+     "Numeric with length\n16\n~0.6\n<i>(First two digits\nshould be MSP ID)</i>",
+     "The <b>unique ID for the terminal</b> within TMS2 system and will be provided\nby the user. The terminal ID can be re-used and reassigned after the\nterminal deletion.\n\n*The terminal ID is <b>unique</b> across the TMS2 system."
+    ],
+    [
+     "TRSM ID",
+     "M",
+     "Alphanumeric with\nlength 8",
+     "The <b>TRSM ID</b> of the terminal."
+    ],
+    [
+     "Device Type",
+     "M",
+     "Drop-down",
+     "The <b>device type</b> of the terminal, the list of device type displayed will be\nbased on the MSP selection."
+    ],
+    [
+     "Device Model",
+     "M",
+     "Drop-down",
+     "The <b>device model</b> of the terminal, the list of device model displayed will\nbe based on the MSP and device type selection."
+    ],
+    [
+     "Installation Date",
+     "O",
+     "Date",
+     "The <b>installation date</b> of terminal."
+    ],
+    [
+     "Incident Vendor",
+     "M",
+     "Drop-down",
+     "The <b>incident vendor</b> of the terminal, the list of incident vendor displayed\nwill be based on the MSP selection. This value represents the entity that\nwill support and resolve the terminal reported issue."
+    ],
+    [
+     "FLM vendor",
+     "M",
+     "Drop-down",
+     "The <b>first level maintenance (FLM)</b> of the terminal, the list of FLM\ndisplayed will be based on the MSP selection. This value represents the\nentity that will support and resolve the terminal reported issue."
+    ],
+    [
+     "SLM Vendor",
+     "M",
+     "Drop-down",
+     "The <b>second level maintenance (SLM)</b> of the terminal, the list of SLM\ndisplayed will be based on the MSP selection. This value represents the\nentity that will support and resolve the terminal reported issue."
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 283,
+   "h": 1540,
+   "rowHeights": [
+    6.039,
+    5.844,
+    5.974,
+    5.974,
+    5.909,
+    10.325,
+    14.351,
+    5.974,
+    5.909,
+    5.909,
+    3.961,
+    7.987,
+    7.922,
+    7.922
+   ]
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory/\nOptional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Government ID",
+     "C",
+     "Alphanumeric with\nlength 1-20",
+     "The <b>Government ID</b> of the merchant.\n\n<i>*This field will be present and mandatory in case the License Type\nfield selection was Government ID.</i>"
+    ],
+    [
+     "Merchant Contact",
+     "M",
+     "Phone Number\nFormat",
+     "The <b>contact number</b> of the merchant."
+    ],
+    [
+     "Merchant Email",
+     "M",
+     "Email Format",
+     "The <b>email</b> of the merchant."
+    ],
+    [
+     "Country Name",
+     "M",
+     "Drop-down",
+     "The <b>country</b> of the merchant."
+    ],
+    [
+     "Region Name",
+     "M",
+     "Drop-down",
+     "The <b>region</b> of the merchant within the selected country."
+    ],
+    [
+     "Activation Status",
+     "M",
+     "Drop-down",
+     "The <b>activation status</b> of the merchant.\n- <b>Active</b>: Active merchant\n- <b>Inactive</b>: Inactive merchant and all of the cascaded records."
+    ],
+    [
+     "MSP Vendor",
+     "M",
+     "Drop-down",
+     "The <b>MSP</b> of the merchant. The list of MSP will be based on the\nselected bank, and one or more MSP can be linked to the merchant."
+    ],
+    [
+     "English Receipt 1",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt 1"
+    ],
+    [
+     "English Receipt 2",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt 2"
+    ],
+    [
+     "Arabic Receipt 1",
+     "O",
+     "Arabic characters\nwith length less\nthan or equal 50",
+     "Arabic Receipt 1"
+    ],
+    [
+     "Arabic Receipt 2",
+     "O",
+     "Arabic characters\nwith length less\nthan or equal 50",
+     "Arabic Receipt 2"
+    ],
+    [
+     "Transaction Currency\nExponent",
+     "O",
+     "Numeric characters\nwith length less\nthan or equal to 2",
+     "Transaction Currency Exponent"
+    ],
+    [
+     "Currency Symbol\nArabic",
+     "O",
+     "Arabic characters\nwith length less\nthan or equal 4",
+     "Currency Symbol Arabic"
+    ],
+    [
+     "Currency Symbol\nEnglish (ALPHA)",
+     "O",
+     "Alphanumeric\ncharacters with\nlength less than or\nequal to 3",
+     "Currency Symbol English"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 281,
+   "h": 1576,
+   "rowHeights": [
+    5.838,
+    10.787,
+    5.711,
+    3.744,
+    3.807,
+    3.744,
+    8.883,
+    5.711,
+    5.711,
+    5.774,
+    7.614,
+    7.678,
+    7.741,
+    7.678,
+    9.581
+   ]
+  }
+ }
+}

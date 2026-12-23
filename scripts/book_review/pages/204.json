@@ -1,0 +1,23 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "texts": {
+  "0": {
+   "bold": true,
+   "color": "#555a5e"
+  },
+  "1": {
+   "color": "#555a5e"
+  },
+  "2": {
+   "color": "#555a5e"
+  },
+  "3": {
+   "color": "#555a5e"
+  }
+ }
+}

@@ -10,14 +10,17 @@ export interface BookTableCellStyle {
   background: string;
   color: string;
   bold: boolean;
-  align: 'left' | 'center' | 'right';
+  align: 'left' | 'center' | 'right' | 'justify';
+  valign?: 'top' | 'middle' | 'bottom';
 }
 export interface BookTable {
   x: number; y: number; w: number; h: number; rows: string[][]; columnWidths: number[];
   rowHeights?: number[]; styles?: BookTableCellStyle[][]; fontSize?: number;
   rowSpans?: number[][];
+  /** Set by the source review: cells carry <b>/<i>/<u> emphasis and original line breaks. */
+  rich?: boolean;
 }
-export interface BookPage { number: number; width: number; height: number; texts: BookText[]; images: BookImage[]; rules: BookRule[]; tables: BookTable[]; contentsLines?: BookContentsLine[] }
+export interface BookPage { number: number; width: number; height: number; texts: BookText[]; images: BookImage[]; rules: BookRule[]; tables: BookTable[]; contentsLines?: BookContentsLine[]; footerShift?: number }
 export const TOTAL_PAGES = 204;
 export const PAGE_NUMBERS = Array.from({ length: TOTAL_PAGES }, (_, index) => index + 1);
 export const COVER_PAGE: BookPage = { number: 1, width: 1489, height: 2105, texts: [], images: [], rules: [], tables: [] };

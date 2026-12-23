@@ -1,0 +1,118 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Bank Name",
+     "M",
+     "Drop-down",
+     "The <b>acquiring bank</b> of the terminal."
+    ],
+    [
+     "Merchant ID",
+     "M",
+     "Drop-down",
+     "The <b>ID of the terminal merchant</b>. The list of merchant IDs displayed will\nbe based on the bank selection.\n\n<i>*The user can either select the Merchant ID or Name to link the\ndepartment to the merchant.</i>"
+    ],
+    [
+     "Merchant Name",
+     "M",
+     "Drop-down",
+     "The <b>name of the terminal merchant</b>. The list of merchant names\ndisplayed will be based on the bank selection.\n\n<i>*The user can either select the Merchant ID or Name to link the\ndepartment to the merchant.</i>"
+    ],
+    [
+     "Merchant Category",
+     "M",
+     "Read-only",
+     "The <b>merchant category name</b> of the terminal that represent the\n<b>business type</b> of the terminal. This value will be auto populated based on\nthe merchant, store, and department selection."
+    ],
+    [
+     "Merchant Group Name",
+     "O",
+     "Read-only",
+     "The <b>merchant group name</b> for the terminal merchant. The value will be\nauto populated based on the merchant selection."
+    ],
+    [
+     "Store Name",
+     "M",
+     "Drop-down",
+     "The <b>name of the terminal store.</b> The list of store names displayed will be\nbased on the bank and merchant selection."
+    ],
+    [
+     "Department Name",
+     "O",
+     "Drop-down",
+     "The <b>name of the terminal department</b>. The list of department names\ndisplayed will be based on the bank, merchant, and store selection."
+    ],
+    [
+     "Retailer ID",
+     "M",
+     "Read-only",
+     "The <b>retailer ID</b> of the terminal that will be used in <b>financial transaction</b>.\nThe value will be auto populated based on selection of merchant, store,\nand department."
+    ],
+    [
+     "MSP",
+     "M",
+     "Drop-down",
+     "The <b>MSP</b> of the terminal, the list of MSP displayed is based on the bank,\nmerchant, store, and department selection."
+    ],
+    [
+     "Country Name",
+     "M",
+     "Read-only",
+     "The <b>country</b> of the terminal, the value will be auto populated based on\nthe store selection."
+    ],
+    [
+     "Region Name",
+     "M",
+     "Read-only",
+     "The <b>region</b> of the terminal, the value will be auto populated based on the\nstore selection."
+    ],
+    [
+     "City Name",
+     "M",
+     "Read-only",
+     "The <b>city</b> of the terminal, the value will be auto populated based on the\nstore selection."
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#151515",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 279,
+   "h": 1473,
+   "rowHeights": [
+    6.246,
+    4.073,
+    14.936,
+    14.936,
+    8.282,
+    6.11,
+    6.246,
+    6.178,
+    8.215,
+    6.178,
+    6.246,
+    6.178,
+    6.178
+   ]
+  }
+ }
+}

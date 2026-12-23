@@ -1,0 +1,133 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "",
+     "",
+     "Drop-down",
+     "- <b>If the Retailer ID is Inherited</b>: The field is read-only and the\n  MCC value will be inherited from the merchant/store.\n~1\n- <b>If a new Retailer ID</b>: The user can either use the same\n  merchant/store populated MCC or select a new value."
+    ],
+    [
+     "Merchant Group Name",
+     "O",
+     "Read-only",
+     "The <b>merchant group name</b> for the department merchant. The value will\nbe auto populated based on the merchant selection."
+    ],
+    [
+     "MSP Vendor",
+     "M",
+     "Drop-down",
+     "The <b>MSP</b> of the department. The list of MSP will be based on the selected\nbank, merchant, and store. The department can be linked to one or more\nMSP."
+    ],
+    [
+     "Department ID",
+     "M",
+     "Numeric with length\n2",
+     "The <b>unique ID for the department</b> <u>within the store</u>. This ID will be\nrequired later to be used for the <b>batch upload</b> and <b>search</b>.\n\n<i>*This ID is not unique across the system, but within the same store.</i>"
+    ],
+    [
+     "Department Name",
+     "M",
+     "Alphanumeric with\nlength 3-35",
+     "The <b>name</b> of the department."
+    ],
+    [
+     "Department Address",
+     "M",
+     "Read-only",
+     "The <b>address</b> of the department, and it will be auto populated based on\nthe store selection."
+    ],
+    [
+     "Department Mobile\nNumber",
+     "M",
+     "Mobile Number\nFormat",
+     "The <b>contact number</b> of the department."
+    ],
+    [
+     "Department Email Id",
+     "M",
+     "Email Format",
+     "The <b>email</b> of the department."
+    ],
+    [
+     "Country Name",
+     "M",
+     "Read-only",
+     "The <b>country</b> of the department, and it will be auto populated based on the\nstore selection."
+    ],
+    [
+     "Region Name",
+     "M",
+     "Read-only",
+     "The <b>region</b> of the department, and it will be auto populated based on the\nstore selection."
+    ],
+    [
+     "City Name",
+     "M",
+     "Read-only",
+     "The <b>city</b> of the department, and it will be auto populated based on the\nstore selection."
+    ],
+    [
+     "English Receipt 1",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt 1"
+    ],
+    [
+     "English Receipt 2",
+     "O",
+     "Alphanumeric with\nlength 2-32",
+     "English Receipt 2"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "valign": {
+    "1": [
+     "middle",
+     "middle",
+     "top",
+     "middle"
+    ]
+   },
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 283,
+   "h": 1520,
+   "rowHeights": [
+    6.053,
+    15.329,
+    5.987,
+    8.026,
+    12.566,
+    5.987,
+    5.987,
+    5.987,
+    4.013,
+    5.987,
+    6.053,
+    6.053,
+    5.987,
+    5.987
+   ]
+  }
+ }
+}

@@ -6,8 +6,12 @@ import { useBookPage } from '@/hooks/use-book-page';
 import logo from '@/assets/book/sama-logo.png.asset.json';
 import ribbon from '@/assets/book/cover-ribbon.png.asset.json';
 import footerOrnament from '@/assets/book/footer-full.png.asset.json';
-import { fitTextScale } from '@/lib/book-layout';
+import { cellLines, fitTextScale } from '@/lib/book-layout';
 import { TmsAssistant } from '@/components/tms-assistant';
+
+function RichCell({ cell, justify }: { cell: string; justify: boolean }) {
+  return <>{cellLines(cell).map((line, i) => line.runs.length === 0 ? <div key={i} style={{ height: `${line.gap * 1.52}em` }} /> : <div key={i} className={`book-cell-line ${line.item || line.indent ? 'book-cell-item' : ''} ${line.lead ? 'book-cell-lead' : ''} ${justify && !line.last ? 'book-cell-justify' : ''}`}>{line.item ? <span className="book-cell-dash">-</span> : null}{line.runs.map((run, k) => <span key={k} style={{ fontWeight: run.bold ? 700 : undefined, fontStyle: run.italic ? 'italic' : undefined, textDecoration: run.underline ? 'underline' : undefined }}>{run.text}</span>)}</div>)}</>;
+}
 
 export const Route = createFileRoute('/')({
   validateSearch: (search): { q?: string } => typeof search['q'] === 'string' ? { q: search['q'] } : {},
@@ -46,17 +50,18 @@ function Paper({ data, scale }: { data: BookPage; scale: number }) {
         <div className="cover-title"><h1>TMS2 User Guide</h1><p>External User Version</p><span>V1.0</span></div>
         <span className="cover-public">Public - عام</span>
       </> : <>
-        <img className="book-footer-ornament" src={footerOrnament.url} alt="" loading="lazy" decoding="async" width={1489} height={80} />
+        <img className="book-footer-ornament" style={data.footerShift ? { bottom: 115 - data.footerShift } : undefined} src={footerOrnament.url} alt="" loading="lazy" decoding="async" width={1489} height={80} />
         {data.rules.map((rule, i) => <div key={`r${i}`} className="book-rule" style={{ left: rule.x, top: rule.y, width: rule.w, height: rule.h, ...(rule.dotted ? { borderBottom: `${rule.h}px dotted ${rule.color}` } : { background: rule.color }) }} />)}
         {data.images.map((image, i) => <img key={`i${i}`} src={image.url} alt={image.alt} loading="lazy" decoding="async" width={Math.round(image.w)} height={Math.round(image.h)} className="book-image" style={{ left: image.x, top: image.y, width: image.w, height: image.h }} />)}
         {data.texts.map((text, i) => <PositionedText key={`t${i}`} text={text} />)}
         {data.contentsLines?.map((line, i) => <div key={`c${i}`} className="book-contents-line" style={{ left: line.x, top: line.y, width: line.w, fontSize: line.size, color: line.color, fontWeight: line.bold ? 700 : 400 }}><span style={{ width: line.titleX - line.x }}>{line.number}</span><span>{line.title}</span><span className="book-contents-dots" /><span>{line.page}</span></div>)}
-        {data.tables.map((table, i) => <table key={`table${i}`} className={`book-table ${table.rowSpans ? 'book-matrix' : ''}`} style={{ left: table.x, top: table.y, width: table.w, height: table.h, fontSize: table.fontSize ?? 25 }}><colgroup>{table.columnWidths.map((w, k) => <col key={k} style={{ width: `${w}%` }} />)}</colgroup><tbody>{table.rows.map((row, j) => <tr key={j} style={{ height: `${table.rowHeights?.[j] ?? 100 / table.rows.length}%` }}>{row.map((cell, k) => {
+        {data.tables.map((table, i) => <table key={`table${i}`} className={`book-table ${table.rowSpans ? 'book-matrix' : ''} ${table.rich ? 'book-rich' : ''}`} style={{ left: table.x, top: table.y, width: table.w, height: table.h, fontSize: table.fontSize ?? 25 }}><colgroup>{table.columnWidths.map((w, k) => <col key={k} style={{ width: `${w}%` }} />)}</colgroup><tbody>{table.rows.map((row, j) => <tr key={j} style={{ height: `${table.rowHeights?.[j] ?? 100 / table.rows.length}%` }}>{row.map((cell, k) => {
           const cellStyle = table.styles?.[j]?.[k];
           const rowSpan = table.rowSpans?.[j]?.[k] ?? 1;
           if (rowSpan === 0) return null;
-          const style = { background: cellStyle?.background, color: cellStyle?.color, fontWeight: cellStyle?.bold ? 700 : 400, textAlign: cellStyle?.align ?? 'left' };
-          return j === 0 ? <th key={k} style={style}>{cell}</th> : <td key={k} rowSpan={rowSpan} style={style} className={table.rowSpans && k === 0 ? 'book-category-cell' : undefined}>{cell}</td>;
+          const style = { background: cellStyle?.background, color: cellStyle?.color, fontWeight: cellStyle?.bold ? 700 : 400, textAlign: cellStyle?.align ?? 'left', verticalAlign: cellStyle?.valign };
+          const content = table.rich ? <RichCell cell={cell} justify={cellStyle?.align === 'justify'} /> : cell;
+          return j === 0 ? <th key={k} style={style}>{content}</th> : <td key={k} rowSpan={rowSpan} style={style} className={table.rowSpans && k === 0 ? 'book-category-cell' : undefined}>{content}</td>;
         })}</tr>)}</tbody></table>)}
       </>}
     </div>

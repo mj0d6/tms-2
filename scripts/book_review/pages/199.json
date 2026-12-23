@@ -1,0 +1,90 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory\n/Optional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Reconciliation Time",
+     "M",
+     "Numeric with length\n4",
+     "Reconciliation Time (HHMM) value specify the terminal reconciliation\ntime during the day.\n\n<b>HHMM</b>: First 2-digit hours and should not exceed 23hrs, second 2-digit\nminutes and should not exceed 59mins."
+    ],
+    [
+     "Mada Host Timeout\nTimer",
+     "M",
+     "Numeric without all\nzeros with length 3",
+     "The <b>timeout timer</b> of the mada host."
+    ],
+    [
+     "CAT Application\nTimeout Timer",
+     "M",
+     "Numeric without all\nzeros with length 3",
+     "The <b>timeout timer</b> of the CAT application."
+    ],
+    [
+     "Split Payment",
+     "O",
+     "Drop-down",
+     "The split payment value of the terminal is to indicate the <b>enablement of\nsplit payment</b>, where “Yes” will enable split payments on the terminal,\nand “No” will disable it."
+    ],
+    [
+     "Minimum Amount",
+     "C",
+     "Numeric with length\n1-6",
+     "The <b>minimum amount</b> allowed if the amount to be split using the split\npayment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Maximum Amount",
+     "C",
+     "Numeric with length\n1-6",
+     "The <b>maximum amount</b> allowed if the amount to be split using the split\npayment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Minimum Card\nHolders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>minimum number of card holder</b> allowed if the amount to be split\nusing the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Maximum Card\nHolders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>maximum number of card holder</b> allowed if the amount to be split\nusing the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#181818",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 217,
+   "h": 1496,
+   "rowHeights": [
+    6.15,
+    14.639,
+    6.083,
+    6.083,
+    8.155,
+    14.706,
+    14.706,
+    14.706,
+    14.773
+   ]
+  }
+ }
+}

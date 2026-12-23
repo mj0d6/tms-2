@@ -1,0 +1,83 @@
+{
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "tables": {
+  "0": {
+   "rows": [
+    [
+     "Field Name",
+     "Mandatory/\nOptional",
+     "Validation",
+     "Description"
+    ],
+    [
+     "Retailer City Arabic",
+     "M",
+     "Arabic characters\nwith length less than\nor equal 65",
+     "The retailer's <b>city in Arabic</b>."
+    ],
+    [
+     "Retailer Postal Code",
+     "M",
+     "Numeric without all\nzeros with length 5-\n10",
+     "The retailer's <b>postal code</b>."
+    ],
+    [
+     "Split Payment",
+     "O",
+     "Drop-down",
+     "The split payment value of the store is to indicate the <b>enablement of split\npayment</b>, where “Yes” will enable split payments on the terminal, and\n“No” will disable it."
+    ],
+    [
+     "Minimum Amount",
+     "C",
+     "Numeric with length\n1-6",
+     "The <b>minimum amount</b> allowed if the amount to be split using the split\npayment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Maximum Amount",
+     "C",
+     "Numeric with length\n1-6",
+     "The <b>maximum amount</b> allowed if the amount to be split using the split\npayment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Minimum Card\nHolders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>minimum number of card holder</b> allowed if the amount to be split\nusing the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ],
+    [
+     "Maximum Card\nHolders",
+     "C",
+     "Numeric with length\n1-2",
+     "The <b>maximum number of card holder</b> allowed if the amount to be split\nusing the split payment.\n\n<i>*This field will be present and mandatory in case Split Payment field\nvalue was “Yes”.</i>"
+    ]
+   ],
+   "align": [
+    "left",
+    "center",
+    "center",
+    "justify"
+   ],
+   "color": "#555a5e",
+   "background": "#ffffff",
+   "fontSize": 20.0,
+   "y": 283,
+   "h": 1343,
+   "rowHeights": [
+    6.925,
+    9.01,
+    9.084,
+    9.159,
+    16.456,
+    16.456,
+    16.381,
+    16.53
+   ]
+  }
+ }
+}
