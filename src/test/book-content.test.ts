@@ -54,3 +54,32 @@ describe('Complete original book', () => {
     ]);
   });
 });
+describe("Page-by-page conformity ledger", () => {
+  const ledger = JSON.parse(readFileSync("scripts/book_review/ledger.json", "utf8")) as Record<
+    string,
+    { approved: boolean; pending: string[]; checks: Record<string, string> }
+  >;
+  const cells = (n: number) =>
+    (JSON.parse(readFileSync(`public/book/pages/page-${String(n).padStart(3, "0")}.json`, "utf8")) as {
+      tables: { rows: string[][] }[];
+    }).tables.flatMap((t) => t.rows.flat().map((c) => c.replace(/\s+/g, " ")));
+  it("tracks all 204 pages and approves a page only when its four checks are closed", () => {
+    expect(Object.keys(ledger)).toHaveLength(204);
+    for (const entry of Object.values(ledger)) {
+      const closed = ["text", "numbers", "tables", "shape"].every((k) =>
+        ["matched", "corrected"].includes(entry.checks[k]!),
+      );
+      expect(entry.approved).toBe(closed && entry.pending.length === 0);
+    }
+  });
+  it("keeps the source validation limits of the fields appendix", () => {
+    expect(cells(182)).toContain("Alphanumeric with length 3-35");
+    expect(cells(183).some((c) => c.includes("characters with length 3-48"))).toBe(true);
+    expect(cells(199).filter((c) => c === "Numeric without all zeros with length 3")).toHaveLength(2);
+    expect(cells(199).filter((c) => c === "Numeric with length 1-2")).toHaveLength(2);
+  });
+  it("keeps the approval requirements table of the last page", () =>
+    expect(cells(204)).toEqual(
+      expect.arrayContaining(["TMS II – Create Account", "TMS II – Reset & Delete Account", "Yes", "No"]),
+    ));
+});
