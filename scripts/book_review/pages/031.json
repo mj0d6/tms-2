@@ -1,0 +1,185 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 512,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "View the configured regions in the system."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker"
+    ],
+    [
+     "Navigation",
+     "“Configuration” Menu -> “Region” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 125.4,
+   "y": 301.9,
+   "w": 193.8,
+   "h": 32.4,
+   "text": "6.4 Region",
+   "size": 38.57,
+   "color": "#53726e",
+   "bold": true
+  },
+  {
+   "x": 123.0,
+   "y": 371.1,
+   "w": 1242.6,
+   "h": 25.8,
+   "text": "The Region module represent the configured regions in the system to be linked to the merchant, store,",
+   "size": 28.29,
+   "color": "#242424",
+   "bold": false
+  },
+  {
+   "x": 124.2,
+   "y": 412.2,
+   "w": 326.4,
+   "h": 24.6,
+   "text": "department, and terminals.",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false
+  },
+  {
+   "x": 123.6,
+   "y": 775.1,
+   "w": 349.2,
+   "h": 28.8,
+   "text": "6.4.1 List & View Region",
+   "size": 33.43,
+   "color": "#9a9789",
+   "bold": true
+  },
+  {
+   "x": 151.2,
+   "y": 840.3,
+   "w": 455.4,
+   "h": 25.2,
+   "text": "1. Click the specific Region checkbox.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 150.0,
+   "y": 881.7,
+   "w": 171.0,
+   "h": 19.8,
+   "text": "2. Click View.",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "2. Click",
+     "bold": false
+    },
+    {
+     "text": " View.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 648.0,
+   "y": 1470.5,
+   "w": 198.6,
+   "h": 19.2,
+   "text": "Figure 22. Region List",
+   "size": 21.43,
+   "color": "#292929",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 608.4,
+   "y": 1779.5,
+   "w": 276.0,
+   "h": 19.2,
+   "text": "Figure 23. View Region Screen",
+   "size": 21.43,
+   "color": "#282828",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1880,
+   "w": 65,
+   "h": 24,
+   "text": "31",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

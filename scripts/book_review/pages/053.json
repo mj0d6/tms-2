@@ -1,0 +1,189 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 505,
+   "w": 1185,
+   "h": 306,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rowHeights": [
+    59.47712418300654,
+    20.26143790849673,
+    20.26143790849673
+   ],
+   "rows": [
+    [
+     "Objective",
+     "Add: To create a group that map the EMV terminal data profiles in a single group.\nEdit: To update existing EMV group by linking additional profiles or delinking\nexisting one.\nDelete: Delete an EMV group."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker"
+    ],
+    [
+     "Navigation",
+     "“Parameter” Menu -> “EMV Group Configuration” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 123.6,
+   "y": 295.5,
+   "w": 490.8,
+   "h": 32.4,
+   "text": "7.4 EMV Group Configuration",
+   "size": 37.29,
+   "color": "#45615b",
+   "bold": true
+  },
+  {
+   "x": 120.6,
+   "y": 363.9,
+   "w": 1243.2,
+   "h": 26.4,
+   "text": "The EMV Group Configuration module enables the user to group the EMV Terminal Data profiles under",
+   "size": 28.29,
+   "color": "#202020",
+   "bold": false
+  },
+  {
+   "x": 121.2,
+   "y": 404.7,
+   "w": 679.8,
+   "h": 27.0,
+   "text": "single group per acquirer to be mapped to the terminals.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 121.2,
+   "y": 951.4,
+   "w": 373.8,
+   "h": 28.8,
+   "text": "7.4.1 Add New EMV Group",
+   "size": 32.57,
+   "color": "#9c9687",
+   "bold": true
+  },
+  {
+   "x": 148.2,
+   "y": 1016.1,
+   "w": 157.8,
+   "h": 20.4,
+   "text": "1. Click Add.",
+   "size": 28.29,
+   "color": "#202020",
+   "bold": false,
+   "runs": [
+    {
+     "text": "1. Click",
+     "bold": false
+    },
+    {
+     "text": " Add.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 627.6,
+   "y": 1598.9,
+   "w": 234.0,
+   "h": 24.6,
+   "text": "Figure 50. EMV Group List",
+   "size": 21.43,
+   "color": "#242424",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 145.2,
+   "y": 1655.7,
+   "w": 439.8,
+   "h": 27.0,
+   "text": "2. Complete all Mandatory (*) fields.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 145.2,
+   "y": 1691.1,
+   "w": 170.4,
+   "h": 30.6,
+   "text": "3. Click Save.",
+   "size": 43.71,
+   "color": "#242424",
+   "bold": true
+  },
+  {
+   "x": 105,
+   "y": 1891,
+   "w": 65,
+   "h": 24,
+   "text": "53",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

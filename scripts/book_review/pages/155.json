@@ -1,0 +1,78 @@
+{
+ "addTexts": [
+  {
+   "x": 162.7,
+   "y": 229.9,
+   "w": 252.8,
+   "h": 25.2,
+   "text": "1. Click Department.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 161.5,
+   "y": 270.7,
+   "w": 758.3,
+   "h": 25.2,
+   "text": "2. Select the required Bank, Merchant, Store, and Department.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 161.5,
+   "y": 311.5,
+   "w": 508.5,
+   "h": 25.8,
+   "text": "3. Select/Update the required parameter.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 160.9,
+   "y": 352.3,
+   "w": 199.3,
+   "h": 25.8,
+   "text": "4. Click Update.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 100,
+   "w": 1280,
+   "h": 126.4,
+   "alt": "Figure 200. Department Parameter Mapping Screen 1",
+   "pointer": "src/assets/book/review-155-100-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 389.8,
+   "w": 1280,
+   "h": 483.2,
+   "alt": "Figure 200. Department Parameter Mapping Screen 1",
+   "pointer": "src/assets/book/review-155-390-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1096,
+   "w": 1280,
+   "h": 488,
+   "alt": "Figure 201. Department Parameter Mapping Screen 2",
+   "pointer": "src/assets/book/review-155-1096-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.",
+ "replaceTables": []
+}

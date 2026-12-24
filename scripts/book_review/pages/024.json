@@ -1,0 +1,56 @@
+{
+ "images": [
+  {
+   "x": 110,
+   "y": 401,
+   "w": 1280,
+   "h": 625,
+   "alt": "Figure 13. Logout Screen",
+   "pointer": "src/assets/book/review-024-401.png.asset.json"
+  },
+  {
+   "x": 170,
+   "y": 1370,
+   "w": 70,
+   "h": 95,
+   "alt": "Notes icon",
+   "pointer": "src/assets/book/review-024-1370.png.asset.json"
+  },
+  {
+   "x": 880,
+   "y": 1250,
+   "w": 510,
+   "h": 275,
+   "alt": "Duplicate session warning",
+   "pointer": "src/assets/book/review-024-1250.png.asset.json"
+  }
+ ],
+ "dropTextsMatching": [
+  "You re",
+  "locged . A session",
+  "+ Reswme your oviginal seselon: ¥ you sill have",
+  "access 10 your",
+  "ssesion, you can sstum to",
+  "o s oo,",
+  "o .",
+  "'Y",
+  ". Endquhdlmhu:\"vwﬂlwom",
+  "'@-",
+  "2 your odigingl sessios, you relum",
+  "cient",
+  "oy",
+  "=50",
+  ". mada",
+  "Notes",
+  ". m:.c';nummnmmum",
+  "mmmm\"ﬁ“ﬁ“\"",
+  "propetly"
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

@@ -1,0 +1,49 @@
+{
+ "addTexts": [
+  {
+   "x": 147.7,
+   "y": 356.5,
+   "w": 697.7,
+   "h": 25.8,
+   "text": "1. Complete all Mandatory (*) and relevant optional fields.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 145.9,
+   "y": 399.2,
+   "w": 232.4,
+   "h": 19.2,
+   "text": "2. Click Download.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 100,
+   "w": 1280,
+   "h": 253.0,
+   "alt": "Figure 204. Download Report Screen",
+   "pointer": "src/assets/book/review-162-100-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 436.7,
+   "w": 1280,
+   "h": 430.3,
+   "alt": "Figure 204. Download Report Screen",
+   "pointer": "src/assets/book/review-162-437-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

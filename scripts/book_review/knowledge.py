@@ -20,8 +20,10 @@ for n in range(2, 205):
     if not ledger[str(n)]['approved']:
         continue
     parts = [' '.join(texts)] if texts else []
+    parts += [f"{line['number']} {line['title']} — page {line['page']}" for line in page.get('contentsLines', [])]
     for table in page['tables']:
         head = [TAG.sub('', c).replace('\n', ' ') for c in table['rows'][0]]
+        parts.append(' | '.join(head))
         for row in table['rows'][1:]:
             cells = [re.sub(r'\s+', ' ', TAG.sub('', c)).strip() for c in row]
             parts.append('; '.join(f'{h}: {c}' for h, c in zip(head, cells) if c))

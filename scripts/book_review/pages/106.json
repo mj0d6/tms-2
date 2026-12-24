@@ -1,0 +1,24 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "addTexts": [
+  {
+   "x": 184.3,
+   "y": 1802.9,
+   "w": 597.4,
+   "h": 25.8,
+   "text": "3. Perform the needed updates and click Update.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "checks": {
+  "text": "matched",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "pending"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

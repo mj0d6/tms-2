@@ -5,7 +5,7 @@
   "tables": "corrected",
   "shape": "matched"
  },
- "notes": "The User Access Request Form is an embedded picture in the guide; it is shown as the original cropped figure. The OCR had turned it into two garbled tables.",
+ "notes": "The User Access Request Form is an embedded picture in the guide; it is shown as the original cropped figure. The OCR had turned it into two garbled tables.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.",
  "replaceTables": [],
  "images": [
   {

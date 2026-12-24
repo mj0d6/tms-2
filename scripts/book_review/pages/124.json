@@ -1,0 +1,97 @@
+{
+ "addTexts": [
+  {
+   "x": 122,
+   "y": 251,
+   "w": 520,
+   "h": 28,
+   "text": "B. Upload (Bulk Entry):",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": true
+  },
+  {
+   "x": 181.3,
+   "y": 292.3,
+   "w": 195.7,
+   "h": 25.2,
+   "text": "1. Click Upload.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 180.1,
+   "y": 1041.0,
+   "w": 625.6,
+   "h": 24.6,
+   "text": "2. Click Sample Records to download the template.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 180.7,
+   "y": 1080.6,
+   "w": 1130.0,
+   "h": 26.4,
+   "text": "3. Fill the template with the department data with mode column value to be “M” (Modify/Edit).",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 180.1,
+   "y": 1123.3,
+   "w": 602.2,
+   "h": 24.6,
+   "text": "4. Click Choose File to select your completed file.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 181.9,
+   "y": 1164.1,
+   "w": 447.9,
+   "h": 25.2,
+   "text": "5. Click Upload to process the batch.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 100,
+   "w": 1280,
+   "h": 140,
+   "alt": "Figure 154. Department List",
+   "pointer": "src/assets/book/review-124-100-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 329.8,
+   "w": 1280,
+   "h": 648.2,
+   "alt": "Figure 154. Department List",
+   "pointer": "src/assets/book/review-124-330-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1201.6,
+   "w": 1280,
+   "h": 488.4000000000001,
+   "alt": "Figure 158. Department Upload Screen 1",
+   "pointer": "src/assets/book/review-124-1202-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

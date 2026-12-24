@@ -78,6 +78,30 @@ describe("Page-by-page conformity ledger", () => {
     expect(cells(199).filter((c) => c === "Numeric without all zeros with length 3")).toHaveLength(2);
     expect(cells(199).filter((c) => c === "Numeric with length 1-2")).toHaveLength(2);
   });
+  it("never approves a page with an unresolved source detail", () => {
+    for (const entry of Object.values(ledger)) {
+      if (entry.pending.length > 0) expect(entry.approved).toBe(false);
+    }
+    expect(ledger['28']?.pending.length).toBeGreaterThan(0);
+  });
+  it('excludes every unresolved page from assistant knowledge', () => {
+    const reviewed = JSON.parse(readFileSync('scripts/knowledge/reviewed.json', 'utf8')) as { page: number }[];
+    for (const row of reviewed) expect(ledger[String(row.page)]?.approved).toBe(true);
+    expect(reviewed.some((row) => row.page === 28)).toBe(false);
+    expect(reviewed.some((row) => row.page === 200)).toBe(true);
+  });
+  it("preserves the restored steps as selectable text", () => {
+    const text = (n: number) => pages[n - 1]?.texts.map((item) => item.text).join(' ') ?? '';
+    expect(text(90)).toContain('3.');
+    expect(text(106)).toContain('1.');
+    expect(text(142)).toContain('4.');
+    expect(text(112)).toContain('Choose File');
+    expect(pages[177]?.images.length).toBeGreaterThan(0);
+  });
+  it("keeps the source figure numbers after screenshot recovery", () => {
+    expect(pages[97]?.texts.some((item) => item.text === 'Figure 115. Merchant Mass Approval/Rejection Screen 2')).toBe(true);
+    expect(pages[118]?.texts.some((item) => item.text === 'Figure 147. Department Upload Screen 1')).toBe(true);
+  });
   it("keeps the approval requirements table of the last page", () =>
     expect(cells(204)).toEqual(
       expect.arrayContaining(["TMS II – Create Account", "TMS II – Reset & Delete Account", "Yes", "No"]),

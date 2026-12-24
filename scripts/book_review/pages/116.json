@@ -1,0 +1,113 @@
+{
+ "replaceTables": [
+  {
+   "x": 124,
+   "y": 556,
+   "w": 1211,
+   "h": 266,
+   "rows": [
+    [
+     "Objective",
+     "Add: Create new department.\nEdit & Update: Update existing department details.\nDelete: Delete an existing department."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker, Aggregator Maker, Aggregator Checker"
+    ],
+    [
+     "",
+     "“Onboarding” Menu -> “Department” Tab"
+    ]
+   ],
+   "columnWidths": [
+    14.864,
+    85.136
+   ],
+   "rowHeights": [
+    53.383458646616546,
+    23.308270676691727,
+    23.308270676691727
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 24
+  },
+  {
+   "x": 120,
+   "y": 946,
+   "w": 859,
+   "h": 60,
+   "rows": [
+    [
+     "Part 1: Maker User — Create New Department"
+    ]
+   ],
+   "columnWidths": [
+    100.0
+   ],
+   "rowHeights": [
+    100.0
+   ],
+   "styles": [
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     }
+    ]
+   ],
+   "fontSize": 28
+  }
+ ],
+ "checks": {
+  "tables": "corrected",
+  "text": "corrected",
+  "numbers": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

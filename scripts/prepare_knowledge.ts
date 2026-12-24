@@ -3,12 +3,16 @@ import { readFile, writeFile } from "node:fs/promises";
 const reviewed: { page: number; section: string; content: string }[] = JSON.parse(
   await readFile("scripts/knowledge/reviewed.json", "utf8"),
 );
-const result = await generateEmbeddings({
-  model: "google/gemini-embedding-2",
-  input: reviewed.map((x) => `${x.section}\n${x.content}`),
-});
-const rows = result.data;
-if (!rows || rows.length !== reviewed.length) throw new Error("Incomplete embeddings");
+const rows: { index: number; embedding: number[] }[] = [];
+for (let offset = 0; offset < reviewed.length; offset += 30) {
+  const batch = reviewed.slice(offset, offset + 30);
+  const result = await generateEmbeddings({
+    model: "google/gemini-embedding-2",
+    input: batch.map((x) => `${x.section}\n${x.content}`),
+  });
+  if (!result.data || result.data.length !== batch.length) throw new Error("Incomplete embeddings");
+  rows.push(...result.data.map((row) => ({ index: row.index + offset, embedding: row.embedding })));
+}
 const quote = (x: string) => `"${x.replaceAll('"', '""')}"`;
 const csv = ["id,source_id,page,section,content,reviewed,embedding"];
 for (let i = 0; i < reviewed.length; i++) {

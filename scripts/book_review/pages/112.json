@@ -1,0 +1,79 @@
+{
+ "addTexts": [
+  {
+   "x": 193.3,
+   "y": 1786.1,
+   "w": 590.8,
+   "h": 25.2,
+   "text": "In case of failure, click View Log for more details.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 165.7,
+   "y": 1041.0,
+   "w": 625.0,
+   "h": 24.6,
+   "text": "2. Click Sample Records to download the template.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 165.7,
+   "y": 1079.4,
+   "w": 991.3,
+   "h": 27.0,
+   "text": "3. Fill the template with the Store data with mode column value to be “D” (Delete).",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 165.1,
+   "y": 1122.7,
+   "w": 602.2,
+   "h": 25.2,
+   "text": "4. Click Choose File to select your completed file.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 166.3,
+   "y": 1164.1,
+   "w": 448.5,
+   "h": 25.2,
+   "text": "5. Click Upload to process the batch.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 370,
+   "w": 1280,
+   "h": 606,
+   "alt": "Figure 136. Store List",
+   "pointer": "src/assets/book/review-112-370-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1201.6,
+   "w": 1280,
+   "h": 460.4000000000001,
+   "alt": "Figure 137, Store Upload Screen 1",
+   "pointer": "src/assets/book/review-112-1202-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

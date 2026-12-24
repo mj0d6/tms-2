@@ -1,0 +1,176 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 573,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "To access the Dashboard screen."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker, Aggregator Maker, Aggregator Checker, MSP"
+    ],
+    [
+     "Navigation",
+     "“Dashboard” Menu"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 124.8,
+   "y": 301.5,
+   "w": 237.6,
+   "h": 30.0,
+   "text": "5. Dashboard",
+   "size": 42.0,
+   "color": "#43514f",
+   "bold": true
+  },
+  {
+   "x": 121.8,
+   "y": 390.9,
+   "w": 1242.0,
+   "h": 26.4,
+   "text": "The TMS2 Dashboard provide an extensive data for terminal monitoring and logging. The Dashboard",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false
+  },
+  {
+   "x": 123.0,
+   "y": 431.7,
+   "w": 1240.8,
+   "h": 27.0,
+   "text": "displays the data in a graphical view to allow the users to visualize and understand the analytics of the",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 123.0,
+   "y": 474.1,
+   "w": 136.2,
+   "h": 25.2,
+   "text": "application.",
+   "size": 28.29,
+   "color": "#1f1f1f",
+   "bold": false
+  },
+  {
+   "x": 150.0,
+   "y": 856.8,
+   "w": 734.4,
+   "h": 26.4,
+   "text": "1. Through the left side menu paned, click Dashboard menu.",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false,
+   "runs": [
+    {
+     "text": "1. Through the left side menu paned, click",
+     "bold": false
+    },
+    {
+     "text": " Dashboard",
+     "bold": true
+    },
+    {
+     "text": " menu.",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 604.8,
+   "y": 1462.9,
+   "w": 279.6,
+   "h": 24.6,
+   "text": "Figure 14. Dashboard Screen 7",
+   "size": 23.14,
+   "color": "#242424",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1875,
+   "w": 65,
+   "h": 24,
+   "text": "25",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [
+  {
+   "x": 119,
+   "y": 358,
+   "w": 1253,
+   "h": 7,
+   "color": "#555555"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

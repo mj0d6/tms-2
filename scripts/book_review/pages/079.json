@@ -1,0 +1,54 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "replaceTables": [
+  {
+   "x": 196,
+   "y": 858,
+   "w": 1110,
+   "h": 406,
+   "rows": [
+    [
+     ""
+    ],
+    [
+     "A. If Approved by Checker User --> Merchant Group record has been deleted\nsuccessfully.\nB. If Rejected by Checker User --> Rejected Merchant Group record in the Pending list\nwith rejected status and rejection reason in the remark field."
+    ]
+   ],
+   "columnWidths": [
+    100.0
+   ],
+   "rowHeights": [
+    7.882,
+    92.118
+   ],
+   "styles": [
+    [
+     {
+      "background": "#555a5e",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 28
+  }
+ ],
+ "checks": {
+  "tables": "corrected",
+  "text": "matched",
+  "numbers": "matched",
+  "shape": "pending"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

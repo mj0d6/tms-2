@@ -1,0 +1,198 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 504,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "To view the terminal parameters."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, MSP"
+    ],
+    [
+     "Navigation",
+     "“Parameter” Menu -> “Parameter View” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 125.4,
+   "y": 292.0,
+   "w": 342.6,
+   "h": 27.0,
+   "text": "7.6 Parameter View",
+   "size": 36.86,
+   "color": "#5e868b",
+   "bold": true
+  },
+  {
+   "x": 122.4,
+   "y": 362.1,
+   "w": 1239.0,
+   "h": 24.6,
+   "text": "The Parameter View module enables the user to view the mapped parameters to the terminals which",
+   "size": 28.29,
+   "color": "#666b6f",
+   "bold": false
+  },
+  {
+   "x": 123.6,
+   "y": 403.5,
+   "w": 918.6,
+   "h": 25.2,
+   "text": "are the supported card schemes, EMV data, external connection details... etc.",
+   "size": 28.29,
+   "color": "#6b7074",
+   "bold": false
+  },
+  {
+   "x": 124.2,
+   "y": 767.5,
+   "w": 450.6,
+   "h": 22.8,
+   "text": "7.6.1 View Terminal Parameter",
+   "size": 32.57,
+   "color": "#9b968c",
+   "bold": true
+  },
+  {
+   "x": 150.6,
+   "y": 832.5,
+   "w": 552.0,
+   "h": 24.6,
+   "text": "1. Select either Merchant or Terminal option.",
+   "size": 28.29,
+   "color": "#787d82",
+   "bold": false,
+   "runs": [
+    {
+     "text": "1. Select either",
+     "bold": false
+    },
+    {
+     "text": " Merchant or Terminal",
+     "bold": true
+    },
+    {
+     "text": " option.",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 149.4,
+   "y": 873.3,
+   "w": 994.8,
+   "h": 25.2,
+   "text": "2. Based on your selection, provide merchant ID or terminal ID in the specific field.",
+   "size": 28.29,
+   "color": "#6b7177",
+   "bold": false
+  },
+  {
+   "x": 149.4,
+   "y": 914.7,
+   "w": 168.0,
+   "h": 19.8,
+   "text": "3. Click View.",
+   "size": 28.29,
+   "color": "#797e83",
+   "bold": false,
+   "runs": [
+    {
+     "text": "3. Click",
+     "bold": false
+    },
+    {
+     "text": " View.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 548.4,
+   "y": 1525.1,
+   "w": 394.2,
+   "h": 19.2,
+   "text": "Figure 70. View Terminal Parameter Screen",
+   "size": 21.43,
+   "color": "#77818a",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1875,
+   "w": 65,
+   "h": 24,
+   "text": "68",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

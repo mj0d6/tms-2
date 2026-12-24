@@ -1,0 +1,346 @@
+{
+ "images": [
+  {
+   "x": 97,
+   "y": 702,
+   "w": 1296,
+   "h": 70.10000000000002,
+   "alt": "Figure 7. Search",
+   "pointer": "src/assets/book/review-019-full-702.png.asset.json"
+  },
+  {
+   "x": 97,
+   "y": 897.2,
+   "w": 1296,
+   "h": 114.79999999999995,
+   "alt": "Figure 7. Search",
+   "pointer": "src/assets/book/review-019-full-897.png.asset.json"
+  },
+  {
+   "x": 880,
+   "y": 315,
+   "w": 465,
+   "h": 115,
+   "alt": "Pending record warning",
+   "pointer": "src/assets/book/review-019-full-315.png.asset.json"
+  },
+  {
+   "x": 880,
+   "y": 1240,
+   "w": 450,
+   "h": 135,
+   "alt": "Figure 8. Filter",
+   "pointer": "src/assets/book/review-019-full-1240.png.asset.json"
+  },
+  {
+   "x": 155,
+   "y": 380,
+   "w": 85,
+   "h": 96,
+   "alt": "Notes icon",
+   "pointer": "src/assets/book/review-019-full-380.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.",
+ "replaceTexts": [
+  {
+   "x": 280.8,
+   "y": 295.5,
+   "w": 590.4,
+   "h": 25.2,
+   "text": "If a record is in the Pending List, it cannot be",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "If",
+     "bold": true
+    },
+    {
+     "text": " a record is in the Pending List, it cannot be",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 280.2,
+   "y": 336.3,
+   "w": 591.6,
+   "h": 25.2,
+   "text": "modified from the Approved List because it is",
+   "size": 28.29,
+   "color": "#242424",
+   "bold": false
+  },
+  {
+   "x": 279.6,
+   "y": 377.1,
+   "w": 107.4,
+   "h": 24.6,
+   "text": "currently",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false
+  },
+  {
+   "x": 435.6,
+   "y": 377.1,
+   "w": 69.6,
+   "h": 19.8,
+   "text": "under",
+   "size": 28.29,
+   "color": "#252525",
+   "bold": false
+  },
+  {
+   "x": 552.0,
+   "y": 377.1,
+   "w": 96.6,
+   "h": 19.8,
+   "text": "Checker",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false
+  },
+  {
+   "x": 695.4,
+   "y": 377.1,
+   "w": 85.2,
+   "h": 15.0,
+   "text": "review.",
+   "size": 28.29,
+   "color": "#242424",
+   "bold": false
+  },
+  {
+   "x": 828.0,
+   "y": 377.1,
+   "w": 43.8,
+   "h": 25.2,
+   "text": "Any",
+   "size": 28.29,
+   "color": "#242424",
+   "bold": false
+  },
+  {
+   "x": 169.8,
+   "y": 418.5,
+   "w": 55.8,
+   "h": 16.8,
+   "text": "Notes",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false
+  },
+  {
+   "x": 280.2,
+   "y": 418.5,
+   "w": 590.4,
+   "h": 24.6,
+   "text": "modifications must be made through the Pending",
+   "size": 28.29,
+   "color": "#242424",
+   "bold": false
+  },
+  {
+   "x": 280.2,
+   "y": 459.9,
+   "w": 48.0,
+   "h": 19.8,
+   "text": "List.",
+   "size": 28.29,
+   "color": "#1e1e1e",
+   "bold": false
+  },
+  {
+   "x": 124.8,
+   "y": 581.8,
+   "w": 415.2,
+   "h": 29.4,
+   "text": "3.3 Search, Filter & Sort",
+   "size": 36.86,
+   "color": "#496d67",
+   "bold": true
+  },
+  {
+   "x": 124.2,
+   "y": 653.4,
+   "w": 182.4,
+   "h": 23.4,
+   "text": "3.3.1 Search",
+   "size": 33.0,
+   "color": "#9a9788",
+   "bold": true
+  },
+  {
+   "x": 672.0,
+   "y": 1022.6,
+   "w": 148.8,
+   "h": 19.2,
+   "text": "Figure 7. Search",
+   "size": 21.43,
+   "color": "#242424",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 123.0,
+   "y": 1081.2,
+   "w": 162.0,
+   "h": 23.4,
+   "text": "3.3.2 Filter",
+   "size": 33.0,
+   "color": "#9a9788",
+   "bold": true
+  },
+  {
+   "x": 123.6,
+   "y": 1145.1,
+   "w": 921.0,
+   "h": 27.0,
+   "text": "Filtering allows users to narrow the list of records based on specific criteria.",
+   "size": 28.29,
+   "color": "#4d4e4d",
+   "bold": false
+  },
+  {
+   "x": 121.8,
+   "y": 1205.7,
+   "w": 199.8,
+   "h": 25.2,
+   "text": "To apply a filter:",
+   "size": 28.29,
+   "color": "#515251",
+   "bold": true
+  },
+  {
+   "x": 167.4,
+   "y": 1264.5,
+   "w": 702.0,
+   "h": 21.6,
+   "text": "1. Click the Filter Data icon = next to the column header.",
+   "size": 28.29,
+   "color": "#4d4e4d",
+   "bold": false
+  },
+  {
+   "x": 165.6,
+   "y": 1305.3,
+   "w": 759.6,
+   "h": 28.2,
+   "text": "2. Select the filter criteria from the list (Contains, Not Contains,",
+   "size": 28.29,
+   "color": "#4c4d4c",
+   "bold": false
+  },
+  {
+   "x": 207.0,
+   "y": 1345.1,
+   "w": 142.8,
+   "h": 27.0,
+   "text": "Equals, etc.)",
+   "size": 28.29,
+   "color": "#4d4e4d",
+   "bold": false
+  },
+  {
+   "x": 1126.8,
+   "y": 1386.1,
+   "w": 135.6,
+   "h": 24.6,
+   "text": "Figure 8. Filter",
+   "size": 28.29,
+   "color": "#4a4b4a",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 123.0,
+   "y": 1467.6,
+   "w": 142.8,
+   "h": 23.4,
+   "text": "3.3.3 Sort",
+   "size": 33.0,
+   "color": "#9a968a",
+   "bold": true
+  },
+  {
+   "x": 122.4,
+   "y": 1530.9,
+   "w": 1243.8,
+   "h": 25.2,
+   "text": "Click the column header. An arrow appears 1 ¥ in the column header. Change the order of the table",
+   "size": 28.29,
+   "color": "#4b4c4b",
+   "bold": false
+  },
+  {
+   "x": 123.0,
+   "y": 1571.7,
+   "w": 1242.6,
+   "h": 25.8,
+   "text": "records based on that column. Depending on the data in the column, the sort uses Alphabetical string,",
+   "size": 28.29,
+   "color": "#4c4d4c",
+   "bold": false
+  },
+  {
+   "x": 121.2,
+   "y": 1614.4,
+   "w": 139.8,
+   "h": 20.4,
+   "text": "or Numeric.",
+   "size": 28.29,
+   "color": "#4d4e4d",
+   "bold": false
+  },
+  {
+   "x": 105,
+   "y": 1894,
+   "w": 65,
+   "h": 24,
+   "text": "19",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  },
+  {
+   "x": 151.9,
+   "y": 775.6,
+   "w": 1215.2,
+   "h": 24.6,
+   "text": "1. Select Field: Choose the desired column to search with (Merchant ID, Terminal Serial Number, etc.).",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 150.1,
+   "y": 817.7,
+   "w": 1202.0,
+   "h": 23.4,
+   "text": "2. Select Search Case: Choose the desired case to search with as Partial, Start with, Ends with, etc.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 150.1,
+   "y": 859.7,
+   "w": 446.7,
+   "h": 24.0,
+   "text": "3. Text field: Enter the search value.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "replaceTables": []
+}

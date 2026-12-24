@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "x": 150,
+   "y": 337,
+   "w": 1215,
+   "h": 390,
+   "alt": "Figure 228. Set Ticket Reminder Screen",
+   "pointer": "src/assets/book/review-178-337.png.asset.json"
+  }
+ ],
+ "dropTextsMatching": [
+  "Reminder",
+  "1202205216547362"
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

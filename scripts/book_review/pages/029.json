@@ -1,0 +1,195 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 552,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "View the configured device models in the system and their associated data."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker"
+    ],
+    [
+     "Navigation",
+     "“Configuration” Menu -> “Device Model” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 124.8,
+   "y": 301.6,
+   "w": 300.0,
+   "h": 28.2,
+   "text": "6.2 Device Model",
+   "size": 36.86,
+   "color": "#496660",
+   "bold": true
+  },
+  {
+   "x": 123.6,
+   "y": 369.3,
+   "w": 1243.2,
+   "h": 25.8,
+   "text": "The Device Model module represent the configured models in the system that can be linked to the",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false
+  },
+  {
+   "x": 123.6,
+   "y": 410.4,
+   "w": 1242.6,
+   "h": 25.8,
+   "text": "terminals. The device model is used during terminal configuration to ensure the correct device model is",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 124.2,
+   "y": 454.0,
+   "w": 106.2,
+   "h": 20.4,
+   "text": "selected.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 124.2,
+   "y": 815.5,
+   "w": 441.0,
+   "h": 24.6,
+   "text": "6.2.1 List & View Device Model",
+   "size": 32.57,
+   "color": "#9b9688",
+   "bold": true
+  },
+  {
+   "x": 151.8,
+   "y": 880.8,
+   "w": 531.0,
+   "h": 25.2,
+   "text": "1. Click the specific Device Model checkbox.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 150.6,
+   "y": 921.9,
+   "w": 171.6,
+   "h": 20.4,
+   "text": "2. Click View.",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "2. Click",
+     "bold": false
+    },
+    {
+     "text": " View.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 619.2,
+   "y": 1492.3,
+   "w": 257.4,
+   "h": 19.2,
+   "text": "Figure 18. Device Model List",
+   "size": 21.86,
+   "color": "#232323",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 580.8,
+   "y": 1768.3,
+   "w": 333.6,
+   "h": 19.8,
+   "text": "Figure 19. View Device Model Screen",
+   "size": 21.86,
+   "color": "#262626",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1880,
+   "w": 65,
+   "h": 24,
+   "text": "29",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

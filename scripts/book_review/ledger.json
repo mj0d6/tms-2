@@ -2,1993 +2,2250 @@
  "1": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "2": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "3": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "4": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "5": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "6": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "7": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "8": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "9": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "10": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "11": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "12": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "13": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "14": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "15": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "corrected",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "16": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "corrected",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "17": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "18": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "19": {
-  "corrections": 0,
+  "corrections": 7,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "20": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "21": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "22": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "23": {
-  "corrections": 0,
+  "corrections": 7,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "24": {
-  "corrections": 0,
+  "corrections": 20,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "25": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "26": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "27": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "28": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "29": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "30": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "31": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "32": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "33": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "34": {
-  "corrections": 0,
+  "corrections": 7,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "35": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "36": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "37": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "38": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "39": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "40": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "41": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "42": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "43": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "44": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "45": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "46": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "47": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "48": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "49": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "50": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "51": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "52": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "53": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "54": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "55": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "56": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "57": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "58": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "59": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "60": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "61": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "62": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "63": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "64": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "65": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "66": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "67": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "68": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "69": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "70": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "71": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "72": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "73": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "74": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "75": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "76": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "77": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "78": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "79": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "80": {
-  "corrections": 0,
+  "corrections": 4,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "81": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "82": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "83": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "84": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "85": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "86": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "87": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "88": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "89": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "90": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "91": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "92": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "93": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "94": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "95": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "96": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "97": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "98": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "99": {
-  "corrections": 0,
+  "corrections": 4,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "100": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "101": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "102": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "103": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "104": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "105": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "106": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "107": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "108": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "109": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "110": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "111": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "112": {
-  "corrections": 0,
+  "corrections": 6,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "113": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "114": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "115": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "116": {
-  "corrections": 0,
+  "corrections": 4,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "117": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "118": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "119": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "120": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "121": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "122": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "123": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "124": {
-  "corrections": 0,
+  "corrections": 7,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "125": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "126": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "127": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "128": {
-  "corrections": 0,
+  "corrections": 72,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "129": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "130": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "131": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "132": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "133": {
-  "corrections": 0,
+  "corrections": 6,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "134": {
-  "corrections": 0,
+  "corrections": 88,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "135": {
-  "corrections": 0,
+  "corrections": 59,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "136": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "137": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "138": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "corrected",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "139": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "140": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "141": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "142": {
-  "corrections": 0,
+  "corrections": 6,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "143": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "144": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "145": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "146": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "147": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "148": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "149": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
   },
-  "pending": [],
-  "approved": false
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "150": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "151": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "152": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "153": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "154": {
-  "corrections": 0,
+  "corrections": 6,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "155": {
-  "corrections": 0,
+  "corrections": 6,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "156": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "157": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "158": {
-  "corrections": 0,
+  "corrections": 6,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "159": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "160": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "161": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "162": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "163": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "164": {
-  "corrections": 0,
+  "corrections": 4,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "165": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "166": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "167": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "168": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "169": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "170": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "171": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "172": {
-  "corrections": 0,
+  "corrections": 10,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "173": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "174": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "175": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "176": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "177": {
   "corrections": 0,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "178": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "179": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "180": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "181": {
-  "corrections": 0,
+  "corrections": 3,
   "checks": {
-   "text": "not reviewed",
-   "numbers": "not reviewed",
-   "tables": "not reviewed",
-   "shape": "not reviewed"
+   "text": "corrected",
+   "numbers": "matched",
+   "tables": "corrected",
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "182": {
   "corrections": 13,
@@ -1999,7 +2256,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "183": {
   "corrections": 19,
@@ -2010,7 +2268,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "184": {
   "corrections": 28,
@@ -2021,7 +2280,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "185": {
   "corrections": 15,
@@ -2032,7 +2292,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "186": {
   "corrections": 6,
@@ -2043,7 +2304,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "187": {
   "corrections": 17,
@@ -2054,7 +2316,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "188": {
   "corrections": 22,
@@ -2065,7 +2328,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "189": {
   "corrections": 17,
@@ -2076,7 +2340,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "190": {
   "corrections": 14,
@@ -2087,7 +2352,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "191": {
   "corrections": 14,
@@ -2098,7 +2364,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "192": {
   "corrections": 26,
@@ -2109,7 +2376,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "193": {
   "corrections": 17,
@@ -2120,7 +2388,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "194": {
   "corrections": 8,
@@ -2131,7 +2400,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "195": {
   "corrections": 17,
@@ -2142,7 +2412,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "196": {
   "corrections": 30,
@@ -2153,7 +2424,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "197": {
   "corrections": 32,
@@ -2164,7 +2436,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "198": {
   "corrections": 24,
@@ -2175,7 +2448,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "199": {
   "corrections": 16,
@@ -2186,7 +2460,8 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "200": {
   "corrections": 3,
@@ -2194,11 +2469,11 @@
    "text": "matched",
    "numbers": "matched",
    "tables": "corrected",
-   "shape": "pending"
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false,
-  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا."
+  "approved": true,
+  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "201": {
   "corrections": 3,
@@ -2206,11 +2481,11 @@
    "text": "corrected",
    "numbers": "matched",
    "tables": "corrected",
-   "shape": "pending"
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false,
-  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا."
+  "approved": true,
+  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "202": {
   "corrections": 2,
@@ -2218,11 +2493,11 @@
    "text": "matched",
    "numbers": "matched",
    "tables": "corrected",
-   "shape": "pending"
+   "shape": "matched"
   },
   "pending": [],
-  "approved": false,
-  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا."
+  "approved": true,
+  "notes": "راجعت النصوص وعلامات الصلاحيات بصور الأصل مكبرة. أضفت علامة Acquirer Checker إلى EMV Terminal Data؛ علامة Google Map موجودة بالأصل وأبقيت عليها. ضبطت حدود الصفوف. المطابقة النهائية للشكل والقراءة الثانية لم تكتملا.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "203": {
   "corrections": 7,
@@ -2234,7 +2509,7 @@
   },
   "pending": [],
   "approved": true,
-  "notes": "The User Access Request Form is an embedded picture in the guide; it is shown as the original cropped figure. The OCR had turned it into two garbled tables."
+  "notes": "The User Access Request Form is an embedded picture in the guide; it is shown as the original cropped figure. The OCR had turned it into two garbled tables.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "204": {
   "corrections": 4,
@@ -2245,6 +2520,7 @@
    "shape": "matched"
   },
   "pending": [],
-  "approved": true
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  }
 }

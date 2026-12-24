@@ -1,0 +1,51 @@
+{
+ "replaceTables": [
+  {
+   "x": 185,
+   "y": 282,
+   "w": 1107,
+   "h": 410,
+   "rows": [
+    [
+     "Result"
+    ],
+    [
+     "A. If Approved by Checker User --> Supported Card Scheme record has been added\nsuccessfully.\n\nB. If Rejected by Checker User --> Rejected Supported Card Scheme record in the\nPending list with rejected status and rejection reason in the remark field."
+    ]
+   ],
+   "columnWidths": [
+    100.0
+   ],
+   "rowHeights": [
+    12,
+    88
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 25
+  }
+ ],
+ "checks": {
+  "tables": "corrected",
+  "text": "matched",
+  "numbers": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

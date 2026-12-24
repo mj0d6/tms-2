@@ -1,0 +1,69 @@
+{
+ "addTexts": [
+  {
+   "x": 192.1,
+   "y": 346.9,
+   "w": 623.2,
+   "h": 24.6,
+   "text": "2. Click Sample Records to download the template.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 192.1,
+   "y": 386.0,
+   "w": 1067.5,
+   "h": 27.0,
+   "text": "3. Fill the template with the Terminal data with mode column value to be “N” (New/Add).",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 190.9,
+   "y": 429.2,
+   "w": 601.0,
+   "h": 25.2,
+   "text": "4. Click Choose File to select your completed file.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 192.7,
+   "y": 470.6,
+   "w": 447.3,
+   "h": 24.6,
+   "text": "5. Click Upload to process the batch.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 508.1,
+   "w": 1280,
+   "h": 463.9,
+   "alt": "Figure 173. Terminal Upload Screen 1",
+   "pointer": "src/assets/book/review-136-508-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1137,
+   "w": 1280,
+   "h": 398,
+   "alt": "Figure 174. Terminal Upload Screen 2",
+   "pointer": "src/assets/book/review-136-1137-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

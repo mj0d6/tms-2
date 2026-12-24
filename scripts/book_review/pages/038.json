@@ -1,0 +1,68 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "addTexts": [
+  {
+   "x": 149.5,
+   "y": 319.9,
+   "w": 786.5,
+   "h": 26.4,
+   "text": "Part 1: Maker User - Edit & Update Supported Card Scheme",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 161.5,
+   "y": 392.6,
+   "w": 864.6,
+   "h": 25.8,
+   "text": "1. Select the specific Supported Card Scheme checkbox and click View.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 100,
+   "w": 1280,
+   "h": 216.39999999999998,
+   "alt": "Figure 31. Supported Card Scheme List",
+   "pointer": "src/assets/book/review-038-100-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 357.4,
+   "w": 1280,
+   "h": 31.700000000000045,
+   "alt": "Figure 31. Supported Card Scheme List",
+   "pointer": "src/assets/book/review-038-357-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 430.1,
+   "w": 1280,
+   "h": 567.9,
+   "alt": "Figure 31. Supported Card Scheme List",
+   "pointer": "src/assets/book/review-038-430-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1098,
+   "w": 1280,
+   "h": 605,
+   "alt": "Figure 32. Edit Supported Card Scheme Screen",
+   "pointer": "src/assets/book/review-038-1098-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "pending"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

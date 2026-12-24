@@ -1,0 +1,69 @@
+{
+ "addTexts": [
+  {
+   "x": 165.1,
+   "y": 330.7,
+   "w": 222.7,
+   "h": 20.4,
+   "text": "1. Click Merchant.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 163.3,
+   "y": 371.6,
+   "w": 515.1,
+   "h": 25.2,
+   "text": "2. Select the required Bank and Merchant.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 163.3,
+   "y": 412.4,
+   "w": 507.3,
+   "h": 25.8,
+   "text": "3. Select/Update the required parameter.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 163.3,
+   "y": 453.8,
+   "w": 196.3,
+   "h": 25.2,
+   "text": "4. Click Update.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 493,
+   "w": 1280,
+   "h": 482,
+   "alt": "Figure 196. Merchant Parameter Mapping Screen 1",
+   "pointer": "src/assets/book/review-153-493-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1197,
+   "w": 1280,
+   "h": 492,
+   "alt": "Figure 197. Merchant Parameter Mapping Screen 2",
+   "pointer": "src/assets/book/review-153-1197-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

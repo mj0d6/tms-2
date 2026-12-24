@@ -1,0 +1,197 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 511,
+   "w": 1185,
+   "h": 306,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rowHeights": [
+    59.47712418300654,
+    20.26143790849673,
+    20.26143790849673
+   ],
+   "rows": [
+    [
+     "Objective",
+     "Add: To create a group that map the card scheme profiles in a single group.\nEdit: To update existing card group by linking additional profiles or delinking\nexisting one.\nDelete: Delete a card group."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker"
+    ],
+    [
+     "Navigation",
+     "“Parameter” Menu -> “Card Group Configuration” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 125.4,
+   "y": 297.5,
+   "w": 498.6,
+   "h": 33.6,
+   "text": "7.2 Card Group Configuration",
+   "size": 41.14,
+   "color": "#47635d",
+   "bold": true
+  },
+  {
+   "x": 123.0,
+   "y": 369.3,
+   "w": 1243.2,
+   "h": 25.2,
+   "text": "The Card Group Configuration module enables the user to group the supported card schemes profile",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false
+  },
+  {
+   "x": 124.8,
+   "y": 410.4,
+   "w": 758.4,
+   "h": 26.4,
+   "text": "under single group per acquirer to be mapped to the terminals.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 123.6,
+   "y": 897.3,
+   "w": 381.0,
+   "h": 28.8,
+   "text": "7.2.1 Add New Card Group",
+   "size": 31.71,
+   "color": "#494949",
+   "bold": true
+  },
+  {
+   "x": 151.2,
+   "y": 962.1,
+   "w": 157.2,
+   "h": 19.8,
+   "text": "1. Click Add.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false,
+   "runs": [
+    {
+     "text": "1. Click",
+     "bold": false
+    },
+    {
+     "text": " Add.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 629.4,
+   "y": 1550.9,
+   "w": 237.0,
+   "h": 19.2,
+   "text": "Figure 40. Card Group List",
+   "size": 21.43,
+   "color": "#242424",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 148.2,
+   "y": 1667.1,
+   "w": 439.8,
+   "h": 27.0,
+   "text": "2. Complete all Mandatory (*) fields.",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false
+  },
+  {
+   "x": 148.2,
+   "y": 1704.7,
+   "w": 169.8,
+   "h": 30.0,
+   "text": "3. Click Save.",
+   "size": 41.14,
+   "color": "#242424",
+   "bold": true
+  },
+  {
+   "x": 105,
+   "y": 1880,
+   "w": 65,
+   "h": 24,
+   "text": "45",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [
+  {
+   "x": 219,
+   "y": 1405,
+   "w": 1036,
+   "h": 8,
+   "color": "#919292"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

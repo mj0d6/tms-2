@@ -1,0 +1,99 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "replaceTexts": [
+  {
+   "x": 222.6,
+   "y": 229.1,
+   "w": 820.2,
+   "h": 25.2,
+   "text": "Note: If rejecting, a justification must be entered in the Remark field.",
+   "size": 28.07,
+   "color": "#252525",
+   "bold": false,
+   "runs": [
+    {
+     "text": "Note: If rejecting, a justification must be entered in the",
+     "bold": false
+    },
+    {
+     "text": " Remark",
+     "bold": true
+    },
+    {
+     "text": " field.",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 508.2,
+   "y": 899.9,
+   "w": 502.8,
+   "h": 19.8,
+   "text": "Figure 103. Merchant Single Approval/Rejection Screen",
+   "size": 21.43,
+   "color": "#262626",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 179.4,
+   "y": 1014.5,
+   "w": 1201.8,
+   "h": 26.4,
+   "text": "4. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+   "size": 28.07,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "4. Mass",
+     "bold": true
+    },
+    {
+     "text": " Approval/Rejection: Select specific checkboxes (or",
+     "bold": false
+    },
+    {
+     "text": " Select All",
+     "bold": true
+    },
+    {
+     "text": " for the current page, up to",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 505.2,
+   "y": 1655.9,
+   "w": 508.2,
+   "h": 22.2,
+   "text": "Figure 104. Merchant Mass Approval/Rejection Screen 1",
+   "size": 21.43,
+   "color": "#252525",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1809,
+   "w": 65,
+   "h": 24,
+   "text": "91",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceTables": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "pending"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

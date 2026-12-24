@@ -1,0 +1,113 @@
+{
+ "replaceTables": [
+  {
+   "x": 117,
+   "y": 549,
+   "w": 1210,
+   "h": 267,
+   "rows": [
+    [
+     "Objective",
+     "Add: Create new merchant.\nEdit & Update: Update merchant details.\nDelete: Delete an existing merchant."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker, Aggregator Maker, Aggregator Checker"
+    ],
+    [
+     "L",
+     "Menu -> “Merchant” Tab"
+    ]
+   ],
+   "columnWidths": [
+    14.711,
+    85.289
+   ],
+   "rowHeights": [
+    53.558052434456926,
+    23.220973782771537,
+    23.220973782771537
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 24
+  },
+  {
+   "x": 122,
+   "y": 941,
+   "w": 860,
+   "h": 60,
+   "rows": [
+    [
+     "Part 1: Maker User — Create New Merchant"
+    ]
+   ],
+   "columnWidths": [
+    100.0
+   ],
+   "rowHeights": [
+    100.0
+   ],
+   "styles": [
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     }
+    ]
+   ],
+   "fontSize": 28
+  }
+ ],
+ "checks": {
+  "tables": "corrected",
+  "text": "corrected",
+  "numbers": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

@@ -71,7 +71,7 @@ def apply_page(n: int, review: dict) -> int:
     changed += len(page['texts']) - len(kept)
     page['texts'] = kept
     for text in review.get('addTexts', []):
-        if not any(old['text'] == text['text'] for old in page['texts']):
+        if not any(old['text'] == text['text'] and abs(old['x'] - text['x']) < 2 and abs(old['y'] - text['y']) < 2 for old in page['texts']):
             page['texts'].append(text)
             changed += 1
     if 'images' in review:
@@ -82,6 +82,9 @@ def apply_page(n: int, review: dict) -> int:
         if images != page['images']:
             changed += 1
             page['images'] = images
+    if 'replaceTexts' in review and page['texts'] != review['replaceTexts']:
+        changed += 1
+        page['texts'] = review['replaceTexts']
     file.write_text(json.dumps(page, ensure_ascii=False, separators=(',', ':')))
     return changed
 
@@ -117,7 +120,7 @@ def main() -> None:
             entry['pending'] = review.get('pending', [])
             if review.get('notes'):
                 entry['notes'] = review['notes']
-            entry['approved'] = all(v != 'pending' for v in entry['checks'].values()) and not entry['pending']
+            entry['approved'] = all(v in ('matched', 'corrected') for v in entry['checks'].values()) and not entry['pending']
         else:
             entry.update({'checks': {name: 'not reviewed' for name in CHECKS}, 'pending': [], 'approved': False})
         ledger[str(n)] = entry

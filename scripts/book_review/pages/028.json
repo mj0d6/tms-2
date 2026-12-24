@@ -1,0 +1,178 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 459,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "View the configured device types in the system and their associated data."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker"
+    ],
+    [
+     "Navigation",
+     "“Configuration” Menu -> “Device Type” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 136.2,
+   "y": 247.2,
+   "w": 276.6,
+   "h": 31.8,
+   "text": "6.1 Device Type",
+   "size": 38.05,
+   "color": "#757e84",
+   "bold": true
+  },
+  {
+   "x": 135.0,
+   "y": 317.1,
+   "w": 1241.4,
+   "h": 25.8,
+   "text": "The Device Type module represent the configured types in the system that can be linked to the terminals.",
+   "size": 28.29,
+   "color": "#747d82",
+   "bold": false
+  },
+  {
+   "x": 135.0,
+   "y": 358.5,
+   "w": 1182.6,
+   "h": 26.4,
+   "text": "The device type is used during terminal configuration to ensure the correct device type is selected.",
+   "size": 28.29,
+   "color": "#6c757b",
+   "bold": false
+  },
+  {
+   "x": 137.4,
+   "y": 783.9,
+   "w": 419.4,
+   "h": 28.8,
+   "text": "6.1.1 List & View Device Type",
+   "size": 31.71,
+   "color": "#9b958c",
+   "bold": true
+  },
+  {
+   "x": 163.8,
+   "y": 848.1,
+   "w": 514.2,
+   "h": 25.2,
+   "text": "1. Click the specific Device Type checkbox.",
+   "size": 28.29,
+   "color": "#5e555a",
+   "bold": false
+  },
+  {
+   "x": 162.6,
+   "y": 888.9,
+   "w": 169.8,
+   "h": 19.8,
+   "text": "2. Click View.",
+   "size": 28.29,
+   "color": "#524d4c",
+   "bold": false
+  },
+  {
+   "x": 639.6,
+   "y": 1439.3,
+   "w": 243.0,
+   "h": 25.2,
+   "text": "Figure 16. Device Type List",
+   "size": 21.43,
+   "color": "#656b6f",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 602.4,
+   "y": 1737.5,
+   "w": 318.6,
+   "h": 19.2,
+   "text": "Figure 17. View Device Type Screen",
+   "size": 21.43,
+   "color": "#777d80",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1830,
+   "w": 65,
+   "h": 24,
+   "text": "28",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "pending"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

@@ -1,0 +1,79 @@
+{
+ "addTexts": [
+  {
+   "x": 190.9,
+   "y": 1788.5,
+   "w": 939.0,
+   "h": 24.6,
+   "text": "6. Verify the upload result, the total number of Successful and Failed records.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 190.3,
+   "y": 1088.4,
+   "w": 624.4,
+   "h": 25.2,
+   "text": "2. Click Sample Records to download the template.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 190.3,
+   "y": 1128.7,
+   "w": 1098.1,
+   "h": 26.4,
+   "text": "3. Fill the template with the Terminal data with mode column value to be “M” (Modify/Edit).",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 190.9,
+   "y": 1212.1,
+   "w": 447.3,
+   "h": 24.6,
+   "text": "5. Click Upload to process the batch.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 189.7,
+   "y": 1170.7,
+   "w": 601.0,
+   "h": 24.6,
+   "text": "4. Click Choose File to select your completed file.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 374,
+   "w": 1280,
+   "h": 651,
+   "alt": "Figure 181. Terminal List",
+   "pointer": "src/assets/book/review-142-374-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1249.6,
+   "w": 1280,
+   "h": 475.4000000000001,
+   "alt": "Figure 182. Terminal Upload Screen 1",
+   "pointer": "src/assets/book/review-142-1250-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

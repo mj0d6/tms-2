@@ -1,0 +1,228 @@
+{
+ "replaceTexts": [
+  {
+   "x": 136.2,
+   "y": 233.4,
+   "w": 345.0,
+   "h": 33.6,
+   "text": "8.2 Merchant Group",
+   "size": 39.0,
+   "color": "#545857",
+   "bold": true
+  },
+  {
+   "x": 135.0,
+   "y": 303.9,
+   "w": 1247.4,
+   "h": 27.0,
+   "text": "The Merchant Group module enables the user to create group to be used to organize number of",
+   "size": 28.29,
+   "color": "#4f5352",
+   "bold": false
+  },
+  {
+   "x": 136.8,
+   "y": 345.3,
+   "w": 1244.4,
+   "h": 27.6,
+   "text": "merchants under the same acquirer. This module is optional and mainly used in specific market models.",
+   "size": 28.29,
+   "color": "#4f5352",
+   "bold": false
+  },
+  {
+   "x": 136.8,
+   "y": 386.1,
+   "w": 939.0,
+   "h": 25.8,
+   "text": "E.g., the group could represent the UNN owner for Model 5: Multi-brand Group",
+   "size": 28.29,
+   "color": "#4f5352",
+   "bold": false
+  },
+  {
+   "x": 137.4,
+   "y": 830.5,
+   "w": 447.0,
+   "h": 28.8,
+   "text": "8.2.1 Add New Merchant Group",
+   "size": 32.57,
+   "color": "#9b9687",
+   "bold": true
+  },
+  {
+   "x": 151.8,
+   "y": 902.7,
+   "w": 655.2,
+   "h": 26.4,
+   "text": "Part 1: Maker User — Create New Merchant Group",
+   "size": 28.29,
+   "color": "#456660",
+   "bold": false,
+   "runs": [
+    {
+     "text": "Part",
+     "bold": true
+    },
+    {
+     "text": " 1: Maker User — Create New Merchant Group",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 163.2,
+   "y": 974.1,
+   "w": 157.2,
+   "h": 19.8,
+   "text": "1. Click Add.",
+   "size": 28.29,
+   "color": "#242424",
+   "bold": false,
+   "runs": [
+    {
+     "text": "1. Click",
+     "bold": false
+    },
+    {
+     "text": " Add.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 619.2,
+   "y": 1637.9,
+   "w": 280.8,
+   "h": 19.2,
+   "text": "Figure 73. Merchant Group List",
+   "size": 21.43,
+   "color": "#2a2a2a",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1810,
+   "w": 65,
+   "h": 24,
+   "text": "71",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 484,
+   "w": 1185,
+   "h": 265,
+   "fontSize": 24,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rowHeights": [
+    53,
+    23.5,
+    23.5
+   ],
+   "rows": [
+    [
+     "Objective",
+     "Add: Create new Merchant group.\nEdit: Update Merchant group details.\nDelete: Delete a Merchant Group."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker"
+    ],
+    [
+     "Navigation",
+     "“Onboarding” Menu -> “Merchant Group” Tab"
+    ]
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceRules": [
+  {
+   "x": 136,
+   "y": 886,
+   "w": 868,
+   "h": 2,
+   "color": "#555a5e"
+  },
+  {
+   "x": 136,
+   "y": 947,
+   "w": 868,
+   "h": 2,
+   "color": "#555a5e"
+  },
+  {
+   "x": 136,
+   "y": 886,
+   "w": 2,
+   "h": 61,
+   "color": "#555a5e"
+  },
+  {
+   "x": 1004,
+   "y": 886,
+   "w": 2,
+   "h": 61,
+   "color": "#555a5e"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "tables": "corrected",
+  "numbers": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

@@ -1,0 +1,135 @@
+{
+ "addTexts": [
+  {
+   "x": 194.5,
+   "y": 1069.2,
+   "w": 158.5,
+   "h": 19.8,
+   "text": "1. Click Add.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 1106.7,
+   "w": 1280,
+   "h": 594.3,
+   "alt": "Figure 168. Terminal List",
+   "pointer": "src/assets/book/review-133-1107-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.",
+ "replaceTables": [
+  {
+   "x": 137,
+   "y": 490,
+   "w": 1217,
+   "h": 266,
+   "rows": [
+    [
+     "Objective",
+     "Add: Create new terminal.\nEdit & Update: Update existing terminal details.\nDelete: Delete an existing terminal."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker, Aggregator Maker, Aggregator Checker, MSP"
+    ],
+    [
+     "Navigation",
+     "“Onboarding” Menu -> “Terminal” Tab"
+    ]
+   ],
+   "columnWidths": [
+    14.79,
+    85.21
+   ],
+   "rowHeights": [
+    53.383458646616546,
+    23.308270676691727,
+    23.308270676691727
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#939393",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 24
+  },
+  {
+   "x": 133,
+   "y": 879,
+   "w": 862,
+   "h": 60,
+   "rows": [
+    [
+     "Part 1: Maker User — Create New Terminal"
+    ]
+   ],
+   "columnWidths": [
+    100.0
+   ],
+   "rowHeights": [
+    100.0
+   ],
+   "styles": [
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     }
+    ]
+   ],
+   "fontSize": 28
+  }
+ ]
+}

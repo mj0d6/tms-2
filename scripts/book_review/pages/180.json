@@ -1,0 +1,174 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 504,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "To monitor the faults of the terminals."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker, MSP"
+    ],
+    [
+     "Navigation",
+     "“POS Monitoring” Menu -> “Fault Monitoring” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 123.0,
+   "y": 291.5,
+   "w": 345.6,
+   "h": 33.0,
+   "text": "10.4 Fault Monitoring",
+   "size": 38.14,
+   "color": "#717e83",
+   "bold": true
+  },
+  {
+   "x": 119.4,
+   "y": 362.1,
+   "w": 1240.2,
+   "h": 25.8,
+   "text": "The Fault Monitoring module support the monitoring of the faults of the terminals in a tabular and chart",
+   "size": 28.29,
+   "color": "#606e73",
+   "bold": false
+  },
+  {
+   "x": 120.0,
+   "y": 403.5,
+   "w": 85.8,
+   "h": 19.8,
+   "text": "format.",
+   "size": 28.29,
+   "color": "#6c797e",
+   "bold": false
+  },
+  {
+   "x": 123.0,
+   "y": 827.5,
+   "w": 80.4,
+   "h": 22.8,
+   "text": "10.4.1",
+   "size": 32.57,
+   "color": "#9b968c",
+   "bold": true
+  },
+  {
+   "x": 271.2,
+   "y": 827.5,
+   "w": 165.0,
+   "h": 23.4,
+   "text": "View Faults",
+   "size": 32.57,
+   "color": "#9b958d",
+   "bold": true
+  },
+  {
+   "x": 147.6,
+   "y": 891.9,
+   "w": 677.4,
+   "h": 24.0,
+   "text": "1. View the faults summary in tabular and chart format.",
+   "size": 28.29,
+   "color": "#737a7f",
+   "bold": false
+  },
+  {
+   "x": 145.8,
+   "y": 933.3,
+   "w": 716.4,
+   "h": 20.4,
+   "text": "2. Double click on fault to view the associated terminal list.",
+   "size": 28.29,
+   "color": "#70787d",
+   "bold": false
+  },
+  {
+   "x": 581.4,
+   "y": 1457.3,
+   "w": 322.8,
+   "h": 19.2,
+   "text": "Figure 231. Fault Monitoring Screen",
+   "size": 21.43,
+   "color": "#7f8a96",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1875,
+   "w": 65,
+   "h": 24,
+   "text": "180",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

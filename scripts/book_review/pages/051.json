@@ -1,0 +1,188 @@
+{
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 512,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "View the configured EMV terminal data configured in the system."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker"
+    ],
+    [
+     "Navigation",
+     "“Parameter” Menu -> “EMV Terminal Data” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 126.6,
+   "y": 301.6,
+   "w": 391.8,
+   "h": 27.6,
+   "text": "7.3 EMV Terminal Data",
+   "size": 36.86,
+   "color": "#475e5a",
+   "bold": true
+  },
+  {
+   "x": 123.6,
+   "y": 370.5,
+   "w": 1240.8,
+   "h": 25.8,
+   "text": "The EMV Terminal Data module represent the configured EMV Data in the system to be grouped and",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false
+  },
+  {
+   "x": 125.4,
+   "y": 412.5,
+   "w": 299.4,
+   "h": 25.2,
+   "text": "mapped to the terminals.",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false
+  },
+  {
+   "x": 124.8,
+   "y": 834.7,
+   "w": 522.0,
+   "h": 23.4,
+   "text": "7.3.1 List & View EMV Terminal Data",
+   "size": 32.57,
+   "color": "#9b9688",
+   "bold": true
+  },
+  {
+   "x": 151.8,
+   "y": 899.1,
+   "w": 618.6,
+   "h": 25.2,
+   "text": "1. Select the specific EMV Terminal Data checkbox.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 150.0,
+   "y": 941.2,
+   "w": 171.6,
+   "h": 20.4,
+   "text": "2. Click View.",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "2. Click",
+     "bold": false
+    },
+    {
+     "text": " View.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 592.8,
+   "y": 1540.1,
+   "w": 309.6,
+   "h": 19.8,
+   "text": "Figure 48. EMV Terminal Data List",
+   "size": 21.43,
+   "color": "#262626",
+   "bold": false,
+   "runs": [
+    {
+     "text": "Figure 48.",
+     "bold": false
+    },
+    {
+     "text": " EMV",
+     "bold": true
+    },
+    {
+     "text": " Terminal Data List",
+     "bold": false
+    }
+   ],
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1880,
+   "w": 65,
+   "h": 24,
+   "text": "51",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "replaceRules": [],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

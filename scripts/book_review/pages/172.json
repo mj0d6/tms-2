@@ -1,0 +1,170 @@
+{
+ "addTexts": [
+  {
+   "x": 125.5,
+   "y": 851.9,
+   "w": 314.0,
+   "h": 28.8,
+   "text": "10.3.1 Open Ticket",
+   "size": 30,
+   "color": "#555a5e",
+   "bold": true
+  },
+  {
+   "x": 149.5,
+   "y": 916.1,
+   "w": 465.9,
+   "h": 20.4,
+   "text": "1. Click Manual Ticket Generation icon",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 125.5,
+   "y": 294.1,
+   "w": 482.7,
+   "h": 33.0,
+   "text": "10.3 Manual Ticketing Screen",
+   "size": 30,
+   "color": "#555a5e",
+   "bold": true
+  },
+  {
+   "x": 121.3,
+   "y": 362.5,
+   "w": 1241.0,
+   "h": 25.8,
+   "text": "The Manual Ticketing Screen module supports the monitoring of the manually created tickets in the",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 122.5,
+   "y": 403.4,
+   "w": 1240.4,
+   "h": 25.8,
+   "text": "system, through this module the user will be able to view, search, and download to an excel sheet all of",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 121.9,
+   "y": 444.8,
+   "w": 1241.0,
+   "h": 25.8,
+   "text": "the Open tickets. In addition, the user can create a new ticket, close the tickets, update ticket, re-open",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 121.3,
+   "y": 486.8,
+   "w": 345.2,
+   "h": 21.6,
+   "text": "ticket, and view notifications.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 590,
+   "w": 1185,
+   "h": 166,
+   "fontSize": 24,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "To monitor and manage the manually created tickets."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker, MSP"
+    ],
+    [
+     "Navigation",
+     "“POS Monitoring” Menu -> “Manual Ticketing Screen” Tab"
+    ]
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 100,
+   "w": 1280,
+   "h": 180,
+   "alt": "Figure 218. Manual Ticketing List Screen",
+   "pointer": "src/assets/book/review-172-100-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 950,
+   "w": 1280,
+   "h": 472,
+   "alt": "Figure 218. Manual Ticketing List Screen",
+   "pointer": "src/assets/book/review-172-950-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

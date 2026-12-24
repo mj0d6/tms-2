@@ -1,0 +1,259 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "replaceTexts": [
+  {
+   "x": 273.0,
+   "y": 244.5,
+   "w": 954.0,
+   "h": 25.2,
+   "text": "Terminal that has been added, modified, or deleted by MSP user must be",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false,
+   "runs": [
+    {
+     "text": "Terminal that has been added, modified, or deleted by",
+     "bold": false
+    },
+    {
+     "text": " MSP",
+     "bold": true
+    },
+    {
+     "text": " user must be",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 274.8,
+   "y": 286.5,
+   "w": 641.4,
+   "h": 25.2,
+   "text": "reviewed and approved by an Acquirer Checker user.",
+   "size": 28.29,
+   "color": "#242424",
+   "bold": false,
+   "runs": [
+    {
+     "text": "reviewed and approved by an",
+     "bold": false
+    },
+    {
+     "text": " Acquirer",
+     "bold": true
+    },
+    {
+     "text": " Checker user.",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 150.6,
+   "y": 492.3,
+   "w": 647.4,
+   "h": 27.0,
+   "text": "Part 2: Checker User - Review & Approve/Reject",
+   "size": 28.29,
+   "color": "#486860",
+   "bold": false,
+   "runs": [
+    {
+     "text": "Part",
+     "bold": true
+    },
+    {
+     "text": " 2: Checker User - Review & Approve/Reject",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 194.4,
+   "y": 564.3,
+   "w": 381.6,
+   "h": 25.2,
+   "text": "1. Navigate to the Pending List.",
+   "size": 28.29,
+   "color": "#202020",
+   "bold": false
+  },
+  {
+   "x": 193.2,
+   "y": 605.1,
+   "w": 717.6,
+   "h": 25.8,
+   "text": "2. Process the records using one of the following methods:",
+   "size": 28.29,
+   "color": "#202020",
+   "bold": false
+  },
+  {
+   "x": 202.8,
+   "y": 645.9,
+   "w": 1180.8,
+   "h": 26.4,
+   "text": "a. Single Approval/Rejection: Select the record checkbox — Click View — Select Approve or",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "a. Single",
+     "bold": false
+    },
+    {
+     "text": " Approval/Rejection:",
+     "bold": true
+    },
+    {
+     "text": " Select the record checkbox — Click",
+     "bold": false
+    },
+    {
+     "text": " View",
+     "bold": true
+    },
+    {
+     "text": " — Select",
+     "bold": false
+    },
+    {
+     "text": " Approve or",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 246.0,
+   "y": 687.1,
+   "w": 81.6,
+   "h": 25.2,
+   "text": "Reject.",
+   "size": 28.29,
+   "color": "#262626",
+   "bold": true
+  },
+  {
+   "x": 246.6,
+   "y": 746.1,
+   "w": 821.4,
+   "h": 26.4,
+   "text": "Note: If rejecting, a justification must be entered in the Remark field.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false,
+   "runs": [
+    {
+     "text": "Note: If rejecting, a justification must be entered in the",
+     "bold": false
+    },
+    {
+     "text": " Remark",
+     "bold": true
+    },
+    {
+     "text": " field.",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 509.4,
+   "y": 1417.3,
+   "w": 498.6,
+   "h": 20.4,
+   "text": "Figure 175. Terminal Single Approval/Rejection Screen",
+   "size": 23.14,
+   "color": "#242424",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 202.2,
+   "y": 1532.7,
+   "w": 1177.8,
+   "h": 27.0,
+   "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "b. Mass",
+     "bold": true
+    },
+    {
+     "text": " Approval/Rejection: Select specific checkboxes (or",
+     "bold": false
+    },
+    {
+     "text": " Select All",
+     "bold": true
+    },
+    {
+     "text": " for the current page, up to",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "x": 246.6,
+   "y": 1574.7,
+   "w": 484.8,
+   "h": 27.0,
+   "text": "100 records) — Click Approve or Reject.",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false,
+   "runs": [
+    {
+     "text": "100 records) — Click",
+     "bold": false
+    },
+    {
+     "text": " Approve or Reject.",
+     "bold": true
+    }
+   ]
+  },
+  {
+   "x": 105,
+   "y": 1804,
+   "w": 65,
+   "h": 24,
+   "text": "137",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 789,
+   "w": 1280,
+   "h": 621,
+   "alt": "Figure 175. Terminal Single Approval/Rejection Screen",
+   "pointer": "/dev-server/src/assets/book/revised-137-0-8c2bbcfd226e.png.asset.json"
+  },
+  {
+   "x": 161,
+   "y": 238,
+   "w": 95,
+   "h": 90,
+   "alt": "Notes icon",
+   "pointer": "src/assets/book/notes-final-137-238.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "pending"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

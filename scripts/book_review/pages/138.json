@@ -1,0 +1,43 @@
+{
+ "replaceTexts": [
+  {
+   "x": 489.6,
+   "y": 934.3,
+   "w": 502.8,
+   "h": 19.2,
+   "text": "Figure 176. Terminal Mass Approval/Rejection Screen 1",
+   "size": 21.86,
+   "color": "#706f72",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 491.4,
+   "y": 1696.0,
+   "w": 504.6,
+   "h": 19.2,
+   "text": "Figure 177. Terminal Mass Approval/Rejection Screen 2",
+   "size": 21.86,
+   "color": "#848a8d",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1779,
+   "w": 65,
+   "h": 24,
+   "text": "138",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "checks": {
+  "numbers": "corrected",
+  "text": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

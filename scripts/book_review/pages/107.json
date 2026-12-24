@@ -1,0 +1,69 @@
+{
+ "addTexts": [
+  {
+   "x": 196.9,
+   "y": 986.4,
+   "w": 626.2,
+   "h": 25.2,
+   "text": "2. Click Sample Records to download the template.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 196.9,
+   "y": 1025.4,
+   "w": 1054.9,
+   "h": 27.0,
+   "text": "3. Fill the template with the store data with mode column value to be “M” (Modify/Edit).",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 195.7,
+   "y": 1068.6,
+   "w": 602.8,
+   "h": 25.2,
+   "text": "4. Click Choose File to select your completed file.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 196.9,
+   "y": 1109.4,
+   "w": 448.5,
+   "h": 28.8,
+   "text": "5. Click Upload to process the batch.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 319,
+   "w": 1280,
+   "h": 605,
+   "alt": "Figure 128. Store List",
+   "pointer": "src/assets/book/review-107-319-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1148.7,
+   "w": 1280,
+   "h": 387.29999999999995,
+   "alt": "Figure 129. Store Upload Screen 1",
+   "pointer": "src/assets/book/review-107-1149-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

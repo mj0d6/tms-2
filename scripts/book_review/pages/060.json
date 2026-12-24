@@ -1,0 +1,42 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "addTexts": [
+  {
+   "x": 161.5,
+   "y": 1062.0,
+   "w": 171.1,
+   "h": 19.8,
+   "text": "3. Click View.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 100,
+   "w": 1280,
+   "h": 518,
+   "alt": "Figure 59. Add Terminal Parameters Screen",
+   "pointer": "src/assets/book/review-060-100-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1099.5,
+   "w": 1280,
+   "h": 563.5,
+   "alt": "Figure 60. Terminal Parameters List",
+   "pointer": "src/assets/book/review-060-1100-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "pending"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

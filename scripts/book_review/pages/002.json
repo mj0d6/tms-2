@@ -1,0 +1,146 @@
+{
+ "replaceTables": [
+  {
+   "x": 115,
+   "y": 330,
+   "w": 1263,
+   "h": 65,
+   "rows": [
+    [
+     "Revision History"
+    ]
+   ],
+   "columnWidths": [
+    100.0
+   ],
+   "rowHeights": [
+    100
+   ],
+   "styles": [
+    [
+     {
+      "background": "#555a5e",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 24
+  },
+  {
+   "x": 115,
+   "y": 400,
+   "w": 1263,
+   "h": 124,
+   "rows": [
+    [
+     "Version#",
+     "Date",
+     "Description",
+     "Author"
+    ],
+    [
+     "1.0",
+     "9-Apr-26",
+     "First final version of the TMS2 user guide\nfor externals.",
+     "Reem I. Almousa"
+    ]
+   ],
+   "columnWidths": [
+    11.085,
+    15.281,
+    45.685,
+    27.949
+   ],
+   "rowHeights": [
+    40,
+    60
+   ],
+   "styles": [
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     }
+    ]
+   ],
+   "fontSize": 24
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "replaceTexts": [
+  {
+   "x": 135.6,
+   "y": 248.8,
+   "w": 444.6,
+   "h": 30.6,
+   "text": "Document Control Sheet",
+   "size": 42.86,
+   "color": "#5c8083",
+   "bold": true
+  },
+  {
+   "x": 105,
+   "y": 1832,
+   "w": 65,
+   "h": 24,
+   "text": "2",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

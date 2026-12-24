@@ -1,0 +1,162 @@
+{
+ "replaceTables": [
+  {
+   "x": 122,
+   "y": 540,
+   "w": 1212,
+   "h": 184,
+   "rows": [
+    [
+     "Objective",
+     "Download: Download the specific report type in the desired format."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Aggregator Maker, MSP"
+    ],
+    [
+     "Navigation",
+     "“Reports” Menu"
+    ]
+   ],
+   "columnWidths": [
+    14.851,
+    85.149
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 24
+  },
+  {
+   "x": 122,
+   "y": 847,
+   "w": 1255,
+   "h": 550,
+   "rows": [
+    [
+     "",
+     "Report",
+     "Description"
+    ],
+    [
+     "Vendor Report",
+     "SLM Call",
+     "This report provides information about the tickets that has been\nassigned to the respective SLM. It enables the user to download\nthe report in Daily or History option.\n\nDaily: If the user selects the Daily option, the generated report\nwill be based on the current date.\n\nHistory: If the user selects the History option, the generated\nreport data will be between given date range, “Start” and “End”\nDate (The end date selection will be till one day before the\ncurrent date)."
+    ]
+   ],
+   "columnWidths": [
+    13.705,
+    23.347,
+    62.948
+   ],
+   "rowHeights": [
+    11,
+    89
+   ],
+   "styles": [
+    [
+     {
+      "background": "#555a5e",
+      "color": "#f5f5f5",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#555a5e",
+      "color": "#f5f5f5",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#555a5e",
+      "color": "#f5f5f5",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 25,
+   "rowSpans": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ]
+  }
+ ],
+ "checks": {
+  "tables": "corrected",
+  "text": "corrected",
+  "numbers": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

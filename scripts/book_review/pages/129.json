@@ -1,0 +1,69 @@
+{
+ "addTexts": [
+  {
+   "x": 177.1,
+   "y": 1054.2,
+   "w": 627.4,
+   "h": 25.2,
+   "text": "2. Click Sample Records to download the template.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 177.1,
+   "y": 1092.6,
+   "w": 1070.5,
+   "h": 28.2,
+   "text": "3. Fill the template with the department data with mode column value to be “D” (Delete).",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 175.9,
+   "y": 1136.5,
+   "w": 605.2,
+   "h": 25.2,
+   "text": "4. Click Choose File to select your completed file.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 177.1,
+   "y": 1177.9,
+   "w": 449.7,
+   "h": 24.6,
+   "text": "5. Click Upload to process the batch.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 351,
+   "w": 1280,
+   "h": 641,
+   "alt": "Figure 162. Department List",
+   "pointer": "src/assets/book/review-129-351-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1215.4,
+   "w": 1280,
+   "h": 395.5999999999999,
+   "alt": "Figure 163. Department Upload Screen 1",
+   "pointer": "src/assets/book/review-129-1215-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

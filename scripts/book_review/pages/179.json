@@ -1,0 +1,111 @@
+{
+ "replaceTexts": [
+  {
+   "x": 139.8,
+   "y": 227.3,
+   "w": 83.4,
+   "h": 23.4,
+   "text": "10.3.5",
+   "size": 33.43,
+   "color": "#9a9788",
+   "bold": true
+  },
+  {
+   "x": 287.4,
+   "y": 227.3,
+   "w": 171.6,
+   "h": 23.4,
+   "text": "Close Ticket",
+   "size": 33.43,
+   "color": "#9a9788",
+   "bold": true
+  },
+  {
+   "x": 180.6,
+   "y": 292.5,
+   "w": 461.4,
+   "h": 25.2,
+   "text": "1. Select the specific Ticket checkbox.",
+   "size": 28.29,
+   "color": "#222222",
+   "bold": false
+  },
+  {
+   "x": 178.8,
+   "y": 333.3,
+   "w": 304.8,
+   "h": 21.0,
+   "text": "2. Click Close Ticket icon",
+   "size": 28.29,
+   "color": "#232323",
+   "bold": false
+  },
+  {
+   "x": 610.8,
+   "y": 885.9,
+   "w": 297.0,
+   "h": 19.8,
+   "text": "Figure 229. Ticketing List Screen",
+   "size": 22.29,
+   "color": "#232323",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 178.8,
+   "y": 1001.8,
+   "w": 268.2,
+   "h": 20.4,
+   "text": "3. Click Close Tickets.",
+   "size": 28.29,
+   "color": "#212121",
+   "bold": false
+  },
+  {
+   "x": 616.2,
+   "y": 1460.1,
+   "w": 284.4,
+   "h": 19.2,
+   "text": "Figure 230. Close Ticket Screen",
+   "size": 22.29,
+   "color": "#272727",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1807,
+   "w": 65,
+   "h": 24,
+   "text": "179",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 371,
+   "w": 1280,
+   "h": 509,
+   "alt": "Figure 229. Ticketing List Screen",
+   "pointer": "src/assets/book/review-179-full-371.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1040,
+   "w": 1280,
+   "h": 410,
+   "alt": "Figure 230. Close Ticket Screen",
+   "pointer": "src/assets/book/review-179-full-1040.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "tables": "corrected",
+  "numbers": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

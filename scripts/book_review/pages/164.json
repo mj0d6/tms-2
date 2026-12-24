@@ -1,0 +1,67 @@
+{
+ "addTexts": [
+  {
+   "x": 148.9,
+   "y": 650.7,
+   "w": 1215.2,
+   "h": 25.8,
+   "text": "2. Click on the specific Terminal and navigate through the tabs for more details such as terminal",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 189.7,
+   "y": 692.2,
+   "w": 1173.2,
+   "h": 25.2,
+   "text": "details, Terminal Location, Device Type, Status, Terminal Locator Map, and Terminal",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 190.3,
+   "y": 733.6,
+   "w": 196.9,
+   "h": 25.2,
+   "text": "Synchronization.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 336,
+   "w": 1280,
+   "h": 304,
+   "alt": "Figure 206. Terminal Monitoring Screen Filter",
+   "pointer": "src/assets/book/review-164-336-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 574,
+   "w": 1280,
+   "h": 66,
+   "alt": "Figure 207. Terminal Manitoring Screen Terminal View",
+   "pointer": "src/assets/book/review-164-574-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 775,
+   "w": 1280,
+   "h": 683,
+   "alt": "Figure 207. Terminal Manitoring Screen Terminal View",
+   "pointer": "src/assets/book/review-164-775-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

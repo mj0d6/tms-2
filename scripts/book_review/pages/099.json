@@ -1,0 +1,113 @@
+{
+ "replaceTables": [
+  {
+   "x": 127,
+   "y": 499,
+   "w": 1211,
+   "h": 266,
+   "rows": [
+    [
+     "Objective",
+     "Add: Create new store.\nEdit & Update: Update store details.\nDelete: Delete a store."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker, Aggregator Maker, Aggregator Checker"
+    ],
+    [
+     "Navigation",
+     "“Onboarding” Menu -> “Store” Tab"
+    ]
+   ],
+   "columnWidths": [
+    14.533,
+    85.467
+   ],
+   "rowHeights": [
+    53.383458646616546,
+    23.308270676691727,
+    23.308270676691727
+   ],
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "center"
+     },
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": true,
+      "align": "left"
+     }
+    ]
+   ],
+   "fontSize": 24
+  },
+  {
+   "x": 134,
+   "y": 888,
+   "w": 861,
+   "h": 61,
+   "rows": [
+    [
+     "Part 1: Maker User — Create New Store"
+    ]
+   ],
+   "columnWidths": [
+    100.0
+   ],
+   "rowHeights": [
+    100.0
+   ],
+   "styles": [
+    [
+     {
+      "background": "#f8f8f8",
+      "color": "#4b4b4b",
+      "bold": false,
+      "align": "center"
+     }
+    ]
+   ],
+   "fontSize": 28
+  }
+ ],
+ "checks": {
+  "tables": "corrected",
+  "text": "corrected",
+  "numbers": "matched",
+  "shape": "matched"
+ },
+ "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

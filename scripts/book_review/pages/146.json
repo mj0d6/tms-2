@@ -1,0 +1,52 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "addTexts": [
+  {
+   "x": 164.5,
+   "y": 1296.2,
+   "w": 190.3,
+   "h": 19.8,
+   "text": "2. Click Delete.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  },
+  {
+   "x": 165,
+   "y": 1818,
+   "w": 1170,
+   "h": 26,
+   "text": "3. Click Confirm.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 576,
+   "w": 1280,
+   "h": 656,
+   "alt": "Figure 187. Terminal List",
+   "pointer": "src/assets/book/review-146-576-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1333.7,
+   "w": 1280,
+   "h": 429.29999999999995,
+   "alt": "Figure 188. Delete Terminal Screen",
+   "pointer": "src/assets/book/review-146-1334-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "pending"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}

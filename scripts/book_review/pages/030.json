@@ -1,0 +1,196 @@
+{
+ "pending": [
+  "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 867.2,
+   "w": 1280,
+   "h": 553.8,
+   "alt": "Figure 20. Country List",
+   "pointer": "src/assets/book/review-030-867-split.png.asset.json"
+  },
+  {
+   "x": 110,
+   "y": 1466,
+   "w": 1280,
+   "h": 249,
+   "alt": "Figure 21. View Counity Screen",
+   "pointer": "src/assets/book/review-030-1466-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "corrected",
+  "shape": "pending"
+ },
+ "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.",
+ "replaceTables": [
+  {
+   "x": 136,
+   "y": 460,
+   "w": 1185,
+   "h": 183,
+   "columnWidths": [
+    15,
+    85
+   ],
+   "rows": [
+    [
+     "Objective",
+     "View the configured countries in the system."
+    ],
+    [
+     "Audience",
+     "Acquirer Maker, Acquirer Checker"
+    ],
+    [
+     "Navigation",
+     "“Configuration” Menu -> “Country” Tab"
+    ]
+   ],
+   "fontSize": 24,
+   "styles": [
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ],
+    [
+     {
+      "background": "#aaaaaa",
+      "color": "#ffffff",
+      "bold": true,
+      "align": "left"
+     },
+     {
+      "background": "#ffffff",
+      "color": "#555a5e",
+      "bold": false,
+      "align": "left"
+     }
+    ]
+   ]
+  }
+ ],
+ "replaceTexts": [
+  {
+   "x": 135.6,
+   "y": 245.9,
+   "w": 211.8,
+   "h": 33.0,
+   "text": "6.3 Country",
+   "size": 39.43,
+   "color": "#505a5a",
+   "bold": true
+  },
+  {
+   "x": 133.8,
+   "y": 318.3,
+   "w": 1242.0,
+   "h": 25.8,
+   "text": "The Country module represent the configured countries in the system to be linked to the merchant, store,",
+   "size": 28.29,
+   "color": "#757b7e",
+   "bold": false
+  },
+  {
+   "x": 135.6,
+   "y": 359.1,
+   "w": 325.2,
+   "h": 25.2,
+   "text": "department, and terminals.",
+   "size": 28.29,
+   "color": "#777c7f",
+   "bold": false
+  },
+  {
+   "x": 136.2,
+   "y": 723.1,
+   "w": 361.8,
+   "h": 29.4,
+   "text": "6.3.1 List & View Country",
+   "size": 32.57,
+   "color": "#9c958c",
+   "bold": true
+  },
+  {
+   "x": 163.2,
+   "y": 788.1,
+   "w": 466.2,
+   "h": 25.2,
+   "text": "1. Click the specific Country checkbox,",
+   "size": 28.29,
+   "color": "#484949",
+   "bold": false
+  },
+  {
+   "x": 656.4,
+   "y": 1427.4,
+   "w": 204.6,
+   "h": 19.2,
+   "text": "Figure 20. Country List",
+   "size": 21.64,
+   "color": "#505455",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 618.0,
+   "y": 1721.7,
+   "w": 281.4,
+   "h": 18.6,
+   "text": "Figure 21. View Country Screen",
+   "size": 21.64,
+   "color": "#757a7d",
+   "bold": false,
+   "italic": true
+  },
+  {
+   "x": 105,
+   "y": 1832,
+   "w": 65,
+   "h": 24,
+   "text": "30",
+   "size": 22,
+   "color": "#667077",
+   "bold": false
+  },
+  {
+   "x": 162.1,
+   "y": 829.7,
+   "w": 171.7,
+   "h": 19.8,
+   "text": "2. Click View.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "replaceRules": []
+}

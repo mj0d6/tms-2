@@ -1,0 +1,31 @@
+{
+ "addTexts": [
+  {
+   "x": 163.9,
+   "y": 266.5,
+   "w": 940.8,
+   "h": 21.6,
+   "text": "1. Click the Download icon to download the list of terminals in an excel file.",
+   "size": 28.29,
+   "color": "#555a5e",
+   "bold": false
+  }
+ ],
+ "images": [
+  {
+   "x": 110,
+   "y": 304.0,
+   "w": 1280,
+   "h": 579.0,
+   "alt": "Figure 208. Download Terminal Screen",
+   "pointer": "src/assets/book/review-165-304-split.png.asset.json"
+  }
+ ],
+ "checks": {
+  "text": "corrected",
+  "numbers": "matched",
+  "tables": "matched",
+  "shape": "matched"
+ },
+ "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+}
