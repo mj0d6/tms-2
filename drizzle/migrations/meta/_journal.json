@@ -15,6 +15,20 @@
       "when": 1798050726270,
       "tag": "0001_retire_knowledge_import",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798194159430,
+      "tag": "0002_private_book_page_photo_submissions",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798194536261,
+      "tag": "0003_validate_page_photo_completion",
+      "breakpoints": true
     }
   ]
 }

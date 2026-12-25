@@ -106,6 +106,86 @@ export type Database = {
         }
         Relationships: []
       }
+      page_photo_owner: {
+        Row: {
+          singleton: boolean
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          singleton?: boolean
+          user_id: string
+        }
+        Update: {
+          singleton?: boolean
+          user_id?: string
+        }
+        Relationships: []
+      }
+      page_photo_pages: {
+        Row: {
+          page_number: number
+          status: string
+          submitted_at: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          page_number: number
+          status?: string
+          submitted_at?: string | null
+          updated_at?: string
+        }
+        Update: {
+          page_number?: number
+          status?: string
+          submitted_at?: string | null
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      page_photos: {
+        Row: {
+          byte_size: number
+          created_at: string
+          file_name: string
+          id: string
+          mime_type: string
+          object_path: string
+          page_number: number
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          byte_size: number
+          created_at?: string
+          file_name: string
+          id: string
+          mime_type: string
+          object_path: string
+          page_number: number
+          status?: string
+        }
+        Update: {
+          byte_size?: number
+          created_at?: string
+          file_name?: string
+          id?: string
+          mime_type?: string
+          object_path?: string
+          page_number?: number
+          status?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "page_photos_page_number_fkey"
+            columns: ["page_number"]
+            isOneToOne: false
+            referencedRelation: "page_photo_pages"
+            referencedColumns: ["page_number"]
+          },
+        ]
+      }
     }
     Views: {
       [_ in never]: never

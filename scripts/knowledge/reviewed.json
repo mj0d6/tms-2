@@ -92,7 +92,7 @@
  {
   "page": 20,
   "section": "3.4 Mass & Single Approval/Rejection",
-  "content": "3.4 Mass & Single Approval/Rejection TMS2 allows Checker users to approve or reject records either individually or in bulk/mass check. 3.4.1 Single Record Approval/Rejection: 1. Select the checkbox next to the specific record. 2, Click \"View” 3. Review the information and select \"Approve” or \"Reject’ For rejection action, you must fill the remark field for justification to enable the reject field. 3.4.2 Mass Approval/Rejection: 1. Select the checkbox next to specific records to be approved or click \"Select All” to select all records in the page. Up to 7100 records on the same page 2. Click \"Approve” or “Reject” based on your need."
+  "content": "3.4 Mass & Single Approval/Rejection TMS2 allows Checker users to approve or reject records either individually or in bulk/mass check. 3.4.1 Single Record Approval/Rejection: 1. Select the checkbox next to the specific record. 2, Click \"View” 3. Review the information and select \"Approve” or \"Reject’ For rejection action, you must fill the remark field for justification to enable the reject field. 3.4.2 Mass Approval/Rejection: 1. Select the checkbox next to specific records to be approved or click \"Select All” to select all records in the page. Up to 100 records on the same page 2. Click \"Approve” or “Reject” based on your need."
  },
  {
   "page": 21,

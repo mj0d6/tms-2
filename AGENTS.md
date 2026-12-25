@@ -36,3 +36,4 @@ use the editor.
 - Keep PDF extraction tooling in `scripts/`, outside the runtime bundle; the app consumes only its static output and never needs Python or the source PDF at runtime.
 - Keep assistant knowledge separate from book rendering in Lovable Cloud; only source-reviewed chunks may inform answers, so OCR defects cannot silently become procedures.
 - Use the Gateway SDK server-side for text, embeddings and persistent Live client delegation; conversation state is session-only and never stored in app tables or browser storage.
+- Keep page-photo submissions separate from book rendering and assistant knowledge; use private Cloud Storage and owner-bound Cloud tables, and validate every operation server-side, so uploading never grants access or approves a book page.

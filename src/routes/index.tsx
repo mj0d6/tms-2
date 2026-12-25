@@ -1,6 +1,6 @@
 import { createFileRoute, useNavigate, useSearch } from '@tanstack/react-router';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
-import { ArrowDown, ArrowUp, BookOpen, Check, ChevronDown, ChevronRight, ChevronsUpDown, List, Minus, PanelLeftClose, Plus, Search, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, BookOpen, Check, ChevronDown, ChevronRight, ChevronsUpDown, Images, List, Minus, PanelLeftClose, Plus, Search, X } from 'lucide-react';
 import { contents, COVER_PAGE, PAGE_NUMBERS, TOTAL_PAGES, type BookPage, type BookText } from '@/lib/book';
 import { useBookPage } from '@/hooks/use-book-page';
 import logo from '@/assets/book/sama-logo.png.asset.json';
@@ -8,13 +8,14 @@ import ribbon from '@/assets/book/cover-ribbon.png.asset.json';
 import footerOrnament from '@/assets/book/footer-full.png.asset.json';
 import { cellLines, fitTextScale } from '@/lib/book-layout';
 import { TmsAssistant } from '@/components/tms-assistant';
+import { PagePhotoSubmissions } from '@/components/page-photo-submissions';
 
 function RichCell({ cell, justify }: { cell: string; justify: boolean }) {
   return <>{cellLines(cell).map((line, i) => line.runs.length === 0 ? <div key={i} style={{ height: `${line.gap * 1.52}em` }} /> : <div key={i} className={`book-cell-line ${line.item || line.indent ? 'book-cell-item' : ''} ${line.lead ? 'book-cell-lead' : ''} ${justify && !line.last ? 'book-cell-justify' : ''}`}>{line.item ? <span className="book-cell-dash">-</span> : null}{line.runs.map((run, k) => <span key={k} style={{ fontWeight: run.bold ? 700 : undefined, fontStyle: run.italic ? 'italic' : undefined, textDecoration: run.underline ? 'underline' : undefined }}>{run.text}</span>)}</div>)}</>;
 }
 
 export const Route = createFileRoute('/')({
-  validateSearch: (search): { q?: string } => typeof search['q'] === 'string' ? { q: search['q'] } : {},
+  validateSearch: (search): { q?: string; photos?: boolean } => ({ ...(typeof search['q'] === 'string' ? { q: search['q'] } : {}), ...(search['photos'] === true || search['photos'] === 1 || search['photos'] === '1' ? { photos: true } : {}) }),
   head: () => ({ meta: [
     { title: 'TMS2 User Guide | الكتاب الإلكتروني' },
     { name: 'description', content: 'دليل TMS2 للمستخدمين الخارجيين، في كتاب إلكتروني من ٢٠٤ صفحات مع الفهرس والقراءة المتتابعة.' },
@@ -82,10 +83,11 @@ function PageSection({ number, scale }: { number: number; scale: number }) {
 function BookReader() {
   const [sidebar, setSidebar] = useState(false);
   const [expanded, setExpanded] = useState<string | null>('1');
-  const { q } = useSearch({ from: '/' });
+  const { q, photos: photosOpen } = useSearch({ from: '/' });
   const navigate = useNavigate({ from: '/' });
   const filter = q ?? '';
-  const setFilter = (value: string) => { void navigate({ to: '.', search: value ? { q: value } : {}, replace: true }); };
+  const setFilter = (value: string) => { void navigate({ to: '.', search: { ...(value ? { q: value } : {}), ...(photosOpen ? { photos: true } : {}) }, replace: true }); };
+  const setPhotosOpen = (open: boolean) => { void navigate({ to: '.', search: { ...(q ? { q } : {}), ...(open ? { photos: true } : {}) }, replace: true, resetScroll: false }); };
   const [current, setCurrent] = useState(1);
   const [pageInput, setPageInput] = useState('1');
   const pageInputRef = useRef<HTMLInputElement>(null);
@@ -140,7 +142,7 @@ function BookReader() {
   return <div className={`reader ${sidebar ? 'with-sidebar' : ''}`}>
     <header className="reader-header">
       <div className="reader-brand"><div className="brand-symbol"><BookOpen size={23} strokeWidth={1.5} /></div><div><strong>TMS2 User Guide</strong><span>EXTERNAL USER VERSION · V1.0</span></div></div>
-      <div className="header-right"><span className="edition"><span />الكتاب الإلكتروني</span><div className="header-divider" /><img src={logo.url} alt="البنك المركزي السعودي" /></div>
+      <div className="header-right"><button className="photo-launch" aria-label="إرسال صور الصفحات" onClick={() => setPhotosOpen(true)}><Images size={17}/><span>إرسال صور الصفحات</span></button><span className="edition"><span />الكتاب الإلكتروني</span><div className="header-divider" /><img src={logo.url} alt="البنك المركزي السعودي" /></div>
     </header>
     <div className="reader-toolbar">
       <div className="toolbar-start"><button className={`tool-button contents-toggle ${sidebar ? 'selected' : ''}`} onClick={() => setSidebar(!sidebar)} aria-label="عرض الفهرس" aria-expanded={sidebar}><List size={18} /><span>الفهرس</span></button><span className="toolbar-line" /><span className="reading-mode"><ChevronsUpDown size={15} /> قراءة متتابعة</span></div>
@@ -157,6 +159,7 @@ function BookReader() {
     </aside></>}
     <main ref={stage} className="reading-stage"><div className="book-intro"><div className="book-breadcrumb"><span>الدليل</span><ChevronRight size={12} /><span>{current === 1 ? 'الغلاف' : active?.title ?? 'محتويات الكتاب'}</span></div><div className="document-status"><span /> External User Version</div></div><div className="book-pages" style={{ '--paper-width': `${794 * scale}px` } as CSSProperties}>{PAGE_NUMBERS.map((number) => <PageSection key={number} number={number} scale={scale} />)}</div><div className="end-of-book"><BookOpen size={22} /><span>نهاية الكتاب</span><button onClick={() => goTo(1)}>العودة إلى البداية <ArrowUp size={14} /></button></div></main>
     <TmsAssistant goTo={goTo} />
+    <PagePhotoSubmissions open={!!photosOpen} onOpenChange={setPhotosOpen} />
     <footer className="reader-status"><div><span className="status-dot" /><span>{hydrated ? 'وضع القراءة' : 'الكتاب الإلكتروني'}</span><span className="status-divider">·</span><span>TMS2 User Guide</span></div><div><span className="footer-progress">{Math.round(current / TOTAL_PAGES * 100)}%</span><span>صفحة {current} من {TOTAL_PAGES}</span><button aria-label="العودة إلى أعلى الكتاب" onClick={() => goTo(1)}><ArrowUp size={15} /></button></div></footer>
   </div>;
 }
