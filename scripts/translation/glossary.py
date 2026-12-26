@@ -1,0 +1,106 @@
+"""The one Arabic meaning of every TMS2 screen, button, field and role.
+In the Arabic text {Approve} prints as "Approve (اعتماد)"; {=Approve} repeats the name without its meaning."""
+
+ROLES = {
+    'Acquirer Maker': 'مُدخِل البنك المستحوذ',
+    'Acquirer Checker': 'مُعتمِد البنك المستحوذ',
+    'Aggregator Maker': 'مُدخِل مُجمِّع المدفوعات',
+    'Aggregator Checker': 'مُعتمِد مُجمِّع المدفوعات',
+    'Maker': 'مُدخِل الطلب',
+    'Checker': 'المُعتمِد',
+    'Maker User': 'مُدخِل الطلب',
+    'Checker User': 'المُعتمِد',
+}
+
+BUTTONS = {
+    'Add': 'إضافة', 'Edit': 'تعديل', 'Update': 'تحديث', 'Delete': 'حذف', 'View': 'عرض', 'Save': 'حفظ', 'Copy': 'نسخ',
+    'Upload': 'رفع', 'Download': 'تنزيل', 'Confirm': 'تأكيد', 'Submit': 'إرسال', 'Login': 'تسجيل الدخول', 'Log out': 'تسجيل الخروج',
+    'Logout': 'تسجيل الخروج', 'Approve': 'اعتماد', 'Reject': 'رفض', 'Approve/Reject': 'اعتماد/رفض', 'Select All': 'تحديد الكل',
+    'Sample Records': 'سجلات نموذجية', 'Choose File': 'اختيار ملف', 'View Log': 'عرض السجل', 'Forget Password': 'نسيت كلمة المرور',
+    'Edit & Update': 'التعديل والتحديث', 'Set & Update': 'الضبط والتحديث', 'List & View': 'عرض القائمة والتفاصيل',
+    'Update Tickets': 'تحديث التذاكر', 'Update Remark': 'تحديث الملاحظة', 'Set Reminder': 'ضبط التذكير', 'Close Tickets': 'إغلاق التذاكر',
+    'Reopen': 'إعادة فتح', 'Search': 'البحث', 'Filter': 'التصفية', 'Sort': 'الترتيب', 'Navigate': 'التنقل', 'Expand/Collapse': 'توسيع/طي',
+    'Close Ticket': 'إغلاق التذكرة', 'Update Ticket': 'تحديث التذكرة', 'View Ticket': 'عرض التذكرة', 'Open Ticket': 'فتح تذكرة',
+    'Re-open Ticket': 'إعادة فتح التذكرة', 'View Fault': 'عرض العطل', 'View Faults': 'عرض الأعطال', 'View Terminal': 'عرض نقطة البيع',
+    'View Terminals': 'عرض نقاط البيع', 'View Terminal Status': 'عرض حالة نقطة البيع', 'Update Remarks': 'تحديث الملاحظات',
+    'Manual Ticket Generation': 'إنشاء تذكرة يدوية', 'Filter Data': 'تصفية البيانات', 'Search field': 'حقل البحث',
+}
+
+SCREENS = {
+    'Dashboard': 'لوحة المعلومات', 'Configuration': 'التهيئة', 'Parameter': 'الإعدادات', 'Parameters': 'الإعدادات', 'Onboarding': 'التسجيل',
+    'Reports': 'التقارير', 'POS Monitoring': 'مراقبة نقاط البيع', 'Device Type': 'نوع الجهاز', 'Device Model': 'طراز الجهاز',
+    'Country': 'الدولة', 'Region': 'المنطقة', 'City': 'المدينة', 'Supported Card Scheme': 'نظام البطاقات المدعوم',
+    'Supporting Card Scheme': 'نظام البطاقات المدعوم', 'Card Group': 'مجموعة البطاقات', 'Card Group Configuration': 'تهيئة مجموعات البطاقات',
+    'EMV Terminal Data': 'بيانات EMV لنقطة البيع', 'EMV Group': 'مجموعة EMV', 'EMV Group Configuration': 'تهيئة مجموعات EMV',
+    'Terminal Parameters': 'إعدادات نقطة البيع', 'Parameter View': 'عرض الإعدادات', 'Merchant Category': 'فئة نشاط التاجر',
+    'Merchant Group': 'مجموعة التجار', 'Merchant': 'التاجر', 'Store': 'المتجر', 'Department': 'القسم', 'Terminal': 'نقطة البيع',
+    'Parameter Mapping': 'ربط الإعدادات', 'Parameter Download': 'تنزيل الإعدادات', 'Merchant Mapping': 'ربط التاجر', 'Store Mapping': 'ربط المتجر',
+    'Department Mapping': 'ربط القسم', 'Terminal Mapping': 'ربط نقطة البيع', 'Monitoring Tiles View': 'عرض المراقبة بالبطاقات',
+    'Ticketing Screen': 'شاشة التذاكر', 'Ticketing Screen List': 'قائمة شاشة التذاكر', 'Manual Ticketing Screen': 'شاشة التذاكر اليدوية',
+    'Fault Monitoring': 'مراقبة الأعطال', 'POI Terminal Locator': 'تحديد مواقع نقاط البيع', 'Pending': 'المعلّقة', 'Approved': 'المعتمدة',
+    'Pending List': 'القائمة المعلّقة', 'Approved List': 'القائمة المعتمدة', 'Bank': 'البنك', 'Portal View': 'العرض في البوابة', 'Excel View': 'العرض في Excel',
+    'Status': 'الحالة', 'Remark': 'الملاحظة', 'Reminder': 'التذكير', 'Call Status': 'حالة البلاغ', 'Terminal Location': 'موقع نقطة البيع',
+    'Terminal Locator Map': 'خريطة موقع نقطة البيع', 'Terminal Synchronization': 'مزامنة نقطة البيع', 'Faulty': 'معطلة', 'Active': 'نشط', 'Inactive': 'غير نشط',
+    'InActive': 'غير نشطة', 'Open': 'المفتوحة', 'Daily': 'يومي', 'History': 'سجل سابق', 'Start': 'البداية', 'End': 'النهاية', 'Yes': 'نعم', 'No': 'لا',
+    'Fields Reference': 'مرجع الحقول', 'User Access Matrix': 'مصفوفة صلاحيات المستخدمين', 'User Access Form & Standards': 'نموذج صلاحيات المستخدمين ومعاييره',
+    'User Access Request Form': 'نموذج طلب صلاحية المستخدم', 'Market Models and Configuration Approach': 'نماذج السوق وأسلوب التهيئة',
+    'Common Features & Terminology': 'المزايا والمصطلحات المشتركة', 'Appendix': 'الملحق',
+    'Vendor Report': 'تقرير المورّدين', 'SLM Call': 'بلاغات SLM', 'SLM Call Violated': 'بلاغات SLM المتجاوزة للمدة', 'FLM Call': 'بلاغات FLM',
+    'FLM Call Violated': 'بلاغات FLM المتجاوزة للمدة', 'Transaction Report': 'تقرير العمليات', 'POI Transaction': 'عمليات نقطة البيع', 'Reconciliation': 'التسوية',
+    'Card Transaction': 'عمليات البطاقات', 'Standard Report': 'التقرير القياسي', 'Fault Detail': 'تفاصيل الأعطال', 'Active Terminal': 'نقاط البيع النشطة',
+    'Ticket Ageing': 'أعمار التذاكر', 'Battery Status': 'حالة البطارية', 'Device Status': 'حالة الجهاز', 'Current Status': 'الحالة الحالية', 'Google Map': 'خريطة Google',
+    'Terminal Archive': 'أرشيف نقاط البيع', 'Incident': 'البلاغات', 'Faulty Terminal': 'نقاط البيع المعطلة', 'Remote Download Report': 'تقرير التنزيل عن بُعد',
+    'Application Download': 'تنزيل التطبيق', 'Current/Pending Application Download': 'تنزيل التطبيق الحالي/المعلّق', 'Key Exchange': 'تبادل المفاتيح',
+    'Current/Pending Key Exchange': 'تبادل المفاتيح الحالي/المعلّق', 'Terminal Registration': 'تسجيل نقطة البيع', 'Parameter download': 'تنزيل الإعدادات',
+    'Scheduler Status': 'حالة الجدولة', 'Scheduler Type': 'نوع الجدولة', 'Scheduler Start and End Date': 'تاريخ بداية الجدولة ونهايتها',
+    'Card Reader': 'قارئ البطاقات', 'Printer': 'الطابعة', 'Keyboard': 'لوحة المفاتيح', 'Start and End Date': 'تاريخ البداية والنهاية',
+}
+
+FIELDS = {
+    'Bank Name': 'اسم البنك', 'Merchant Group Name': 'اسم مجموعة التجار', 'Merchant Group Address': 'عنوان مجموعة التجار', 'Merchant Group Contact': 'رقم التواصل لمجموعة التجار',
+    'Merchant Group Email': 'البريد الإلكتروني لمجموعة التجار', 'Country Name': 'اسم الدولة', 'Region Name': 'اسم المنطقة', 'City Name': 'اسم المدينة', 'Activation Status': 'حالة التفعيل',
+    'Merchant ID': 'رقم التاجر', 'Merchant ID & Name': 'رقم التاجر واسمه', 'Retailer ID': 'رقم تاجر التجزئة', 'Merchant Name': 'اسم التاجر', 'Merchant Category Name': 'اسم فئة نشاط التاجر',
+    'License Type': 'نوع الترخيص', 'UNN Number': 'الرقم الوطني الموحد', 'UNN': 'الرقم الوطني الموحد', 'Freelancer ID': 'رقم العمل الحر', 'Government ID': 'الرقم الحكومي', 'Merchant Contact': 'رقم التواصل مع التاجر',
+    'Merchant Email': 'البريد الإلكتروني للتاجر', 'MSP Vendor': 'مزود MSP', 'English Receipt 1': 'الإيصال الإنجليزي 1', 'English Receipt 2': 'الإيصال الإنجليزي 2',
+    'Arabic Receipt 1': 'الإيصال العربي 1', 'Arabic Receipt 2': 'الإيصال العربي 2', 'Transaction Currency Exponent': 'عدد الخانات العشرية لعملة العملية', 'Currency Symbol Arabic': 'رمز العملة بالعربي',
+    'Currency Symbol English (ALPHA)': 'رمز العملة بالإنجليزي – أحرف', 'Currency Symbol English': 'رمز العملة بالإنجليزي', 'Retailer Language Indicator': 'مؤشر لغة تاجر التجزئة',
+    'Reconciliation Time': 'وقت التسوية', 'Exclusive Flag': 'مؤشر الحصرية', 'Exclusive Flag Expiry Date': 'تاريخ انتهاء مؤشر الحصرية', 'Split Payment': 'تقسيم الدفع', 'Minimum Amount': 'الحد الأدنى للمبلغ',
+    'Maximum Amount': 'الحد الأعلى للمبلغ', 'Minimum Card Holders': 'الحد الأدنى لعدد حاملي البطاقات', 'Maximum Card Holders': 'الحد الأعلى لعدد حاملي البطاقات', 'Assign Retailer ID': 'تعيين رقم تاجر التجزئة',
+    'Store ID': 'رقم المتجر', 'Store Name': 'اسم المتجر', 'Store Address': 'عنوان المتجر', 'Store Mobile Number': 'رقم جوال المتجر', 'Store Email ID': 'البريد الإلكتروني للمتجر',
+    'Retailer Name Arabic': 'اسم تاجر التجزئة بالعربي', 'Retailer Address 1 Arabic': 'عنوان تاجر التجزئة 1 بالعربي', 'Retailer Address 2 Arabic': 'عنوان تاجر التجزئة 2 بالعربي',
+    'Retailer Address 2 English': 'عنوان تاجر التجزئة 2 بالإنجليزي', 'Retailer City Arabic': 'مدينة تاجر التجزئة بالعربي', 'Retailer Postal Code': 'الرمز البريدي لتاجر التجزئة',
+    'Department ID': 'رقم القسم', 'Department Name': 'اسم القسم', 'Department Address': 'عنوان القسم', 'Department Mobile Number': 'رقم جوال القسم', 'Department Email Id': 'البريد الإلكتروني للقسم',
+    'Terminal Currency Code': 'رمز عملة نقطة البيع', 'MSP': 'مزود الخدمة', 'Address': 'العنوان', 'POI Terminal Contact Name': 'اسم مسؤول التواصل لنقطة البيع', 'POI Terminal Contact Number': 'رقم التواصل لنقطة البيع',
+    'POI Terminal Contact Email': 'البريد الإلكتروني لنقطة البيع', 'Terminal Serial number': 'الرقم التسلسلي لنقطة البيع', 'Terminal Serial Number': 'الرقم التسلسلي لنقطة البيع', 'Terminal ID': 'رقم نقطة البيع', 'TRSM ID': 'رقم TRSM',
+    'Installation Date': 'تاريخ التركيب', 'Incident Vendor': 'مورّد البلاغات', 'FLM vendor': 'مورّد الصيانة من المستوى الأول', 'SLM Vendor': 'مورّد الصيانة من المستوى الثاني', 'NSP': 'مزود خدمة الشبكة',
+    'Incident TAT': 'مدة إنجاز البلاغ', 'FLM TAT': 'مدة إنجاز FLM', 'SLM TAT': 'مدة إنجاز SLM', 'TAT': 'مدة الإنجاز', 'Synchronization Interval (In min)': 'فترة المزامنة بالدقائق', 'Authorization Type': 'نوع التحقق',
+    'POI Terminal Business Flag': 'مؤشر أوقات عمل نقطة البيع', 'POI Terminal Business Start Time': 'وقت بداية عمل نقطة البيع', 'POI Terminal Business End Time': 'وقت نهاية عمل نقطة البيع', 'POI Terminal service days': 'أيام خدمة نقطة البيع',
+    'Terminal Type': 'نوع نقطة البيع', 'EMV Terminal Type': 'نوع نقطة البيع حسب EMV', 'Terminal Online Capability': 'قدرة نقطة البيع على الاتصال', 'Enable Magnetic Stripe': 'تفعيل الشريط الممغنط', 'Enable EMV': 'تفعيل EMV', 'Allow Fallback': 'السماح بالطريقة البديلة',
+    'Suspend reason': 'سبب الإيقاف', 'English Receipt Header 1': 'ترويسة الإيصال الإنجليزي 1', 'English Receipt Header 2': 'ترويسة الإيصال الإنجليزي 2', 'Arabic Receipt Header 1': 'ترويسة الإيصال العربي 1', 'Arabic Receipt Header 2': 'ترويسة الإيصال العربي 2',
+    'Mada Host Timeout Timer': 'مؤقت مهلة خادم مدى', 'CAT Application Timeout Timer': 'مؤقت مهلة تطبيق CAT', 'Username': 'اسم المستخدم', 'Password': 'كلمة المرور', 'Mobile Number': 'رقم الجوال', 'OTP': 'رمز التحقق',
+    'Select Field': 'اختيار الحقل', 'Select Search Case': 'اختيار طريقة البحث', 'Text field': 'حقل النص', 'Partial': 'جزء من النص', 'Start with': 'يبدأ بـ', 'Ends with': 'ينتهي بـ', 'Contains': 'يحتوي على', 'Not Contains': 'لا يحتوي على', 'Equals': 'يساوي',
+    'Biometric': 'السمات الحيوية', 'Magnetic Stripe': 'الشريط الممغنط', 'Integrated POS': 'نقطة بيع مدمجة', 'Mobile POS': 'نقطة بيع متنقلة', 'NOMAD POS': 'نقطة بيع NOMAD', 'Standalone POS': 'نقطة بيع مستقلة', 'Soft POS': 'نقطة بيع برمجية',
+    'New/Add': 'جديد/إضافة', 'Modify/Edit': 'تعديل', 'Successful': 'الناجحة', 'Failed': 'الفاشلة', 'Mandatory': 'إلزامية',
+}
+
+GLOSSARY = {**ROLES, **BUTTONS, **SCREENS, **FIELDS}
+
+# name in the screens -> meaning, definite noun, indefinite noun, feminine, plural
+ENTITIES = {
+    'Supported Card Scheme': ('نظام البطاقات المدعوم', 'نظام بطاقات مدعوم', False, 'أنظمة البطاقات المدعومة'),
+    'Card Group': ('مجموعة البطاقات', 'مجموعة بطاقات', True, 'مجموعات البطاقات'),
+    'EMV Terminal Data': ('بيانات EMV لنقطة البيع', 'بيانات EMV لنقطة بيع', True, 'بيانات EMV لنقاط البيع'),
+    'EMV Group': ('مجموعة EMV', 'مجموعة EMV', True, 'مجموعات EMV'),
+    'Terminal Parameters': ('إعدادات نقطة البيع', 'إعدادات نقطة بيع', True, 'إعدادات نقاط البيع'),
+    'Merchant Category': ('فئة نشاط التاجر', 'فئة نشاط', True, 'فئات نشاط التجار'),
+    'Merchant Group': ('مجموعة التجار', 'مجموعة تجار', True, 'مجموعات التجار'),
+    'Merchant': ('التاجر', 'تاجر', False, 'التجار'),
+    'Store': ('المتجر', 'متجر', False, 'المتاجر'),
+    'Department': ('القسم', 'قسم', False, 'الأقسام'),
+    'Terminal': ('نقطة البيع', 'نقطة بيع', True, 'نقاط البيع'),
+    'Device Type': ('نوع الجهاز', 'نوع جهاز', False, 'أنواع الأجهزة'),
+    'Device Model': ('طراز الجهاز', 'طراز جهاز', False, 'طرازات الأجهزة'),
+    'Country': ('الدولة', 'دولة', True, 'الدول'),
+    'Region': ('المنطقة', 'منطقة', True, 'المناطق'),
+    'City': ('المدينة', 'مدينة', True, 'المدن'),
+}

@@ -12,7 +12,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "2": {
-  "corrections": 5,
+  "corrections": 12,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -84,7 +84,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "8": {
-  "corrections": 1,
+  "corrections": 6,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -108,7 +108,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "10": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -120,7 +120,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "11": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -132,7 +132,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "12": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -144,7 +144,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "13": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -156,7 +156,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "14": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -192,7 +192,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "17": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -204,7 +204,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "18": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -216,7 +216,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "19": {
-  "corrections": 7,
+  "corrections": 14,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -228,7 +228,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "20": {
-  "corrections": 0,
+  "corrections": 5,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -240,7 +240,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "21": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -252,7 +252,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "22": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -264,7 +264,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "23": {
-  "corrections": 7,
+  "corrections": 12,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -288,7 +288,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "25": {
-  "corrections": 3,
+  "corrections": 8,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -300,7 +300,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "26": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -312,7 +312,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "27": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -329,13 +329,11 @@
    "text": "corrected",
    "numbers": "matched",
    "tables": "corrected",
-   "shape": "pending"
+   "shape": "matched"
   },
-  "pending": [
-   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
-  ],
-  "approved": false,
-  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+  "pending": [],
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.\nقيم صور الشاشة تحققت من الصور التي أرسلها المالك؛ تبقى الصور باهتة مثل الأصل."
  },
  "29": {
   "corrections": 3,
@@ -350,18 +348,16 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "30": {
-  "corrections": 5,
+  "corrections": 12,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
    "tables": "corrected",
-   "shape": "pending"
+   "shape": "matched"
   },
-  "pending": [
-   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
-  ],
-  "approved": false,
-  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+  "pending": [],
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.\nقيم صور الشاشة تحققت من الصور التي أرسلها المالك؛ تبقى الصور باهتة مثل الأصل."
  },
  "31": {
   "corrections": 3,
@@ -381,16 +377,14 @@
    "text": "corrected",
    "numbers": "matched",
    "tables": "corrected",
-   "shape": "pending"
+   "shape": "matched"
   },
-  "pending": [
-   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
-  ],
-  "approved": false,
-  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+  "pending": [],
+  "approved": true,
+  "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.\nقيم صور الشاشة تحققت من الصور التي أرسلها المالك؛ تبقى الصور باهتة مثل الأصل."
  },
  "33": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -402,7 +396,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "34": {
-  "corrections": 7,
+  "corrections": 18,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -414,7 +408,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "35": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -426,18 +420,16 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "36": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
    "tables": "matched",
-   "shape": "pending"
+   "shape": "matched"
   },
-  "pending": [
-   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
-  ],
-  "approved": false,
-  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+  "pending": [],
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.\nقيم صور الشاشة تحققت من الصور التي أرسلها المالك؛ تبقى الصور باهتة مثل الأصل."
  },
  "37": {
   "corrections": 1,
@@ -452,21 +444,19 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "38": {
-  "corrections": 3,
+  "corrections": 10,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
    "tables": "matched",
-   "shape": "pending"
+   "shape": "matched"
   },
-  "pending": [
-   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
-  ],
-  "approved": false,
-  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+  "pending": [],
+  "approved": true,
+  "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.\nقيم صور الشاشة تحققت من الصور التي أرسلها المالك؛ تبقى الصور باهتة مثل الأصل."
  },
  "39": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -483,16 +473,14 @@
    "text": "matched",
    "numbers": "matched",
    "tables": "matched",
-   "shape": "pending"
+   "shape": "matched"
   },
-  "pending": [
-   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
-  ],
-  "approved": false,
-  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+  "pending": [],
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390.\nقيم صور الشاشة تحققت من الصور التي أرسلها المالك؛ تبقى الصور باهتة مثل الأصل."
  },
  "41": {
-  "corrections": 1,
+  "corrections": 2,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -506,7 +494,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "42": {
-  "corrections": 2,
+  "corrections": 9,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -556,7 +544,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "46": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -580,7 +568,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "48": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -654,7 +642,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "54": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -678,7 +666,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "56": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -714,7 +702,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "59": {
-  "corrections": 3,
+  "corrections": 8,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -726,7 +714,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "60": {
-  "corrections": 2,
+  "corrections": 3,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -740,7 +728,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "61": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -754,7 +742,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "62": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -768,7 +756,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "63": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -780,7 +768,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "64": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -794,7 +782,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "65": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -808,7 +796,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "66": {
-  "corrections": 2,
+  "corrections": 7,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -820,7 +808,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "67": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -846,7 +834,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "69": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -872,7 +860,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "71": {
-  "corrections": 1,
+  "corrections": 6,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -884,7 +872,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "72": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -896,7 +884,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "73": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -910,7 +898,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "74": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -922,7 +910,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "75": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -934,7 +922,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "76": {
-  "corrections": 2,
+  "corrections": 3,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -948,7 +936,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "77": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -960,7 +948,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "78": {
-  "corrections": 5,
+  "corrections": 10,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -972,7 +960,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "79": {
-  "corrections": 3,
+  "corrections": 8,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -986,7 +974,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "80": {
-  "corrections": 4,
+  "corrections": 11,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1010,7 +998,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "82": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1022,7 +1010,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "83": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1034,7 +1022,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "84": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1046,7 +1034,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "85": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1060,7 +1048,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "86": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1072,7 +1060,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "87": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1110,7 +1098,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "90": {
-  "corrections": 3,
+  "corrections": 10,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1122,7 +1110,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "91": {
-  "corrections": 1,
+  "corrections": 6,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1136,7 +1124,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "92": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1148,7 +1136,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "93": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1162,7 +1150,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "94": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1174,7 +1162,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "95": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1186,7 +1174,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "96": {
-  "corrections": 2,
+  "corrections": 7,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1198,7 +1186,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "97": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1212,7 +1200,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "98": {
-  "corrections": 2,
+  "corrections": 3,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1224,7 +1212,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "99": {
-  "corrections": 4,
+  "corrections": 11,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1236,7 +1224,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "100": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1272,7 +1260,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "103": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1284,32 +1272,6 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "104": {
-  "corrections": 0,
-  "checks": {
-   "text": "matched",
-   "numbers": "matched",
-   "tables": "matched",
-   "shape": "pending"
-  },
-  "pending": [
-   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
-  ],
-  "approved": false,
-  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
- },
- "105": {
-  "corrections": 0,
-  "checks": {
-   "text": "matched",
-   "numbers": "matched",
-   "tables": "matched",
-   "shape": "matched"
-  },
-  "pending": [],
-  "approved": true,
-  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
- },
- "106": {
   "corrections": 1,
   "checks": {
    "text": "matched",
@@ -1323,8 +1285,34 @@
   "approved": false,
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
+ "105": {
+  "corrections": 1,
+  "checks": {
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "matched"
+  },
+  "pending": [],
+  "approved": true,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+ },
+ "106": {
+  "corrections": 2,
+  "checks": {
+   "text": "matched",
+   "numbers": "matched",
+   "tables": "matched",
+   "shape": "pending"
+  },
+  "pending": [
+   "وضوح القيم الرمادية داخل لقطة الشاشة؛ ينتظر نسخة أوضح من المستخدم."
+  ],
+  "approved": false,
+  "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
+ },
  "107": {
-  "corrections": 5,
+  "corrections": 6,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1336,7 +1324,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "108": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1348,7 +1336,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "109": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1362,7 +1350,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "110": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1374,7 +1362,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "111": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1388,7 +1376,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "112": {
-  "corrections": 6,
+  "corrections": 11,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1400,7 +1388,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "113": {
-  "corrections": 2,
+  "corrections": 7,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1412,7 +1400,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "114": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1426,7 +1414,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "115": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1438,7 +1426,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "116": {
-  "corrections": 4,
+  "corrections": 11,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1450,7 +1438,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "117": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1474,7 +1462,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "119": {
-  "corrections": 1,
+  "corrections": 2,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1486,7 +1474,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "120": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1512,7 +1500,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "122": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1524,7 +1512,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "123": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1536,7 +1524,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "124": {
-  "corrections": 7,
+  "corrections": 14,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1548,7 +1536,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "125": {
-  "corrections": 0,
+  "corrections": 2,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1560,7 +1548,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "126": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1574,7 +1562,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "127": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1586,7 +1574,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "128": {
-  "corrections": 72,
+  "corrections": 73,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1598,7 +1586,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "129": {
-  "corrections": 5,
+  "corrections": 6,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1610,7 +1598,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "130": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1622,7 +1610,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "131": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1636,7 +1624,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "132": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1648,7 +1636,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "133": {
-  "corrections": 6,
+  "corrections": 13,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1686,7 +1674,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "136": {
-  "corrections": 5,
+  "corrections": 6,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1698,7 +1686,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "137": {
-  "corrections": 2,
+  "corrections": 7,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1712,7 +1700,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "138": {
-  "corrections": 1,
+  "corrections": 2,
   "checks": {
    "text": "matched",
    "numbers": "corrected",
@@ -1736,7 +1724,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "140": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1748,7 +1736,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "141": {
-  "corrections": 2,
+  "corrections": 9,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1774,7 +1762,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "143": {
-  "corrections": 2,
+  "corrections": 7,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1786,7 +1774,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "144": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1800,7 +1788,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "145": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1812,7 +1800,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "146": {
-  "corrections": 3,
+  "corrections": 4,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1838,7 +1826,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "148": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1850,7 +1838,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "149": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1888,7 +1876,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "152": {
-  "corrections": 3,
+  "corrections": 10,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1912,7 +1900,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "154": {
-  "corrections": 6,
+  "corrections": 12,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -1924,7 +1912,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "155": {
-  "corrections": 6,
+  "corrections": 11,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1936,7 +1924,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "156": {
-  "corrections": 2,
+  "corrections": 3,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -1972,7 +1960,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "159": {
-  "corrections": 1,
+  "corrections": 6,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2008,7 +1996,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "162": {
-  "corrections": 3,
+  "corrections": 8,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -2020,7 +2008,7 @@
   "notes": "استعادة الإجراءات كنص قابل للتحديد وقص لقطات الشاشة حولها بعد القراءة البصرية المستقلة.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "163": {
-  "corrections": 3,
+  "corrections": 8,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -2032,7 +2020,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "164": {
-  "corrections": 4,
+  "corrections": 9,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -2068,7 +2056,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "167": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2080,7 +2068,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "168": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2092,7 +2080,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "169": {
-  "corrections": 2,
+  "corrections": 9,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -2116,7 +2104,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "171": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2128,7 +2116,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "172": {
-  "corrections": 10,
+  "corrections": 15,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -2152,7 +2140,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "174": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2164,7 +2152,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "175": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2176,7 +2164,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "176": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2188,7 +2176,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "177": {
-  "corrections": 0,
+  "corrections": 1,
   "checks": {
    "text": "matched",
    "numbers": "matched",
@@ -2212,7 +2200,7 @@
   "notes": "قراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "179": {
-  "corrections": 2,
+  "corrections": 9,
   "checks": {
    "text": "corrected",
    "numbers": "matched",
@@ -2236,7 +2224,7 @@
   "notes": "استعادة جدول Objective/Audience/Navigation بأعمدته وعناوينه حسب الأصل.\nقراءة المصدر والقراءة الثانية ومراجعة المقارنة البصرية؛ فحص العرض على 1280 و390."
  },
  "181": {
-  "corrections": 3,
+  "corrections": 8,
   "checks": {
    "text": "corrected",
    "numbers": "matched",

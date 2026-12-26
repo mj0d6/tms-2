@@ -426,3 +426,87 @@ body:has(.photo-dialog) .assistant-launch { visibility:hidden; }
   .photo-submit-row button { font-size:11px; }
 }
 @media print { .photo-launch,.photo-dialog { display:none; } }
+
+/* Language switch: phones show only the other language, so the toolbar keeps its size. */
+.language-switch { display:flex;align-items:center;border:1px solid var(--border);border-radius:7px;padding:2px;background:var(--muted); }
+.language-switch button { border:0;background:transparent;border-radius:5px;padding:6px 12px;font-size:11px;color:var(--muted-foreground);white-space:nowrap; }
+.language-switch button[aria-pressed="true"] { background:var(--paper);color:var(--primary);font-weight:600;box-shadow:0 1px 2px color-mix(in oklch,var(--foreground) 12%,transparent); }
+.contents-list[dir="rtl"] button { text-align:right; }
+.contents-list[dir="rtl"] .chapter-link { padding:11px 11px 11px 3px; }
+.contents-list[dir="rtl"] .chapter-children { border-left:0;border-right:1px solid var(--border);margin:5px 29px 10px 14px;padding-left:0;padding-right:12px; }
+.contents-list[dir="rtl"] .chapter-expand { margin-right:0;margin-left:5px; }
+.contents-list[dir="rtl"] .chapter-expand svg:not(.lucide-chevron-down) { transform:scaleX(-1); }
+
+/* Arabic edition: flowing right-to-left pages on the same sheet. */
+.arabic-paper { box-sizing:border-box;padding:150px 125px 260px;font-family:'Barlow','Noto Sans Arabic',sans-serif;font-size:28px;line-height:1.72;color:#4d565a; }
+.arabic-paper p { margin:0; }
+.arabic-paper bdi { unicode-bidi:isolate; }
+.arabic-heading { display:flex;gap:20px;align-items:baseline;margin:44px 0 16px;font-weight:700;line-height:1.5;color:#4d585c; }
+.arabic-heading:first-child { margin-top:0; }
+.arabic-heading span span,.arabic-heading bdi { font-weight:700!important; }
+.arabic-heading-1 { font-size:42px; }
+.arabic-heading-2 { font-size:37px; }
+.arabic-heading-3 { font-size:32px;color:#77736a; }
+.arabic-number { flex-shrink:0;unicode-bidi:isolate; }
+.arabic-line { margin-top:10px!important; }
+.arabic-line:first-child { margin-top:0!important; }
+.arabic-item { display:flex;gap:16px; }
+.arabic-item>span:last-child { min-width:0;flex:1; }
+.arabic-marker { flex-shrink:0;min-width:32px; }
+.arabic-depth-1 { padding-right:28px; }
+.arabic-depth-2 { padding-right:74px; }
+.arabic-depth-3 { padding-right:122px; }
+.arabic-icon { display:inline-block;height:28px;width:auto;margin:0 6px;vertical-align:-5px; }
+.arabic-part { border:2px solid #758083;padding:9px 22px;margin:32px 0 18px!important;width:fit-content;min-width:760px;font-size:29px;font-weight:600; }
+.arabic-figure { margin:22px -20px 24px;display:flex;flex-direction:column;align-items:center;gap:10px; }
+.arabic-figure img { max-width:100%;height:auto; }
+.arabic-figure figcaption { font-size:22px;font-style:italic;line-height:1.6; }
+.arabic-note { display:grid;grid-template-columns:130px minmax(0,1fr);align-items:center;gap:22px;margin:28px 0;padding:20px 26px;background:#f4f5f4;border-right:5px solid #8b9290; }
+.arabic-note strong { font-size:25px;text-align:center; }
+.arabic-note p+p { margin-top:12px; }
+.arabic-note img { display:block;margin-top:14px;max-width:100%;height:auto; }
+.arabic-result { margin:32px 60px;border:1px solid #9da39f; }
+.arabic-result>strong { display:block;background:#8d8a80;color:#fff;padding:10px 26px;font-size:28px; }
+.arabic-result>div { padding:30px 34px;display:flex;flex-direction:column;gap:20px; }
+.arabic-table { width:100%;border-collapse:collapse;table-layout:fixed;margin:24px 0;font-size:24px;line-height:1.55; }
+.arabic-table th,.arabic-table td { border:1px solid #8c9492;padding:9px 12px;text-align:right;vertical-align:middle;overflow-wrap:break-word; }
+.arabic-table p+p { margin-top:8px; }
+.arabic-table th { background:#5e6b69;color:#fff;font-weight:700; }
+.arabic-info th { background:#8d8a80; }
+.arabic-info td { border-right:0;border-left:0; }
+.arabic-cell-item { position:relative;padding-right:28px; }
+.arabic-cell-item::before { content:'-';position:absolute;right:8px; }
+.arabic-matrix { font-size:20px;line-height:1.4; }
+.arabic-matrix th,.arabic-matrix td { padding:4px 7px; }
+.arabic-matrix td:nth-last-child(-n+5),.arabic-matrix th:nth-last-child(-n+5) { text-align:center; }
+.arabic-category { writing-mode:vertical-rl;text-align:center!important;font-weight:600; }
+.arabic-contents { list-style:none;margin:20px 0 0;padding:0;font-size:25px; }
+.arabic-contents button { display:flex;align-items:baseline;gap:12px;width:100%;border:0;background:none;padding:5px 0;text-align:right;color:inherit;line-height:1.6; }
+.arabic-contents button i { flex:1;border-bottom:3px dotted currentColor;min-width:20px; }
+.arabic-contents button:hover { color:var(--primary); }
+.arabic-contents-1 { font-weight:700;margin-top:14px; }
+.arabic-contents-2 { padding-right:34px; }
+.arabic-contents-3 { padding-right:78px; }
+.arabic-footer { position:absolute;left:0;right:0;bottom:115px;height:145px; }
+.arabic-footer span { position:absolute;right:105px;top:8px;font-size:22px;color:#667077; }
+.arabic-footer img { position:absolute;left:0;bottom:0;width:100%;height:80px;object-fit:fill;transform:scaleX(-1); }
+.arabic-cover .cover-ribbon { left:auto;right:4.5%;transform:scaleX(-1); }
+.arabic-cover .cover-logo { right:auto;left:8.2%; }
+.arabic-cover .cover-title h1 { letter-spacing:0; }
+.arabic-cover .cover-public { right:auto;left:10%; }
+.arabic-diagram { display:block;height:auto;max-width:100%;font-size:26px;direction:rtl; }
+.arabic-diagram text { text-anchor:middle;fill:#3e4a4c; }
+.diagram-box text,.arabic-diagram .diagram-light { fill:#fff;font-weight:600; }
+.arabic-diagram .diagram-strong { font-weight:700; }
+.arabic-diagram .diagram-title { font-weight:700; }
+.diagram-line { fill:none;stroke:#6b8b8c;stroke-width:2.5; }
+.diagram-tip { fill:#3f6b6b; }
+.diagram-gap { fill:#fff; }
+.diagram-bank rect { fill:#2b2d30; } .diagram-merchant rect,.diagram-diamond { fill:#2f5b59; } .diagram-store rect,.diagram-model { fill:#9d8455; } .diagram-department rect,.diagram-group rect { fill:#737476; }
+.diagram-terminal rect { fill:#fff;stroke:#3f6b6b;stroke-width:3; } .diagram-terminal text { fill:#33585a; }
+.diagram-frame { fill:none;stroke:#3f6b6b;stroke-width:3; }
+@media(max-width:600px) {
+  .language-switch { padding:1px; }
+  .language-switch button { padding:7px 9px;font-size:10px;color:var(--primary);background:var(--paper); }
+  .language-switch button[aria-pressed="true"] { display:none; }
+}

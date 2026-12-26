@@ -1,0 +1,2705 @@
+{
+ "11": {
+  "images": [
+   {
+    "x": 97.0,
+    "y": 1222.0,
+    "w": 913.0,
+    "h": 321.0,
+    "alt": "Figure 1. Single-terminal Store Model",
+    "pointer": "src/assets/book/source-011-1222.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 123,
+    "y": 1185,
+    "w": 879,
+    "h": 26,
+    "text": "Small Store with single Terminal. E.g., Small kiosk with single terminal.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false
+   },
+   {
+    "x": 175,
+    "y": 772,
+    "w": 24,
+    "h": 26,
+    "text": "1.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": true
+   },
+   {
+    "x": 175,
+    "y": 813,
+    "w": 24,
+    "h": 26,
+    "text": "2.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": true
+   },
+   {
+    "x": 175,
+    "y": 854,
+    "w": 24,
+    "h": 26,
+    "text": "3.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": true
+   },
+   {
+    "x": 175,
+    "y": 895,
+    "w": 24,
+    "h": 26,
+    "text": "4.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": true
+   },
+   {
+    "x": 175,
+    "y": 935,
+    "w": 24,
+    "h": 26,
+    "text": "5.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": true
+   }
+  ]
+ },
+ "19": {
+  "images": [
+   {
+    "x": 97.0,
+    "y": 897.2,
+    "w": 1296.0,
+    "h": 114.8,
+    "alt": "Figure 7. Search",
+    "pointer": "src/assets/book/review-019-full-897.png.asset.json"
+   },
+   {
+    "x": 880.0,
+    "y": 315.0,
+    "w": 465.0,
+    "h": 115.0,
+    "alt": "Pending record warning",
+    "pointer": "src/assets/book/review-019-full-315.png.asset.json"
+   },
+   {
+    "x": 880.0,
+    "y": 1240.0,
+    "w": 450.0,
+    "h": 135.0,
+    "alt": "Figure 8. Filter",
+    "pointer": "src/assets/book/review-019-full-1240.png.asset.json"
+   },
+   {
+    "x": 155.0,
+    "y": 380.0,
+    "w": 85.0,
+    "h": 96.0,
+    "alt": "Notes icon",
+    "pointer": "src/assets/book/review-019-full-380.png.asset.json"
+   },
+   {
+    "x": 512.6,
+    "y": 1271.6,
+    "w": 18.6,
+    "h": 12.6,
+    "alt": "Filter Data icon",
+    "pointer": "src/assets/book/source-icon-019-1262.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 124,
+    "y": 718,
+    "w": 1116,
+    "h": 26,
+    "text": "The Search function allows users to locate records based on specific fields as per the below.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false
+   },
+   {
+    "x": 167.4,
+    "y": 1264.5,
+    "w": 337.6,
+    "h": 26,
+    "text": "1. Click the Filter Data icon",
+    "size": 28.29,
+    "color": "#4d4e4d",
+    "bold": false
+   },
+   {
+    "x": 549,
+    "y": 1264.5,
+    "w": 317.2,
+    "h": 26,
+    "text": "next to the column header.",
+    "size": 28.29,
+    "color": "#4d4e4d",
+    "bold": false
+   }
+  ],
+  "drop": [
+   "1. Click the Filter Data icon = next to the column header."
+  ],
+  "replace": [
+   [
+    "appears 1 ¥ in",
+    "appears ↑ ↓ in"
+   ]
+  ]
+ },
+ "33": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 672.0,
+    "w": 1280.0,
+    "h": 554.0,
+    "alt": "Figure 26. Parameter Section Overview",
+    "pointer": "src/assets/book/source-033-672.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 122,
+    "y": 632,
+    "w": 686,
+    "h": 26,
+    "text": "components and how they are mapped within the system.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false
+   }
+  ]
+ },
+ "34": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 1047.9,
+    "w": 1280.0,
+    "h": 567.1,
+    "alt": "Figure 27. Supported Card S5cheme List",
+    "pointer": "src/assets/book/review-034-1048-split.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 136,
+    "y": 360,
+    "w": 778,
+    "h": 26,
+    "text": "allowed transaction per acquirer to be linked to the terminal.",
+    "size": 28.29,
+    "color": "#727d82",
+    "bold": false
+   },
+   {
+    "x": 163.3,
+    "y": 1737.9,
+    "w": 24,
+    "h": 26,
+    "text": "2.",
+    "size": 28.29,
+    "color": "#6e7477",
+    "bold": false
+   },
+   {
+    "x": 163.3,
+    "y": 1778.8,
+    "w": 24,
+    "h": 26,
+    "text": "3.",
+    "size": 28.29,
+    "color": "#6e7477",
+    "bold": false
+   }
+  ],
+  "drop": [
+   "Part 1: Maker User - Create New Supported Card Scheme"
+  ],
+  "addTables": [
+   {
+    "x": 118,
+    "y": 921,
+    "w": 864,
+    "h": 62,
+    "rows": [
+     [
+      "Part 1: Maker User – Create New Supported Card Scheme"
+     ]
+    ],
+    "columnWidths": [
+     100.0
+    ],
+    "rowHeights": [
+     100.0
+    ],
+    "styles": [
+     [
+      {
+       "background": "#ffffff",
+       "color": "#555a5e",
+       "bold": false,
+       "align": "left"
+      }
+     ]
+    ],
+    "fontSize": 28
+   }
+  ],
+  "replace": [
+   [
+    "S5cheme",
+    "Scheme"
+   ]
+  ]
+ },
+ "38": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 430.1,
+    "w": 1280.0,
+    "h": 567.9,
+    "alt": "Figure 31. Supported Card Scheme List",
+    "pointer": "src/assets/book/review-038-430-split.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1098.0,
+    "w": 1280.0,
+    "h": 605.0,
+    "alt": "Figure 32. Edit Supported Card Scheme Screen",
+    "pointer": "src/assets/book/review-038-1098-split.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 135.5,
+    "y": 250,
+    "w": 660,
+    "h": 26,
+    "text": "7.1.2 Edit & Update Supported Card Scheme",
+    "size": 32.57,
+    "color": "#9a9688",
+    "bold": true
+   }
+  ],
+  "drop": [
+   "Part 1: Maker User - Edit & Update Supported Card Scheme",
+   "Part 1: Maker User – Edit & Update Supported Card Scheme"
+  ],
+  "addTables": [
+   {
+    "x": 118,
+    "y": 303,
+    "w": 864,
+    "h": 62,
+    "rows": [
+     [
+      "Part 1: Maker User – Edit & Update Supported Card Scheme"
+     ]
+    ],
+    "columnWidths": [
+     100.0
+    ],
+    "rowHeights": [
+     100.0
+    ],
+    "styles": [
+     [
+      {
+       "background": "#ffffff",
+       "color": "#555a5e",
+       "bold": false,
+       "align": "left"
+      }
+     ]
+    ],
+    "fontSize": 28
+   }
+  ],
+  "replace": [
+   [
+    "2. Click Edit",
+    "2. Click Edit."
+   ]
+  ]
+ },
+ "85": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 731.0,
+    "alt": "Figure 93. Merchant Single Approval/Refection Screen",
+    "pointer": "src/assets/book/revised-085-0-d42d365d18d4.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1030.0,
+    "w": 1280.0,
+    "h": 575.0,
+    "alt": "Figure 94. Merchant Mass Approval/Rejection Screen 1",
+    "pointer": "src/assets/book/source-085-1030.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 220,
+    "y": 955,
+    "w": 1140,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 263,
+    "y": 996,
+    "w": 525,
+    "h": 26,
+    "text": "to 100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "to 100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ]
+ },
+ "97": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 737.0,
+    "alt": "Figure 113. Merchant Single Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-097-0-dedc4ec41927.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1036.0,
+    "w": 1280.0,
+    "h": 556.0,
+    "alt": "Figure 114. Merchant Mass Approval/Rejection Screen 1",
+    "pointer": "src/assets/book/source-097-1036.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 220,
+    "y": 961,
+    "w": 1140,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 263,
+    "y": 1002,
+    "w": 525,
+    "h": 26,
+    "text": "to 100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "to 100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ]
+ },
+ "104": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 844.0,
+    "alt": "Figure 123. Store Single Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-104-0-3beec06c49e4.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1144.0,
+    "w": 1280.0,
+    "h": 614.0,
+    "alt": "Figure 124. Store Mass Approval/Refection Screen 1",
+    "pointer": "src/assets/book/source-104-1144.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 191,
+    "y": 1068,
+    "w": 1172,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up to",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 234,
+    "y": 1109,
+    "w": 490,
+    "h": 26,
+    "text": "100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ]
+ },
+ "109": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 543.0,
+    "w": 1280.0,
+    "h": 469.0,
+    "alt": "Figure 131. Store Single Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-109-0-9c0a8302bf06.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1152.0,
+    "w": 1280.0,
+    "h": 582.0,
+    "alt": "Figure 132. Store Mass Approval/Rejection Screen 1",
+    "pointer": "src/assets/book/source-109-1152.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 202,
+    "y": 1076,
+    "w": 1172,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up to",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 245,
+    "y": 1117,
+    "w": 490,
+    "h": 26,
+    "text": "100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ],
+  "replace": [
+   [
+    "I_?emark field,",
+    "Remark field."
+   ]
+  ]
+ },
+ "114": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 839.0,
+    "alt": "Figure 139%. Store Single Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-114-0-ceed94e31665.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1138.0,
+    "w": 1280.0,
+    "h": 615.0,
+    "alt": "Figure 140. Store Mass Approval/Rejection Screen 1",
+    "pointer": "src/assets/book/source-114-1138.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 192,
+    "y": 1064,
+    "w": 1172,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up to",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 235,
+    "y": 1104,
+    "w": 490,
+    "h": 26,
+    "text": "100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ],
+  "replace": [
+   [
+    "139%",
+    "139"
+   ]
+  ]
+ },
+ "126": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 837.0,
+    "alt": "Figure 157. Department Single Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-126-0-1adf439d34b1.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1076.0,
+    "w": 1280.0,
+    "h": 655.0,
+    "alt": "Figure 158. Department Mass Approval/Refection Screen |",
+    "pointer": "src/assets/book/source-126-1076.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 190,
+    "y": 1001,
+    "w": 1172,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up to",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 233,
+    "y": 1042,
+    "w": 490,
+    "h": 26,
+    "text": "100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ],
+  "replace": [
+   [
+    "Screen |",
+    "Screen 1"
+   ]
+  ]
+ },
+ "131": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 775.0,
+    "alt": "Figure 165. Department 5ingle Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-131-0-59cf8d8d39d9.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1074.0,
+    "w": 1280.0,
+    "h": 610.0,
+    "alt": "Figure 186. Department Mass Approval/Rejection Screen 1",
+    "pointer": "src/assets/book/source-131-1074.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 202,
+    "y": 998,
+    "w": 1172,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up to",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 245,
+    "y": 1039,
+    "w": 490,
+    "h": 26,
+    "text": "100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ],
+  "replace": [
+   [
+    "5ingle",
+    "Single"
+   ],
+   [
+    "186",
+    "166"
+   ]
+  ]
+ },
+ "144": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 806.0,
+    "alt": "Figure 184. Terminal Single Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-144-0-42c2f9f488be.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1105.0,
+    "w": 1280.0,
+    "h": 659.0,
+    "alt": "Figure 185. Terminal Mass Approval/Refection Screen 7",
+    "pointer": "src/assets/book/source-144-1105.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 188,
+    "y": 1030,
+    "w": 1172,
+    "h": 26,
+    "text": "b. Mass Approval/Rejection: Select specific checkboxes (or Select All for the current page, up to",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "b. ",
+      "bold": false
+     },
+     {
+      "text": "Mass Approval/Rejection",
+      "bold": true
+     },
+     {
+      "text": ": Select specific checkboxes (or ",
+      "bold": false
+     },
+     {
+      "text": "Select All",
+      "bold": true
+     },
+     {
+      "text": " for the current page, up to",
+      "bold": false
+     }
+    ]
+   },
+   {
+    "x": 231,
+    "y": 1071,
+    "w": 490,
+    "h": 26,
+    "text": "100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ],
+  "replace": [
+   [
+    "Screen 7",
+    "Screen 1"
+   ]
+  ]
+ },
+ "91": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 271.0,
+    "w": 1280.0,
+    "h": 621.0,
+    "alt": "Figure 103. Merchant Single Approval/Rejection Screen",
+    "pointer": "src/assets/book/revised-091-0-3942717475ba.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1095.0,
+    "w": 1280.0,
+    "h": 554.0,
+    "alt": "Figure 104. Merchant Mass Approval/Rejection Screen T",
+    "pointer": "src/assets/book/source-091-1095.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 223,
+    "y": 1055,
+    "w": 490,
+    "h": 26,
+    "text": "100 records) → Click Approve or Reject.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "100 records) → Click ",
+      "bold": false
+     },
+     {
+      "text": "Approve",
+      "bold": true
+     },
+     {
+      "text": " or ",
+      "bold": false
+     },
+     {
+      "text": "Reject",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ]
+ },
+ "100": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 500.0,
+    "w": 1280.0,
+    "h": 646.0,
+    "alt": "Figure 117. Add Store Screen",
+    "pointer": "src/assets/book/source-100-500.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 192,
+    "y": 466,
+    "w": 165,
+    "h": 26,
+    "text": "3. Click Save.",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false,
+    "runs": [
+     {
+      "text": "3. Click ",
+      "bold": false
+     },
+     {
+      "text": "Save",
+      "bold": true
+     },
+     {
+      "text": ".",
+      "bold": false
+     }
+    ]
+   }
+  ]
+ },
+ "148": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 369.0,
+    "w": 1280.0,
+    "h": 464.0,
+    "alt": "Figure 191. Terminal Upload Screen 1",
+    "pointer": "src/assets/book/revised-148-0-5948124b6c33.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1052.0,
+    "w": 1280.0,
+    "h": 404.0,
+    "alt": "Figure 192. Terminal Upload Screen 2",
+    "pointer": "src/assets/book/source-148-1052.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 206,
+    "y": 1020,
+    "w": 592,
+    "h": 26,
+    "text": "In case of failure, click View Log for more details.",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false,
+    "italic": true,
+    "runs": [
+     {
+      "text": "In case of failure, click ",
+      "bold": false
+     },
+     {
+      "text": "View Log",
+      "bold": true
+     },
+     {
+      "text": " for more details.",
+      "bold": false
+     }
+    ]
+   }
+  ]
+ },
+ "162": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 436.7,
+    "w": 1280.0,
+    "h": 430.3,
+    "alt": "Figure 204. Download Report Screen",
+    "pointer": "src/assets/book/review-162-437-split.png.asset.json"
+   },
+   {
+    "x": 165.4,
+    "y": 983.2,
+    "w": 56.4,
+    "h": 72.0,
+    "alt": "Notes icon",
+    "pointer": "src/assets/book/source-icon-162-970.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 121,
+    "y": 298,
+    "w": 332,
+    "h": 26,
+    "text": "9.1.2 Download Report",
+    "size": 32.57,
+    "color": "#9a9688",
+    "bold": true
+   }
+  ],
+  "drop": [
+   "Notes"
+  ],
+  "replace": [
+   [
+    "accarding",
+    "according"
+   ]
+  ]
+ },
+ "163": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 1082.0,
+    "w": 1280.0,
+    "h": 416.0,
+    "alt": "Figure 205. Terminal Monitoring Screen Search",
+    "pointer": "src/assets/book/source-163-1082.png.asset.json"
+   }
+  ],
+  "add": [
+   {
+    "x": 245,
+    "y": 1045,
+    "w": 824,
+    "h": 26,
+    "text": "a. Search: Type the Terminal ID in the search field and click search.",
+    "size": 28.29,
+    "color": "#252525",
+    "bold": false,
+    "runs": [
+     {
+      "text": "a. Search:",
+      "bold": true
+     },
+     {
+      "text": " Type the Terminal ID in the search field and click search.",
+      "bold": false
+     }
+    ]
+   }
+  ]
+ },
+ "164": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 285.0,
+    "w": 1280.0,
+    "h": 240.0,
+    "alt": "Figure 206. Terminal Monitoring Screen Filter",
+    "pointer": "src/assets/book/source-164-285.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 775.0,
+    "w": 1280.0,
+    "h": 683.0,
+    "alt": "Figure 207. Terminal Manitoring Screen Terminal View",
+    "pointer": "src/assets/book/review-164-775-split.png.asset.json"
+   }
+  ],
+  "drop": [
+   "Terminal Device Symbol"
+  ],
+  "replace": [
+   [
+    "Manitoring",
+    "Monitoring"
+   ]
+  ]
+ },
+ "65": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 425.0,
+    "w": 1280.0,
+    "h": 565.0,
+    "alt": "Figure Terminal Parameters List",
+    "pointer": "src/assets/book/source-065-425.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1150.0,
+    "w": 1280.0,
+    "h": 460.0,
+    "alt": "Figure 67. Delete Terminal Parameters Screen",
+    "pointer": "src/assets/book/revised-065-1-27cb5e1cfa49.png.asset.json"
+   }
+  ],
+  "drop": [
+   "SUPPORTED CARD SCHEME _ EMY",
+   "DATA",
+   "PARAMETER VIEW",
+   "CARD GROUF CORPBURATION",
+   "MV GROUP",
+   "Terminal Paramaters List",
+   "Figure",
+   "Terminal Parameters List"
+  ],
+  "add": [
+   {
+    "x": 595,
+    "y": 998,
+    "w": 328,
+    "h": 26,
+    "text": "Figure 66. Terminal Parameters List",
+    "size": 22,
+    "color": "#252525",
+    "bold": false,
+    "italic": true
+   }
+  ]
+ },
+ "74": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 468.0,
+    "w": 1280.0,
+    "h": 613.0,
+    "alt": "Figure 77. Merchant Group List",
+    "pointer": "src/assets/book/revised-074-0-f29188d4caee.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1278.0,
+    "w": 1280.0,
+    "h": 357.0,
+    "alt": "Figure 78. Update Merchant Group Screen",
+    "pointer": "src/assets/book/source-074-1278.png.asset.json"
+   }
+  ],
+  "drop": [
+   "Merchant Group",
+   "-"
+  ]
+ },
+ "13": {
+  "images": [
+   {
+    "x": 300.0,
+    "y": 475.0,
+    "w": 970.0,
+    "h": 410.0,
+    "alt": "Original diagram from page 13",
+    "pointer": "src/assets/book/diagram-13-0-8436408418f7.png.asset.json"
+   },
+   {
+    "x": 280.0,
+    "y": 1165.0,
+    "w": 930.0,
+    "h": 390.0,
+    "alt": "Original diagram from page 13",
+    "pointer": "src/assets/book/source-013-1165.png.asset.json"
+   }
+  ],
+  "drop": [
+   "Terminal 3",
+   "Terminal 4"
+  ],
+  "replace": [
+   [
+    "Multi-depariment",
+    "Multi-department"
+   ],
+   [
+    "Mode!",
+    "Model"
+   ]
+  ]
+ },
+ "172": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 950.0,
+    "w": 1280.0,
+    "h": 472.0,
+    "alt": "Figure 218. Manual Ticketing List Screen",
+    "pointer": "src/assets/book/review-172-950-split.png.asset.json"
+   },
+   {
+    "x": 630.2,
+    "y": 915.8,
+    "w": 27.0,
+    "h": 24.6,
+    "alt": "Manual Ticket Generation icon",
+    "pointer": "src/assets/book/source-icon-172-911.png.asset.json"
+   }
+  ],
+  "drop": [
+   "1. Click Manual Ticket Generation icon"
+  ],
+  "add": [
+   {
+    "x": 149.5,
+    "y": 916.1,
+    "w": 472.5,
+    "h": 26,
+    "text": "1. Click Manual Ticket Generation icon",
+    "size": 28.29,
+    "color": "#555a5e",
+    "bold": false
+   },
+   {
+    "x": 659,
+    "y": 916.1,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#555a5e",
+    "bold": false
+   }
+  ]
+ },
+ "155": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 389.8,
+    "w": 1280.0,
+    "h": 483.2,
+    "alt": "Figure 200. Department Parameter Mapping Screen 1",
+    "pointer": "src/assets/book/review-155-390-split.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1096.0,
+    "w": 1280.0,
+    "h": 488.0,
+    "alt": "Figure 201. Department Parameter Mapping Screen 2",
+    "pointer": "src/assets/book/review-155-1096-split.png.asset.json"
+   }
+  ]
+ },
+ "124": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 329.8,
+    "w": 1280.0,
+    "h": 648.2,
+    "alt": "Figure 154. Department List",
+    "pointer": "src/assets/book/review-124-330-split.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1201.6,
+    "w": 1280.0,
+    "h": 488.4,
+    "alt": "Figure 158. Department Upload Screen 1",
+    "pointer": "src/assets/book/review-124-1202-split.png.asset.json"
+   }
+  ],
+  "drop": [
+   "B. Upload (Bulk Entry):"
+  ],
+  "replace": [
+   [
+    "Figure 158.",
+    "Figure 155."
+   ]
+  ]
+ },
+ "141": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 261.0,
+    "w": 1280.0,
+    "h": 616.0,
+    "alt": "Figure 17%. Edit Terminal Screen",
+    "pointer": "src/assets/book/review-141-261-split.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1037.7,
+    "w": 1280.0,
+    "h": 615.3,
+    "alt": "Figure 180. Update Terminal Screen",
+    "pointer": "src/assets/book/review-141-1038-split.png.asset.json"
+   }
+  ],
+  "replace": [
+   [
+    "17%",
+    "179"
+   ]
+  ]
+ },
+ "48": {
+  "drop": [
+   "i Card Group updated successfully.",
+   "I"
+  ],
+  "addTables": [
+   {
+    "x": 195,
+    "y": 832,
+    "w": 1104,
+    "h": 150,
+    "rows": [
+     [
+      "Result"
+     ],
+     [
+      "Card Group updated successfully."
+     ]
+    ],
+    "columnWidths": [
+     100.0
+    ],
+    "rowHeights": [
+     21.333,
+     78.667
+    ],
+    "styles": [
+     [
+      {
+       "background": "#d8c8b8",
+       "color": "#4b4b4b",
+       "bold": false,
+       "align": "center"
+      }
+     ],
+     [
+      {
+       "background": "#f8f8f8",
+       "color": "#4b4b4b",
+       "bold": false,
+       "align": "left"
+      }
+     ]
+    ],
+    "fontSize": 28
+   }
+  ]
+ },
+ "82": {
+  "drop": [
+   "1"
+  ]
+ },
+ "8": {
+  "add": [
+   {
+    "x": 162,
+    "y": 1106,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 162,
+    "y": 1147,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 162,
+    "y": 1188,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   }
+  ]
+ },
+ "18": {
+  "add": [
+   {
+    "x": 180,
+    "y": 708,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 748,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 790,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 909,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 1256,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 1296,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 1338,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 1379,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 1498,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 1539,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 180,
+    "y": 1580,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   }
+  ],
+  "replace": [
+   [
+    "Maker—-Checker",
+    "Maker–Checker"
+   ]
+  ]
+ },
+ "21": {
+  "add": [
+   {
+    "x": 167,
+    "y": 653,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 167,
+    "y": 693,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 167,
+    "y": 733,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 167,
+    "y": 775,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   },
+   {
+    "x": 167,
+    "y": 816,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   }
+  ]
+ },
+ "10": {
+  "add": [
+   {
+    "x": 160,
+    "y": 412,
+    "w": 10,
+    "h": 26,
+    "text": "-",
+    "size": 28.29,
+    "color": "#6b777e",
+    "bold": false
+   }
+  ]
+ },
+ "75": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 786.0,
+    "w": 1280.0,
+    "h": 617.0,
+    "alt": "Figure 79. Merchant Group Pending List",
+    "pointer": "src/assets/book/revised-075-0-01e2c48788e7.png.asset.json"
+   },
+   {
+    "x": 165.2,
+    "y": 223.4,
+    "w": 30.0,
+    "h": 71.4,
+    "alt": "Notes icon",
+    "pointer": "src/assets/book/source-icon-075-188.png.asset.json"
+   }
+  ],
+  "drop": [
+   "Notes"
+  ]
+ },
+ "108": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 721.0,
+    "alt": "Figure 130. Store Upload Screen 2",
+    "pointer": "src/assets/book/revised-108-0-daa35c3b480f.png.asset.json"
+   },
+   {
+    "x": 149.4,
+    "y": 1218.2,
+    "w": 57.0,
+    "h": 71.4,
+    "alt": "Notes icon",
+    "pointer": "src/assets/book/source-icon-108-1205.png.asset.json"
+   }
+  ],
+  "drop": [
+   "Notes"
+  ],
+  "replace": [
+   [
+    "[D",
+    "ID"
+   ],
+   [
+    "“Inactive’",
+    "“Inactive”"
+   ]
+  ]
+ },
+ "125": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 639.0,
+    "alt": "Figure 156. Department Upload Screen 2",
+    "pointer": "src/assets/book/revised-125-0-85aa4ff79089.png.asset.json"
+   },
+   {
+    "x": 164.4,
+    "y": 1116.2,
+    "w": 56.4,
+    "h": 72.0,
+    "alt": "Notes icon",
+    "pointer": "src/assets/book/source-icon-125-1100.png.asset.json"
+   }
+  ],
+  "replace": [
+   [
+    "Status™",
+    "Status”"
+   ],
+   [
+    "Retailer 1D",
+    "Retailer ID"
+   ]
+  ]
+ },
+ "130": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 100.0,
+    "w": 1280.0,
+    "h": 703.0,
+    "alt": "Figure 164. Department Upload Screen 2",
+    "pointer": "src/assets/book/revised-130-0-620fa498565a.png.asset.json"
+   },
+   {
+    "x": 149.8,
+    "y": 1063.8,
+    "w": 55.8,
+    "h": 71.4,
+    "alt": "Notes icon",
+    "pointer": "src/assets/book/source-icon-130-1050.png.asset.json"
+   }
+  ],
+  "drop": [
+   "Noftes",
+   "Notes"
+  ]
+ },
+ "152": {
+  "images": [
+   {
+    "x": 151.6,
+    "y": 1321.4,
+    "w": 56.4,
+    "h": 72.0,
+    "alt": "Notes icon",
+    "pointer": "src/assets/book/source-icon-152-1310.png.asset.json"
+   }
+  ],
+  "drop": [
+   "Notes"
+  ],
+  "replace": [
+   [
+    "which are;",
+    "which are:"
+   ],
+   [
+    "Paramefers",
+    "Parameters"
+   ],
+   [
+    "to a2 terminal",
+    "to a terminal"
+   ]
+  ]
+ },
+ "167": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 303.0,
+    "w": 1280.0,
+    "h": 540.0,
+    "alt": "Figure 210. Ticketing List Screen",
+    "pointer": "src/assets/book/revised-167-0-ecf14a980293.png.asset.json"
+   },
+   {
+    "x": 552.6,
+    "y": 272.6,
+    "w": 16.8,
+    "h": 19.2,
+    "alt": "Download icon",
+    "pointer": "src/assets/book/source-icon-167-266.png.asset.json"
+   }
+  ],
+  "drop": [
+   "1. Click on the Download icon = to download the list of tickets in an excel file."
+  ],
+  "add": [
+   {
+    "x": 180.6,
+    "y": 264.8,
+    "w": 364.4,
+    "h": 26,
+    "text": "1. Click on the Download icon",
+    "size": 28.29,
+    "color": "#232323",
+    "bold": false
+   },
+   {
+    "x": 580,
+    "y": 264.8,
+    "w": 597.8,
+    "h": 26,
+    "text": "to download the list of tickets in an excel file.",
+    "size": 28.29,
+    "color": "#232323",
+    "bold": false
+   }
+  ]
+ },
+ "175": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 595.0,
+    "w": 1280.0,
+    "h": 469.0,
+    "alt": "Figure 222. View Ticket Screen",
+    "pointer": "src/assets/book/revised-175-0-4c3312dc1244.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1205.0,
+    "w": 1280.0,
+    "h": 473.0,
+    "alt": "Figure 223. Manual Ticketing List Screen",
+    "pointer": "src/assets/book/revised-175-1-9fd4ec2ff88a.png.asset.json"
+   },
+   {
+    "x": 553.6,
+    "y": 1173.6,
+    "w": 17.4,
+    "h": 19.2,
+    "alt": "Download icon",
+    "pointer": "src/assets/book/source-icon-175-1170.png.asset.json"
+   }
+  ],
+  "drop": [
+   "1. Click on the Download icon - to download the list of tickets in an excel file."
+  ],
+  "add": [
+   {
+    "x": 180.0,
+    "y": 1166.7,
+    "w": 366.0,
+    "h": 26,
+    "text": "1. Click on the Download icon",
+    "size": 28.29,
+    "color": "#222222",
+    "bold": false
+   },
+   {
+    "x": 580,
+    "y": 1166.7,
+    "w": 597.8,
+    "h": 26,
+    "text": "to download the list of tickets in an excel file.",
+    "size": 28.29,
+    "color": "#222222",
+    "bold": false
+   }
+  ]
+ },
+ "168": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 582.0,
+    "w": 1280.0,
+    "h": 457.0,
+    "alt": "Figure 211. Update Ticket Status Screen",
+    "pointer": "src/assets/book/revised-168-0-b2ee9c3daeb3.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1226.0,
+    "w": 1280.0,
+    "h": 539.0,
+    "alt": "Figure 212. Ticketing List Screen",
+    "pointer": "src/assets/book/revised-168-1-8c91c11ab1dd.png.asset.json"
+   },
+   {
+    "x": 572.2,
+    "y": 1183.6,
+    "w": 21.0,
+    "h": 25.2,
+    "alt": "Update remarks icon",
+    "pointer": "src/assets/book/source-icon-168-1180.png.asset.json"
+   }
+  ],
+  "drop": [
+   "2. Click update remarks icon 2."
+  ],
+  "add": [
+   {
+    "x": 205.8,
+    "y": 1184.7,
+    "w": 358.2,
+    "h": 26,
+    "text": "2. Click update remarks icon",
+    "size": 28.29,
+    "color": "#7f868e",
+    "bold": false
+   },
+   {
+    "x": 599,
+    "y": 1184.7,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#7f868e",
+    "bold": false
+   }
+  ]
+ },
+ "176": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 585.0,
+    "w": 1280.0,
+    "h": 471.0,
+    "alt": "Figure 224. Update Ticket Status Screen",
+    "pointer": "src/assets/book/revised-176-0-1dc0b1d5f5b5.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1243.0,
+    "w": 1280.0,
+    "h": 464.0,
+    "alt": "Figure 225, Ticketing List Screen",
+    "pointer": "src/assets/book/revised-176-1-ff79d29eecbf.png.asset.json"
+   },
+   {
+    "x": 573.0,
+    "y": 1199.8,
+    "w": 21.0,
+    "h": 25.2,
+    "alt": "Update remarks icon",
+    "pointer": "src/assets/book/source-icon-176-1195.png.asset.json"
+   }
+  ],
+  "drop": [
+   "2. Click update remarks icon £."
+  ],
+  "add": [
+   {
+    "x": 207.0,
+    "y": 1201.0,
+    "w": 359.0,
+    "h": 26,
+    "text": "2. Click update remarks icon",
+    "size": 28.29,
+    "color": "#575249",
+    "bold": false
+   },
+   {
+    "x": 600,
+    "y": 1201.0,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#575249",
+    "bold": false
+   }
+  ]
+ },
+ "169": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 874.0,
+    "w": 1280.0,
+    "h": 540.0,
+    "alt": "Figure 214. Ticketing List Screen",
+    "pointer": "src/assets/book/review-169-full-874.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 242.0,
+    "w": 1280.0,
+    "h": 385.0,
+    "alt": "Figure 213. Update Ticket Remark Screen",
+    "pointer": "src/assets/book/review-169-full-242.png.asset.json"
+   },
+   {
+    "x": 550.8,
+    "y": 833.0,
+    "w": 21.6,
+    "h": 28.2,
+    "alt": "Set reminder icon",
+    "pointer": "src/assets/book/source-icon-169-830.png.asset.json"
+   }
+  ],
+  "drop": [
+   "2. Click set reminder icon Z.."
+  ],
+  "add": [
+   {
+    "x": 221.4,
+    "y": 836.7,
+    "w": 323.6,
+    "h": 26,
+    "text": "2. Click set reminder icon",
+    "size": 28.29,
+    "color": "#222222",
+    "bold": false
+   },
+   {
+    "x": 578,
+    "y": 836.7,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#222222",
+    "bold": false
+   }
+  ]
+ },
+ "177": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 264.0,
+    "w": 1280.0,
+    "h": 376.0,
+    "alt": "Figure 226. Update Ticket Remark Screen",
+    "pointer": "src/assets/book/revised-177-0-51c033775bf5.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 882.0,
+    "w": 1280.0,
+    "h": 465.0,
+    "alt": "Figure 227. Ticketing List Screen",
+    "pointer": "src/assets/book/revised-177-1-46c093f8098e.png.asset.json"
+   },
+   {
+    "x": 550.6,
+    "y": 839.6,
+    "w": 22.2,
+    "h": 28.2,
+    "alt": "Set reminder icon",
+    "pointer": "src/assets/book/source-icon-177-836.png.asset.json"
+   }
+  ],
+  "drop": [
+   "2. Click set reminder icon 2."
+  ],
+  "add": [
+   {
+    "x": 219.6,
+    "y": 843.9,
+    "w": 323.4,
+    "h": 26,
+    "text": "2. Click set reminder icon",
+    "size": 28.29,
+    "color": "#232323",
+    "bold": false
+   },
+   {
+    "x": 578,
+    "y": 843.9,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#232323",
+    "bold": false
+   }
+  ],
+  "replace": [
+   [
+    "¢.",
+    "c."
+   ]
+  ]
+ },
+ "171": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 371.0,
+    "w": 1280.0,
+    "h": 542.0,
+    "alt": "Figure 216. Ticketing List Screen",
+    "pointer": "src/assets/book/revised-171-0-87b818c1ec6e.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1072.0,
+    "w": 1280.0,
+    "h": 431.0,
+    "alt": "Figure 217. Close Ticket Screen",
+    "pointer": "src/assets/book/revised-171-1-a0067d1a8290.png.asset.json"
+   },
+   {
+    "x": 498.8,
+    "y": 335.2,
+    "w": 25.8,
+    "h": 25.2,
+    "alt": "Close Ticket icon",
+    "pointer": "src/assets/book/source-icon-171-331.png.asset.json"
+   }
+  ],
+  "drop": [
+   "2. Click Close Ticket icon"
+  ],
+  "add": [
+   {
+    "x": 178.8,
+    "y": 333.3,
+    "w": 311.2,
+    "h": 26,
+    "text": "2. Click Close Ticket icon",
+    "size": 28.29,
+    "color": "#222222",
+    "bold": false
+   },
+   {
+    "x": 529,
+    "y": 333.3,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#222222",
+    "bold": false
+   }
+  ]
+ },
+ "179": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 371.0,
+    "w": 1280.0,
+    "h": 509.0,
+    "alt": "Figure 229. Ticketing List Screen",
+    "pointer": "src/assets/book/review-179-full-371.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1040.0,
+    "w": 1280.0,
+    "h": 410.0,
+    "alt": "Figure 230. Close Ticket Screen",
+    "pointer": "src/assets/book/review-179-full-1040.png.asset.json"
+   },
+   {
+    "x": 497.8,
+    "y": 335.2,
+    "w": 25.2,
+    "h": 25.2,
+    "alt": "Close Ticket icon",
+    "pointer": "src/assets/book/source-icon-179-331.png.asset.json"
+   }
+  ],
+  "drop": [
+   "2. Click Close Ticket icon"
+  ],
+  "add": [
+   {
+    "x": 178.8,
+    "y": 333.3,
+    "w": 307.2,
+    "h": 26,
+    "text": "2. Click Close Ticket icon",
+    "size": 28.29,
+    "color": "#232323",
+    "bold": false
+   },
+   {
+    "x": 525,
+    "y": 333.3,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#232323",
+    "bold": false
+   }
+  ]
+ },
+ "174": {
+  "images": [
+   {
+    "x": 110.0,
+    "y": 399.0,
+    "w": 1280.0,
+    "h": 459.0,
+    "alt": "Figure 220. Manual Ticketing List Screen",
+    "pointer": "src/assets/book/revised-174-0-4b3b93312c3e.png.asset.json"
+   },
+   {
+    "x": 110.0,
+    "y": 1003.0,
+    "w": 1280.0,
+    "h": 482.0,
+    "alt": "Figure 221. Reapen Ticket Screen",
+    "pointer": "src/assets/book/revised-174-1-b83923a3193e.png.asset.json"
+   },
+   {
+    "x": 517.6,
+    "y": 355.2,
+    "w": 23.4,
+    "h": 23.4,
+    "alt": "Re-open Ticket icon",
+    "pointer": "src/assets/book/source-icon-174-351.png.asset.json"
+   }
+  ],
+  "drop": [
+   "1. Click Re-apen Ticket icon o,"
+  ],
+  "add": [
+   {
+    "x": 165.6,
+    "y": 358.1,
+    "w": 344.4,
+    "h": 26,
+    "text": "1. Click Re-open Ticket icon",
+    "size": 28.29,
+    "color": "#8e9399",
+    "bold": false
+   },
+   {
+    "x": 546,
+    "y": 358.1,
+    "w": 12.2,
+    "h": 26,
+    "text": ".",
+    "size": 28.29,
+    "color": "#8e9399",
+    "bold": false
+   }
+  ],
+  "replace": [
+   [
+    "Reapen",
+    "Reopen"
+   ]
+  ]
+ },
+ "2": {
+  "replace": [
+   [
+    "Version#",
+    "Version #"
+   ]
+  ]
+ },
+ "12": {
+  "replace": [
+   [
+    "Mode!",
+    "Model"
+   ]
+  ]
+ },
+ "17": {
+  "replace": [
+   [
+    "meodules",
+    "modules"
+   ]
+  ]
+ },
+ "20": {
+  "replace": [
+   [
+    "“View\"",
+    "“View”"
+   ],
+   [
+    "\"Reject’",
+    "“Reject”"
+   ],
+   [
+    "Up to 100 records",
+    "– Up to 100 records"
+   ]
+  ]
+ },
+ "22": {
+  "replace": [
+   [
+    "Enterthe",
+    "Enter the"
+   ],
+   [
+    "Inthe",
+    "In the"
+   ],
+   [
+    "QTP",
+    "OTP"
+   ]
+  ]
+ },
+ "25": {
+  "replace": [
+   [
+    "paned",
+    "panel"
+   ],
+   [
+    "Screen 7",
+    "Screen 1"
+   ]
+  ]
+ },
+ "26": {
+  "replace": [
+   [
+    "icans",
+    "icons"
+   ]
+  ]
+ },
+ "27": {
+  "replace": [
+   [
+    "companent",
+    "component"
+   ]
+  ]
+ },
+ "30": {
+  "replace": [
+   [
+    "checkbox,",
+    "checkbox."
+   ]
+  ]
+ },
+ "59": {
+  "replace": [
+   [
+    "Part 1;:",
+    "Part 1:"
+   ]
+  ]
+ },
+ "62": {
+  "replace": [
+   [
+    "Paramelers",
+    "Parameters"
+   ]
+  ]
+ },
+ "64": {
+  "replace": [
+   [
+    "A. if",
+    "A. If"
+   ]
+  ]
+ },
+ "69": {
+  "replace": [
+   [
+    "merchant’'s",
+    "merchant’s"
+   ]
+  ]
+ },
+ "73": {
+  "replace": [
+   [
+    "Pending Lis",
+    "Pending List"
+   ]
+  ]
+ },
+ "80": {
+  "replace": [
+   [
+    "Figure 85 ",
+    "Figure 85. "
+   ]
+  ]
+ },
+ "83": {
+  "replace": [
+   [
+    "Figure 21.",
+    "Figure 91."
+   ]
+  ]
+ },
+ "84": {
+  "replace": [
+   [
+    "Note. If",
+    "Note: If"
+   ]
+  ]
+ },
+ "86": {
+  "replace": [
+   [
+    "[f ",
+    "If "
+   ]
+  ]
+ },
+ "92": {
+  "replace": [
+   [
+    "[f ",
+    "If "
+   ]
+  ]
+ },
+ "96": {
+  "replace": [
+   [
+    "rejecting. a",
+    "rejecting, a"
+   ]
+  ]
+ },
+ "95": {
+  "replace": [
+   [
+    "Click Choose File",
+    "4. Click Choose File"
+   ]
+  ]
+ },
+ "107": {
+  "replace": [
+   [
+    "defails",
+    "details"
+   ]
+  ]
+ },
+ "115": {
+  "replace": [
+   [
+    "(/fany/",
+    "(if any) "
+   ]
+  ]
+ },
+ "117": {
+  "replace": [
+   [
+    "(*}",
+    "(*)"
+   ]
+  ]
+ },
+ "119": {
+  "replace": [
+   [
+    "Screen 7",
+    "Screen 1"
+   ]
+  ]
+ },
+ "120": {
+  "replace": [
+   [
+    "Figure 14%.",
+    "Figure 149."
+   ]
+  ]
+ },
+ "127": {
+  "replace": [
+   [
+    "15%",
+    "159"
+   ]
+  ]
+ },
+ "129": {
+  "replace": [
+   [
+    "delails",
+    "details"
+   ]
+  ]
+ },
+ "132": {
+  "replace": [
+   [
+    "(if any/",
+    "(if any)"
+   ]
+  ]
+ },
+ "156": {
+  "replace": [
+   [
+    "I1D",
+    "ID"
+   ]
+  ]
+ },
+ "159": {
+  "replace": [
+   [
+    "infarmation",
+    "information"
+   ],
+   [
+    "it enables",
+    "It enables"
+   ],
+   [
+    "“\"End”",
+    "“End”"
+   ]
+  ]
+ },
+ "67": {
+  "replace": [
+   [
+    "4,",
+    "4."
+   ]
+  ]
+ }
+}
